@@ -1502,7 +1502,7 @@ window.WORKBENCH_DATA = {
   },
   "q4_diff": {
     "schema_version": "1.0",
-    "title": "新老 Q4 逐处对比与修改说明（对应你的 5 条校对备注）",
+    "title": "新老 Q4 逐处对比与修改说明（已全量覆盖最新 Q4 全部 9 句 · 共 8 张对比卡）",
     "summary": "已恢复前一版收尾句（含 7 处书页标注 361 词 / 不含页码 347 词，0 个破折号），并移除尾句不再直接对应的右侧原文高亮。",
     "items": [
       {
@@ -1658,8 +1658,63 @@ window.WORKBENCH_DATA = {
         ]
       },
       {
-        "id": "q4diff-4",
+        "id": "q4diff-3b",
         "point": 4,
+        "pages": "Q4 第 2 段 · 第 7、10 条误读",
+        "spanType": "cross",
+        "spanLabel": "跨页 + 跨源核对 · Sample 第 7、10 条 vs Cook p. 394 & p. 396",
+        "severity": "ok",
+        "badges": [
+          "去冗余 also",
+          "表述更顺畅"
+        ],
+        "old_en": "Key arguments are also misread. Point 7 turns Ashby’s thesis that recording embodied absolute music (p. 394) into ‘the problems of the traditional classical concert’, while point 10’s ambiguous ‘this’ makes the concert format sound like a twentieth-century invention rather than the ban on clapping between movements (p. 396).",
+        "old_zh": "核心论点也被读歪了。第7条把阿什比“录音体现了绝对音乐”的论点（p. 394）改成了“传统古典音乐会的问题”，第10条含糊的“this”让古典音乐会形式听起来像是20世纪的发明，而不是乐章间禁鼓掌（p. 396）。",
+        "new_en": "Several key arguments are misread as well. Point 7 turns Ashby’s thesis that recording embodied absolute music (p. 394) into a claim about concert-hall problems, while point 10’s vague ‘this’ makes the concert format sound like a twentieth-century invention rather than the ban on clapping between movements (p. 396).",
+        "new_zh": "还有多处核心论点被读歪了。第7条把阿什比“录音体现了绝对音乐”的论点（p. 394）改写成了关于音乐厅问题的主张；第10条含糊的“this”让人误以为古典音乐会形式本身是20世纪发明的，而非“乐章间禁鼓掌”（p. 396）。",
+        "diff_summary": "去掉连续 also，将略生硬的 into ‘the problems of the traditional classical concert’ 改顺为 into a claim about concert-hall problems，并用更自然的 vague ‘this’ 替代 ambiguous ‘this’。",
+        "issues": [
+          {
+            "level": "ok",
+            "tag": "表达更自然",
+            "detail": "去掉直接套引的生硬衔接，使句子更符合自然学术英语。"
+          }
+        ],
+        "q4_impact": "补齐 Q4 全文在「新老 Q4 对比」中的完整覆盖（现共 8 张卡片，覆盖最新 Q4 全部 9 句）。",
+        "targets": [
+          {
+            "type": "sample",
+            "paraId": "sn_7",
+            "btn": "看 Sample 第7条",
+            "enMatch": "recording has ‘embodied’ the problems of the traditional classical concert",
+            "zhMatch": "录音“体现”了传统古典音乐会的问题"
+          },
+          {
+            "type": "cook",
+            "paraId": "p394_3",
+            "btn": "看 Cook p.394 末段（Ashby）",
+            "enMatch": "‘absolute music and its attendant cultures have in important respects been embodied—even encouraged—by recording’ (55)",
+            "zhMatch": "“绝对音乐及其伴随的文化，在很大程度上恰恰是通过录音才得以具体体现，甚至被录音所助推的”（55）"
+          },
+          {
+            "type": "sample",
+            "paraId": "sn_10",
+            "btn": "看 Sample 第10条",
+            "enMatch": "how the classical concert is off-putting to novices, and how this is a twentieth-century invention.",
+            "zhMatch": "古典音乐会如何让新手望而却步，以及“这（this）”如何是20世纪的发明"
+          },
+          {
+            "type": "cook",
+            "paraId": "p396_2",
+            "btn": "看 Cook p.396 第2段（禁鼓掌）",
+            "enMatch": "the ban on clapping between movements, which is a twentieth-century invention (Ross 2010)",
+            "zhMatch": "乐章之间禁止鼓掌（罗斯 2010 年指出，这其实是20世纪才发明的规矩）"
+          }
+        ]
+      },
+      {
+        "id": "q4diff-4",
+        "point": 5,
         "pages": "Q4 第 2 段 · 对应备注 q4-10（第 14 点）",
         "spanType": "cross",
         "spanLabel": "跨源核对 · Sample 第 14 条 vs Cook p. 398 第 2 段",
@@ -1700,7 +1755,7 @@ window.WORKBENCH_DATA = {
       },
       {
         "id": "q4diff-5",
-        "point": 5,
+        "point": 6,
         "pages": "Q4 第 2 段 · 对应备注 q4-10（第 16 点）",
         "spanType": "cross",
         "spanLabel": "跨段 + 跨源核对 · Sample 第 16 条 vs Cook p. 399 第 2–3 段",
@@ -1748,7 +1803,7 @@ window.WORKBENCH_DATA = {
       },
       {
         "id": "q4diff-6",
-        "point": 6,
+        "point": 7,
         "pages": "Q4 第 2 段 · 对应备注 q4-10（第 20 点 Goehr）",
         "spanType": "cross",
         "spanLabel": "跨页 + 跨源核对 · Sample 第 20 条 vs Cook pp. 401–402",
@@ -1796,7 +1851,7 @@ window.WORKBENCH_DATA = {
       },
       {
         "id": "q4diff-7",
-        "point": 7,
+        "point": 8,
         "pages": "Q4 第 2 段尾 · 对应备注 q4-11",
         "spanType": "single",
         "spanLabel": "总结性改进建议（无特定单条原文对照）",
