@@ -1505,7 +1505,7 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "把格尔（Goehr）的“完美的音乐演绎”凌驾于她提出的“对音乐的完美呈现”之上，或者反过来一样"
                 }
               ],
-              "explain": "【跨页+跨源】三大硬伤（第14、16、20条）逐一击中要害，每一处都能在右侧同时看到 Sample Notes 原句与 Cook 原文铁证。"
+              "explain": "【跨页+跨源】三大硬伤（第14、16、20条）。① 第14点注意：Cook p.398 原文主语是“根深蒂固的思维方式”吸收早期元素后在战间期凝聚成现代主义（condensed ... into modernism），而非现代主义发明传统；② 第16点：Sample Notes 实际是完全读反了 Cook 的对比（舞台现代 vs 音乐保守），不只是“漏掉”；③ 第20点 Goehr 一对概念的微妙差别：‘perfect performance of music’（对“音乐作品”的完美呈现）指向传统忠于乐谱/再现范式，‘perfect musical performance’（完美的“音乐表演/现场事件”）指向活态、社交与创造性表演；Cook p.402 借用二者说明不应把任何一种当成唯一普适原则，而是走向多元评估。"
             },
             {
               "id": "q4-11",
@@ -1546,7 +1546,7 @@ window.WORKBENCH_DATA = {
   "q2_diff": {
     "schema_version": "1.0",
     "title": "新老 Q2 逐条对比与问题核查（不改动老版 Q2）",
-    "summary": "新版 Q2 目前仅包含第 1–7 条（pp. 391–398），缺少原第 8–10 条（pp. 398–402）；第 6–7 条改得更自然，但第 1–5 条引入了 3 处语法小错与 2 处容易与 Q4 形成冲突的归属/贴抄问题。",
+    "summary": "新版 Q2 已补齐全部 10 条（覆盖 pp. 391–402），不再与 Q4 第 1 段产生范围冲突。第 6、7、8、10 条整体自然稳健；但第 1、4、9 条有明显语法/粘贴重复错字（尤其是第 9 条的 intentionsfaithful...、keeps performed、can still makes sense 必须修改），第 2、5 条存在轻微归属/贴抄原文风险。",
     "items": [
       {
         "id": "q2diff-1",
@@ -1871,24 +1871,29 @@ window.WORKBENCH_DATA = {
         "pages": "pp. 398–399",
         "spanType": "cross",
         "spanLabel": "跨页 + 跨段 · p. 398 第 2 段 → p. 399 页首",
-        "severity": "missing",
+        "severity": "ok",
         "badges": [
-          "新版缺失",
-          "缺 pp. 398–399"
+          "改得更清晰",
+          "1处小语法可润色"
         ],
         "old_en": "Cook traces belief in one ‘right way’ to interwar modernism and Neue Sachlichkeit values entrenched via Stravinsky, with ethically charged terms like Werktreue and authenticity framing performance debates; early HIP and mainstream players debated what the right way was while assuming one existed (pp. 398–399). Leech-Wilkinson argues ‘performance police’ (teachers, critics, bloggers) and employer rejection deter innovation (p. 399).",
         "old_zh": "库克把“只有一种正确演法”的观念追溯到两次世界大战之间的现代主义，以及借由斯特拉文斯基固化下来的“新客观主义”价值观；像“忠于作品”和“本真性”这类带道德色彩的术语主导了演奏争论——早期的本真演奏派与主流派虽然争论什么是正确演法，却都默认存在唯一正解（pp. 398–399）。利奇-威尔金森认为，“演奏警察”（老师、乐评人、博主）以及可能被雇主拒绝的风险，让演奏者不敢创新（p. 399）。",
-        "new_en": "",
-        "new_zh": "",
-        "diff_summary": "新版 Q2 目前未包含此条（缺少战间期现代主义、Neue Sachlichkeit、Werktreue、早期 HIP 与“演奏警察”）。",
+        "new_en": "Cook traces the belief in one ‘right way’ to interwar modernism and Neue Sachlichkeit, consolidated in performance thinking through Stravinsky, with ethically charged terms such as Werktreue and authenticity framing performance debates. Early HIP and mainstream musicians disagreed over what the right way was, not whether one existed (pp. 398–399). Leech-Wilkinson adds ‘performance police’ (teachers, critics, bloggers) and the rejection of innovators by potential employers deter innovation (p. 399).",
+        "new_zh": "库克把“只有一种正确演法”的观念追溯到战间期现代主义与新客观主义（借由斯特拉文斯基在演奏观念中固化下来），像“忠于作品”和“本真性”等带道德色彩的术语主导了演奏争论。早期的本真演奏派与主流音乐家争论的是“什么是正确演法”，而非“是否存在唯一正解”（pp. 398–399）。利奇-威尔金森补充说，“演奏警察”（老师、乐评人、博主）以及潜在雇主对创新者的排斥阻碍了创新（p. 399）。",
+        "diff_summary": "把超长第一句拆成两句，并用 “disagreed over what the right way was, not whether one existed” 精准还原 Cook 的核心对照，可读性明显提升。",
         "issues": [
           {
-            "level": "high",
-            "tag": "范围缺漏",
-            "detail": "Q2 要求覆盖 pp. 391–402，缺少此条将直接遗漏现代主义与“唯一正确演法”核心论点，必须补齐。"
+            "level": "ok",
+            "tag": "结构优化",
+            "detail": "拆句清晰、论点精准，页码（pp. 398–399, p. 399）完全准确。"
+          },
+          {
+            "level": "low",
+            "tag": "补 that 更顺",
+            "detail": "第三句 “Leech-Wilkinson adds ‘performance police’ ... deter innovation” 建议补上 that（adds that ...），并把 “rejection of innovators ... deter innovation” 略去一处 innovat- 重复。"
           }
         ],
-        "q4_impact": "【直接冲突】导致 Q4 第 1 段 “ten points” 计数失效，且缺失与 Sample Notes 第 14–15 条的对应内容。",
+        "q4_impact": "已补齐 pp. 398–399，与当前 Q4 完全兼容，无冲突。",
         "targets": [
           {
             "type": "cook",
@@ -1912,24 +1917,34 @@ window.WORKBENCH_DATA = {
         "pages": "pp. 399–400",
         "spanType": "cross",
         "spanLabel": "跨页 + 跨段 · p. 399 第 2–3 段 → p. 400 第 1 段",
-        "severity": "missing",
+        "severity": "warn",
         "badges": [
-          "新版缺失",
-          "缺 pp. 399–400"
+          "粘贴重复错字(必改)",
+          "2处语法错误(必改)"
         ],
         "old_en": "In Sellars’s The Marriage of Figaro set in a Trump Tower apartment, the staging is modernised while the music stays faithful to text, tradition, and the composer’s intentions, which Taruskin calls a ‘pseudo-ethics’ (p. 399). Citing Leech-Wilkinson and Doğantan-Dack’s extreme-tempo experiments, Cook suggests classical music still makes sense under radical changes (p. 400).",
         "old_zh": "在塞拉斯把背景搬进特朗普大厦公寓的《费加罗的婚礼》中，舞台布景彻底现代化了，音乐演奏却依然恪守乐谱文本、传统与作曲家意图——塔鲁斯金把这种做法称为“伪伦理”（p. 399）。库克引用利奇-威尔金森与多安坦-达克的极端速度实验，指出古典音乐即便经过激进改动，依然能够成立（p. 400）。",
-        "new_en": "",
-        "new_zh": "",
-        "diff_summary": "新版 Q2 目前未包含此条（缺少 Sellars 特朗普大厦版《费加罗》、Taruskin “伪伦理”与极端速度实验）。",
+        "new_en": "In Sellars’s The Marriage of Figaro, set in a Trump Tower apartment, the staging is modernised while the music keeps performed according to an aesthetic of faithfulness to text, tradition, and the composer’s intentionsfaithful to text, tradition, and the composer’s intentions, which Taruskin calls a ‘pseudo-ethics’ (p. 399). Citing Leech-Wilkinson and Doğantan-Dack’s extreme-tempo experiments, Cook argues that classical music can still makes sense under radical changes (p. 400).",
+        "new_zh": "在塞拉斯搬进特朗普大厦公寓的《费加罗的婚礼》中，舞台布景现代化了，音乐却依然按照忠于文本、传统与作曲家意图的审美来演奏——塔鲁斯金称之为“伪伦理”（p. 399）。库克引用利奇-威尔金森与多安坦-达克的极端速度实验，主张古典音乐在激进改动下依然能够成立（p. 400）。",
+        "diff_summary": "内容和页码与原文完全一致，但改写过程中引入了 1 处明显的重复粘贴错字和 2 处硬语法错误，提交前务必修正。",
         "issues": [
           {
             "level": "high",
-            "tag": "范围缺漏",
-            "detail": "缺少 pp. 399–400 关键论据，必须补齐。"
+            "tag": "复制粘贴重复(必改)",
+            "detail": "“intentionsfaithful to text, tradition, and the composer’s intentions” 把整段短语重复粘了一遍且连空格都漏了，必须删去重复部分。"
+          },
+          {
+            "level": "high",
+            "tag": "语法错误(必改)",
+            "detail": "“the music keeps performed” 不符合英语用法，应改为 “continues to be performed” 或 “remains performed”。"
+          },
+          {
+            "level": "high",
+            "tag": "语法错误(必改)",
+            "detail": "“can still makes sense” 情态动词 can 后必须接动词原形，应改为 “can still make sense”。"
           }
         ],
-        "q4_impact": "【直接冲突】导致 Q4 第 1 段 “ten points” 计数失效，且失去与 Sample Notes 第 16–17 条的对照基础。",
+        "q4_impact": "核心事实与 Q4 对 Sample Notes 第 16 条的批评一致，但上述 3 处低级笔误必须先修掉。",
         "targets": [
           {
             "type": "cook",
@@ -1953,24 +1968,29 @@ window.WORKBENCH_DATA = {
         "pages": "pp. 400–402",
         "spanType": "cross",
         "spanLabel": "跨页 + 跨段 · p. 400 末段 → p. 401 → p. 402 页首",
-        "severity": "missing",
+        "severity": "ok",
         "badges": [
-          "新版缺失",
-          "直接撞车 Q4 第 1 段"
+          "补齐 Moreschi & 多元主义",
+          "轻微重复可润色"
         ],
         "old_en": "Moreschi’s 1902 recordings reveal a style documents could not predict, while orthodoxy excludes preluding (pp. 400–401). Drawing on Hamilton and Goehr’s ideals, Cook argues for pluralism: many viable approaches exist, with consequences to evaluate (pp. 401–402).",
         "old_zh": "莫雷斯基1902年的录音揭示了一种光靠文献根本预测不到的演唱风格，而当今正统观念却把“即兴前奏引子”排斥在外（pp. 400–401）。借用汉密尔顿与格尔的理念，库克主张走向多元主义：可行的演奏方式有很多种，关键在于去评估各自带来的后果（pp. 401–402）。",
-        "new_en": "",
-        "new_zh": "",
-        "diff_summary": "新版 Q2 目前未包含此条（缺少 Moreschi 1902 录音、preluding、Hamilton 与 Goehr 多元主义）。",
+        "new_en": "Moreschi’s 1902 recordings reveal a performance style that documents could not predict, while present-day orthodoxy excludes practices such as preluding that were at one time common (pp. 400–401). Discussing Hamilton’s pluralism and Goehr’s ideals, Cook argues against generally applicable answers and argues instead for pluralism: many viable approaches exist, each with consequences to evaluate (pp. 401–402).",
+        "new_zh": "莫雷斯基1902年的录音展现了一种文献无法预测的演唱风格，而当今正统观念排斥像即兴前奏这样曾经普遍的做法（pp. 400–401）。在讨论汉密尔顿的多元主义与格尔的理想时，库克反对寻找放之四海而皆准的标准答案，转而主张多元主义：存在多种可行的演法，每种都有待评估的后果（pp. 401–402）。",
+        "diff_summary": "补全了 preluding 的历史背景，并明确写出了 Cook “反对放之四海而皆准的标准答案（generally applicable answers）”，比老版更贴合 p. 401–402 的收尾逻辑。",
         "issues": [
           {
-            "level": "high",
-            "tag": "致命缺漏",
-            "detail": "不仅是 Cook 本节（pp. 391–402）的最终落脚点，更是 Q4 第 1 段点名引用的 “my point 10” 所在位置，必须补齐。"
+            "level": "ok",
+            "tag": "与 Q4 完全对齐",
+            "detail": "保留了第 10 条的 Moreschi 1902 录音与 pluralism，彻底消除了此前与 Q4 第 1 段的冲突。"
+          },
+          {
+            "level": "low",
+            "tag": "措辞微重复",
+            "detail": "第二句中 pluralism 和 argues 各重复出现两次；“that were at one time common” 也可简写为 “once-common practices such as preluding” 以避免贴近原文。"
           }
         ],
-        "q4_impact": "【严重直接冲突】Q4 第 1 段明确写了 “to his call for pluralism” 以及 “my point 10 includes Moreschi’s 1902 recordings (p. 400)”，若新版缺此条，Q4 将直接穿帮。",
+        "q4_impact": "【解除冲突】与 Q4 第 1 段的 “ten points”、“my point 10 includes Moreschi’s 1902 recordings” 及 “call for pluralism” 完全对齐！",
         "targets": [
           {
             "type": "cook",
