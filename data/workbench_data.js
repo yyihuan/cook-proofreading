@@ -379,6 +379,12 @@ window.WORKBENCH_DATA = {
       "zh": "5. 库克说古典听众正在消亡……他把高保真音乐厅称为“低配版消声室”，并把这与“再现范式”和“理想声音客体”联系起来。"
     },
     {
+      "id": "sn_6",
+      "label": "Sample Notes 第 6 条（单独拆分耳机聆听）",
+      "en": "6. Cook then goes on to say that if you want an intense listening experience for classical music you should use headphones, not sit in a concert hall.",
+      "zh": "6. 库克接着说，如果你想获得强烈的古典音乐聆听体验，应该用耳机听，而不是坐在音乐厅里。"
+    },
+    {
       "id": "sn_7",
       "label": "Sample Notes 第 7 条（核心误读：篡改 Ashby 的论点）",
       "en": "7. Cook quotes Ashby to show that recording has ‘embodied’ the problems of the traditional classical concert and so reinforced them. He gives examples of Babbitt and Gould who also thought that the concert was not as good as a recording for listening.",
@@ -1215,24 +1221,24 @@ window.WORKBENCH_DATA = {
       ]
     },
     "q4": {
-      "title": "Q4：自写笔记与 Sample Notes 对比及纠错（最终核定版 · 340词 / 不含页码329词 · 0破折号）",
+      "title": "Q4：自写笔记与 Sample Notes 对比及纠错（自然人话定稿 · 含页码 361 词 / 不含页码 347 词）",
       "groups": [
         {
-          "label": "第 1 段（4.1 共同主线、Moreschi 选材与具体分组差异）",
+          "label": "第 1 段（4.1 四维总起 + 选材取舍、页码与分组差异）",
           "sentences": [
             {
               "id": "q4-1",
-              "en": "Both my notes and the sample notes follow Cook’s argument from Nonclassical’s club nights through his concert-hall critique to pluralism, but differ in selection and organisation.",
-              "zh": "我的笔记和范例笔记都顺着库克的论证主线展开：从 Nonclassical 的俱乐部之夜，到他对传统音乐厅的批判，最后落到多元主义；但两者在选材取舍和组织方式上有所不同。",
+              "en": "Both my notes and the sample notes follow Cook’s argument from Nonclassical’s remixes and club nights through his concert-hall critique to pluralism, but differ in selection, organisation, attribution, and accuracy.",
+              "zh": "我的笔记和范例笔记都顺着库克的论证主线展开：从 Nonclassical 的混音与俱乐部之夜，到他对传统音乐厅的批判，最后落到多元主义；但两者在选材取舍、组织方式、引述归属和理解准确度四个方面有所不同。",
               "spanType": "cross",
               "spanLabel": "跨条总括 · Sample Notes 第 1–2、5、19 条",
               "targets": [
                 {
                   "type": "sample",
                   "paraId": "sn_1_2",
-                  "btn": "看 Sample 第1–2条（Nonclassical）",
-                  "enMatch": "non-classical runs club nights in London",
-                  "zhMatch": "non-classical 还在伦敦办俱乐部之夜"
+                  "btn": "看 Sample 第1–2条（混音与俱乐部之夜）",
+                  "enMatch": "Non-classical and talks about the labels approach to remixes.\n2. As well as being a label, non-classical runs club nights in London.",
+                  "zhMatch": "Non-classical 的厂牌并谈了它的混音做法。\n2. 除了做厂牌，non-classical 还在伦敦办俱乐部之夜"
                 },
                 {
                   "type": "sample",
@@ -1249,19 +1255,19 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "多元主义是关键词"
                 }
               ],
-              "explain": "简明概括两份笔记的共同主线（回应 Q4.1）。"
+              "explain": "保留四维总起（不写“内容和结构”废话），起点补齐 remixes and club nights，与新 Q2 第 1 条及 Sample 第 1 条对齐。"
             },
             {
               "id": "q4-3",
-              "en": "My point 10 includes Moreschi’s 1902 recordings to show written sources could not predict his style (p. 400), whereas the sample notes jump from performance experiments to preluding (points 17–18) and omit Moreschi.",
-              "zh": "我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献预测不出他的风格（p. 400）；而范例笔记从演奏实验直接跳到了即兴前奏（第17–18条），略去了莫雷斯基。",
+              "en": "My point 10 includes Moreschi’s 1902 recordings to show written sources could not predict that performance style (p. 400), whereas the sample notes jump from performance experiments to preluding (points 17–18) and omit Moreschi.",
+              "zh": "我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献预测不出那种演唱风格（p. 400）；而范例笔记从演奏实验直接跳到了即兴前奏（第17–18条），略去了莫雷斯基。",
               "spanType": "cross",
               "spanLabel": "跨源对比 · Sample 第 17–18 条 vs Cook p. 400 末段",
               "targets": [
                 {
                   "type": "sample",
                   "paraId": "sn_17",
-                  "btn": "看 Sample 第17条（演奏实验）",
+                  "btn": "看 Sample 第17条（泛泛提及演奏实验）",
                   "enMatch": "other scholars who work on performance possibilities",
                   "zhMatch": "他举了其他学者做演奏实验的例子"
                 },
@@ -1280,14 +1286,14 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "阉伶歌手莫雷斯基（Moreschi）1902年在梵蒂冈留下的录音，在现代人听来十分奇特：你分不清其中多少是装饰音、多少是紧张颤抖，但无论如何，光靠书面文献是绝对预测不出这种演唱风格的。"
                 }
               ],
-              "explain": "【跨源对比】以 For example 自然引出选材侧重点的差异，朴素客观。"
+              "explain": "【跨源对比】改用 that performance style，与 Cook p. 400 及新 Q2 第 10 条完全同口径。"
             },
             {
               "id": "q4-4",
-              "en": "The sample notes also follow the chapter sequentially across twenty points, often starting with ‘Cook then’ or ‘He then’, whereas my ten points group linked evidence, combining headphones, Ashby, Babbitt, and Gould in point 5 instead of splitting them across points 6–7.",
-              "zh": "范例笔记还按章节顺序逐条记了20条，常以“Cook then”或“He then”开头；而我的10条笔记将相关论据归并在一起，比如在第5条中把耳机聆听、阿什比、巴比特和古尔德合在一起，而不是拆在第6–7条。",
+              "en": "The sample notes follow the section sequentially across twenty points without page numbers, often starting with ‘Cook then’ or ‘He then’, while my ten points include page numbers and group linked evidence, putting headphone listening with Ashby, Babbitt, and Gould in my point 5 rather than splitting them across points 6–7 of the sample notes.",
+              "zh": "范例笔记按这一小节的顺序逐条记了20条且未标页码，常以“Cook then”或“He then”开头；而我的10条笔记全程标注页码并归并相关论据，在我的第5条中把耳机聆听的讨论与阿什比、巴比特和古尔德的观点合在一起，而不是像范例笔记那样拆在第6–7条。",
               "spanType": "cross",
-              "spanLabel": "跨条结构对比 · Sample 第 3–4、8–9 条等",
+              "spanLabel": "跨条结构对比 · Sample 第 3–4、6–7、8–9 条",
               "targets": [
                 {
                   "type": "sample",
@@ -1298,25 +1304,39 @@ window.WORKBENCH_DATA = {
                 },
                 {
                   "type": "sample",
+                  "paraId": "sn_6",
+                  "btn": "看 Sample 第6条（耳机聆听）",
+                  "enMatch": "use headphones, not sit in a concert hall",
+                  "zhMatch": "应该用耳机听，而不是坐在音乐厅里"
+                },
+                {
+                  "type": "sample",
+                  "paraId": "sn_7",
+                  "btn": "看 Sample 第7条（Ashby/Babbitt/Gould）",
+                  "enMatch": "Cook quotes Ashby",
+                  "zhMatch": "库克引用阿什比"
+                },
+                {
+                  "type": "sample",
                   "paraId": "sn_8_9",
                   "btn": "看 Sample 第8–9条（He then）",
                   "enMatch": "He then cites Huang and Krumhansl’s study",
                   "zhMatch": "他接着引用了黄与克鲁姆汉斯尔"
                 }
               ],
-              "explain": "拆成两句、零破折号；用平实的 Cook’s own views 替代抽象词，并为下段第 2 条的具体举证埋下伏笔。"
+              "explain": "修正 chapter → section；补上两份笔记有无页码的对比铺垫，消除第 2 段提页码时的跳步；同时去掉冗余 also。"
             }
           ]
         },
         {
-          "label": "第 2 段（4.2 引述归属、核心误读与对应改法）",
+          "label": "第 2 段（4.2 引述归属、核心论点误读与具体改法）",
           "sentences": [
             {
               "id": "q4-6",
-              "en": "In the sample notes, attribution and quotation are inconsistent: point 2 copies Nonclassical’s website sentence on why the night succeeds almost verbatim unquoted, then rephrases Prokofiev (via Battle) on DJs warming up crowds while attributing both to Cook (p. 392).",
-              "zh": "在范例笔记中，引述归属和引号使用前后不一：第2条几乎逐字照抄了 Nonclassical 官网上解释俱乐部之夜为何成功的那句话却未加引号，接着又改写了普罗科菲耶夫（经 Battle 转述）关于 DJ 热场的话，却把两者都算给了库克（p. 392）。",
+              "en": "The main problems with the sample notes are attribution and accuracy. Point 2 copies Nonclassical’s website sentence on why the night succeeds almost verbatim without quotation marks, then rephrases Prokofiev (via Battle) on DJs warming up crowds while attributing both to Cook (p. 392). Using quotation marks for copied phrases and adding original speakers alongside page numbers would fix this.",
+              "zh": "范例笔记的主要问题出在引述归属和准确度上。第2条几乎逐字照抄了 Nonclassical 官网上解释俱乐部之夜为何成功的那句话却未加引号，接着又改写了普罗科菲耶夫（经 Battle 转述）关于 DJ 热场的话，却把两者都算给了库克（p. 392）。给沿用的原文短语加上引号，并补上原始发言人与页码，就能解决这一问题。",
               "spanType": "cross",
-              "spanLabel": "跨段衔接 + 跨源核对 · Sample 第 2 条 vs Cook p. 392",
+              "spanLabel": "跨段 + 跨源核对 · Sample 第 2 条 vs Cook p. 392 第 1–2 段",
               "targets": [
                 {
                   "type": "sample",
@@ -1340,36 +1360,12 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "正如普罗科菲耶夫解释的：“请 DJ 的用意，是用带有当代古典音色的背景音乐（主要是混音版）帮大家进入状态，这样等乐手真正登台时，观众已经热身完毕，心里充满期待”（Battle 2010）。"
                 }
               ],
-              "explain": "用朴素的 First, as mentioned above 自然承接上段末句，同时保留了原版接地气的 attribution and quotation are inconsistent。"
-            },
-            {
-              "id": "q4-7",
-              "en": "Point 4 likewise copies ‘big beasts of the classical music establishment’ unquoted (p. 393); quoting copied phrases, naming original speakers, and adding page numbers would fix these faults.",
-              "zh": "第4条同样未加引号照抄了 ‘big beasts of the classical music establishment’（p. 393）；给照抄的词句加上引号、标明原始发言人并补上页码，就能解决这类问题。",
-              "spanType": "cross",
-              "spanLabel": "跨源核对 · Sample 第 4 条 vs Cook p. 393 第 2 段",
-              "targets": [
-                {
-                  "type": "sample",
-                  "paraId": "sn_3_4",
-                  "btn": "看 Sample 第4条",
-                  "enMatch": "big beasts of the classical music establishment",
-                  "zhMatch": "some of the big beasts of the classical music establishment"
-                },
-                {
-                  "type": "cook",
-                  "paraId": "p393_2",
-                  "btn": "看 Cook p.393 第2段",
-                  "enMatch": "some of the big beasts of the classical music establishment",
-                  "zhMatch": "古典音乐界建制派大人物"
-                }
-              ],
-              "explain": "清晰收束第一类问题（归属与引号）并直接给出改进方案。"
+              "explain": "用更平实的 The main problems with the sample notes are attribution and accuracy 直接切入 4.2，去掉 AI 腔的 Turning to..."
             },
             {
               "id": "q4-9",
-              "en": "Several arguments are also misread: point 7 turns Ashby’s thesis that recording embodied absolute music (p. 394) into ‘the problems of the traditional classical concert’, and point 10’s vague ‘this’ makes the concert format sound like a twentieth-century invention rather than the ban on clapping between movements (p. 396).",
-              "zh": "还有多处论点被读歪：第7条把阿什比“录音体现了绝对音乐”的论点（p. 394）篡改成了“传统古典音乐会的问题”；第10条含糊的“this”让人误以为古典音乐会形式本身是20世纪发明的，而非“乐章间禁鼓掌”（p. 396）。",
+              "en": "Several key arguments are misread as well. Point 7 turns Ashby’s thesis that recording embodied absolute music (p. 394) into a claim about concert-hall problems, while point 10’s vague ‘this’ makes the concert format sound like a twentieth-century invention rather than the ban on clapping between movements (p. 396).",
+              "zh": "还有多处核心论点被读歪了。第7条把阿什比“录音体现了绝对音乐”的论点（p. 394）改写成了关于音乐厅问题的主张；第10条含糊的“this”让人误以为古典音乐会形式本身是20世纪发明的，而非“乐章间禁鼓掌”（p. 396）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨源核对 · Sample 第 7、10 条 vs Cook p. 394 & p. 396",
               "targets": [
@@ -1402,12 +1398,12 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "乐章之间禁止鼓掌（罗斯 2010 年指出，这其实是20世纪才发明的规矩）"
                 }
               ],
-              "explain": "【跨页+跨源】简洁清晰指出第 7、10 条的语义曲解。"
+              "explain": "将 into ‘the problems...’ 顺畅改为 into a claim about concert-hall problems。"
             },
             {
               "id": "q4-10a",
-              "en": "Point 14 claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398), whereas Cook says earlier ideas condensed into modernism.",
-              "zh": "第14条称现代主义“发明”了音乐会传统（还将 p. 398 原文的 ‘during the interwar years’ 错引为 ‘in the interwar years’），而库克说的是更早的观念凝聚成了现代主义。",
+              "en": "In point 14, the writer claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398), whereas Cook says earlier ideas condensed into modernism.",
+              "zh": "在第14条中，作者声称现代主义“发明”了音乐会传统（还将 p. 398 原文的 ‘during the interwar years’ 错引为 ‘in the interwar years’），而库克说的是更早的观念凝聚成了现代主义。",
               "spanType": "cross",
               "spanLabel": "跨源核对 · Sample 第 14 条 vs Cook p. 398 第 2 段",
               "targets": [
@@ -1426,14 +1422,14 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "吸收了早期元素，但在20世纪上半叶、尤其是两次世界大战之间（during the interwar years），凝聚成了一套排他性的审美体系，即现代主义"
                 }
               ],
-              "explain": "独立成句，准确还原 Cook p. 398 主语（earlier entrenched ways of thinking condensed into modernism）。"
+              "explain": "保留你确认的精准主语（earlier ideas condensed into modernism），并用 In point 14 打破连续 Point X 句首重复。"
             },
             {
               "id": "q4-10b",
-              "en": "Point 16 distorts Cook’s contrast on Sellars’s Trump Tower Figaro, suggesting the music spoke to modern times when Cook stresses only the staging was modernised while the music stayed faithful to text, tradition, and the composer’s intentions (p. 399).",
-              "zh": "第16条曲解了库克拿塞拉斯特朗普大厦版《费加罗》做的对比：它听起来像说音乐与现代对话，而库克强调只有舞台布景现代化了，音乐演奏依然忠于文本、传统与作曲家意图（p. 399）。",
+              "en": "Likewise, point 16 distorts Cook’s point about Sellars’s The Marriage of Figaro set in a Trump Tower apartment, suggesting the music spoke to modern times when Cook stresses that the staging was modernised while the music stayed faithful to text, tradition, and the composer’s intentions (p. 399).",
+              "zh": "同样，第16条曲解了库克关于塞拉斯设在特朗普大厦公寓的《费加罗的婚礼》的观点：它听起来像说音乐与现代对话，而库克强调舞台布景实现了现代化，但音乐演奏依然忠于文本、传统与作曲家意图（p. 399）。",
               "spanType": "cross",
-              "spanLabel": "跨源核对 · Sample 第 16 条 vs Cook p. 399 第 3 段",
+              "spanLabel": "跨段 + 跨源核对 · Sample 第 16 条 vs Cook p. 399 第 2–3 段",
               "targets": [
                 {
                   "type": "sample",
@@ -1444,18 +1440,25 @@ window.WORKBENCH_DATA = {
                 },
                 {
                   "type": "cook",
+                  "paraId": "p399_2",
+                  "btn": "看 Cook p.399 第2段（Sellars 舞台现代化）",
+                  "enMatch": "The Marriage of Figaro set in a luxury apartment at New York’s Trump Tower—have provoked plenty of controversy: even critics favorably disposed to them, writes David Littlejohn (1992), … ‘have little or no trouble with his contemporary American restagings",
+                  "zhMatch": "把《费加罗的婚礼》搬进纽约特朗普大厦的豪华公寓——虽然引发了不少争议，但大卫·利特尔约翰（1992）指出，即便有些挑剔的评论家，对这种当代美国化舞台改编也并无异议"
+                },
+                {
+                  "type": "cook",
                   "paraId": "p399_3",
                   "btn": "看 Cook p.399 第3段",
                   "enMatch": "Yet the music in such productions continues to be performed according to a quite different aesthetic that prioritises faithfulness to the text, to tradition, and to the composer’s intentions or expectations.",
                   "zhMatch": "然而，这类前卫制作中的音乐演奏，依然遵循着一套截然不同的审美标准——把忠于乐谱文本、忠于传统、忠于作曲家的意图或期待放在首位。"
                 }
               ],
-              "explain": "独立成句，贴合 Sample Notes 原话（showed the music could speak to modern times）与 Cook 的反差原意，自然有力。"
+              "explain": "保留 distorts 力度，改掉略生硬的 contrast on，补全 The Marriage of Figaro 与 apartment 与新 Q2 第 9 条一致。"
             },
             {
               "id": "q4-10c",
-              "en": "Point 20 misgenders Lydia Goehr as ‘his’ and claims Cook disagrees with her, when he uses her two ideals to question favouring either as a general rule (pp. 401–402).",
-              "zh": "第20条把女学者莉迪亚·格尔误写为 ‘his’ 并称库克反对她，其实库克是借用她的两种理想来质疑把任何一种预先当作普遍准则（pp. 401–402）。",
+              "en": "Finally, point 20 misgenders Lydia Goehr as ‘his’ and claims Cook disagrees with her, when he uses her two ideals to question favouring either as a general rule (pp. 401–402).",
+              "zh": "最后，第20条把女学者莉迪亚·格尔误写为 ‘his’ 并称库克反对她，其实库克是借用她的两种理想来质疑把任何一种预先当作普遍准则（pp. 401–402）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨源核对 · Sample 第 20 条 vs Cook pp. 401–402",
               "targets": [
@@ -1468,44 +1471,29 @@ window.WORKBENCH_DATA = {
                 },
                 {
                   "type": "cook",
+                  "paraId": "p401_3",
+                  "btn": "看 Cook p.401 末段（反对普适准则）",
+                  "enMatch": "generally applicable answers",
+                  "zhMatch": "但还有一个更根本的问题——我的回答同样是“不”——那"
+                },
+                {
+                  "type": "cook",
                   "paraId": "p402_1",
                   "btn": "看 Cook p.402 页首（承 p.401）",
                   "enMatch": "favour Goehr’s perfect musical performance over her perfect performance of music, or vice versa",
                   "zhMatch": "把格尔（Goehr）的“完美的音乐演绎”凌驾于她提出的“对音乐的完美呈现”之上，或者反过来一样"
                 }
               ],
-              "explain": "零破折号，用自然括号点明 Goehr 两种理想的微妙差别，清晰收束论点误读部分。"
+              "explain": "用 Finally 打破句首重复，严格贴合 Cook p. 402 原文。"
             },
             {
               "id": "q4-11",
-              "en": "Checking claims against Cook’s wording would prevent these misreadings, while proofreading would catch slips like point 15’s fragment and ‘eggsells’ for ‘eggshells’ in point 17 (p. 400).",
-              "zh": "对照库克原文核查各处论点可以避免这些误读，而仔细校对则能捉出像第15条的残缺句以及第17条把 ‘eggshells’ 误拼成 ‘eggsells’（p. 400）这类表面笔误。",
-              "spanType": "cross",
-              "spanLabel": "跨条 + 跨源核对 · Sample 第 15、17 条 vs Cook p. 400",
-              "targets": [
-                {
-                  "type": "sample",
-                  "paraId": "sn_15",
-                  "btn": "看 Sample 第15条（残缺句）",
-                  "enMatch": "And the impact this had on innovation.",
-                  "zhMatch": "以及这对创新的影响"
-                },
-                {
-                  "type": "sample",
-                  "paraId": "sn_17",
-                  "btn": "看 Sample 第17条（eggsells）",
-                  "enMatch": "walking on eggsells",
-                  "zhMatch": "walking on eggsells"
-                },
-                {
-                  "type": "cook",
-                  "paraId": "p400_1",
-                  "btn": "看 Cook p.400 第1段（eggshells）",
-                  "enMatch": "perform it as if we were walking on eggshells",
-                  "zhMatch": "我们演奏它的时候简直像踩在蛋壳上一样小心翼翼"
-                }
-              ],
-              "explain": "改为完整的条件从句（主语为 the sample notes），零破折号，直接回应题目 4.2 的改进要求，收尾自然连贯。"
+              "en": "Separating Cook’s views from cited sources and checking his argument more carefully would avoid these misreadings, while basic proofreading would catch minor grammar and spelling slips.",
+              "zh": "把库克的观点与所引来源分开记录、并更仔细地核对他的论证，就能避免这些误读；而基本的校对也能捉出细小的语法和拼写失误。",
+              "spanType": "single",
+              "spanLabel": "总结性改进建议（无特定单条原文对照）",
+              "targets": [],
+              "explain": "概括性收尾句，不再逐条点名具体拼写或残缺句，因此不强行绑定右侧特定条目高亮。"
             }
           ]
         }
@@ -1515,7 +1503,7 @@ window.WORKBENCH_DATA = {
   "q4_diff": {
     "schema_version": "1.0",
     "title": "新老 Q4 逐处对比与修改说明（对应你的 5 条校对备注）",
-    "summary": "最终核定版 Q4 共 340 词（不含文内页码 329 词），0 个破折号：已删除 Goehr 括号简化解释、补入第 5 条 vs 第 6–7 条具体分组例证、修正第 14 条短语对称比较、限定第 2 条照抄范围、合并两段重复引导语并把改法直接对应到每类缺陷。",
+    "summary": "已恢复前一版收尾句（含 7 处书页标注 361 词 / 不含页码 347 词，0 个破折号），并移除尾句不再直接对应的右侧原文高亮。",
     "items": [
       {
         "id": "q4diff-1",
@@ -1525,36 +1513,43 @@ window.WORKBENCH_DATA = {
         "spanLabel": "跨源对比 · Sample 第 17–18 条 vs Cook p. 400 末段",
         "severity": "ok",
         "badges": [
-          "去“正确的废话”",
-          "更自然过渡"
+          "四维总起",
+          "对齐新版 Q2"
         ],
         "old_en": "They differ in content and structure. On content, my point 10 includes Moreschi’s 1902 recordings to show written sources could not predict his performance style (p. 400), whereas the sample notes move from a general mention of performance experiments straight to preluding (points 17–18) and omit Moreschi.",
         "old_zh": "两者的差异体现在内容和结构上。在内容方面，我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献无法预测他的演唱风格（p. 400）；而范例笔记从泛泛提及演奏实验直接跳到了即兴前奏（第17–18条），漏掉了莫雷斯基。",
-        "new_en": "Both my notes and the sample notes follow Cook’s argument from Nonclassical’s club nights through his concert-hall critique to pluralism, but differ in selection and organisation. My point 10 includes Moreschi’s 1902 recordings to show written sources could not predict his style (p. 400), whereas the sample notes jump from performance experiments to preluding (points 17–18) and omit Moreschi.",
-        "new_zh": "我的笔记和范例笔记都顺着库克的论证主线展开：从 Nonclassical 的俱乐部之夜，到他对传统音乐厅的批判，最后落到多元主义；但两者在选材取舍和组织方式上有所不同。 我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献预测不出他的风格（p. 400）；而范例笔记从演奏实验直接跳到了即兴前奏（第17–18条），略去了莫雷斯基。",
-        "diff_summary": "删去空洞的“内容和结构不同 / 侧重点和结构不同”，改为直接点明“选材取舍（what they choose to include）”与“组织方式（how they are organised）”，并用 For example 自然引出 Moreschi。",
+        "new_en": "Both my notes and the sample notes follow Cook’s argument from Nonclassical’s remixes and club nights through his concert-hall critique to pluralism, but differ in selection, organisation, attribution, and accuracy. My point 10 includes Moreschi’s 1902 recordings to show written sources could not predict that performance style (p. 400), whereas the sample notes jump from performance experiments to preluding (points 17–18) and omit Moreschi.",
+        "new_zh": "我的笔记和范例笔记都顺着库克的论证主线展开：从 Nonclassical 的混音与俱乐部之夜，到他对传统音乐厅的批判，最后落到多元主义；但两者在选材取舍、组织方式、引述归属和理解准确度四个方面有所不同。 我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献预测不出那种演唱风格（p. 400）；而范例笔记从演奏实验直接跳到了即兴前奏（第17–18条），略去了莫雷斯基。",
+        "diff_summary": "去掉空洞的“content and structure”，改为四维总起（selection, organisation, attribution, and accuracy），起点补齐 Nonclassical’s remixes and club nights，Moreschi 处收紧为 that performance style。",
         "issues": [
           {
             "level": "ok",
-            "tag": "去 AI 套话",
-            "detail": "不再说“一篇文章内容和结构不同”这种正确废话，逻辑自然顺畅。"
+            "tag": "结构清晰",
+            "detail": "第 1 段承接前两维（选材与组织），第 2 段承接后两维（归属与准确度），首尾呼应。"
           }
         ],
-        "q4_impact": "既直接回应了题目 4.1 的对比要求，又比“内容不一致”更客观准确。",
+        "q4_impact": "既避免“内容和结构不同”的正确废话，又与新版 Q2 第 1 条、第 10 条完全同口径。",
         "targets": [
           {
             "type": "sample",
             "paraId": "sn_17",
-            "btn": "看 Sample 第17条",
+            "btn": "看 Sample 第17条（演奏实验）",
             "enMatch": "other scholars who work on performance possibilities",
             "zhMatch": "他举了其他学者做演奏实验的例子"
+          },
+          {
+            "type": "sample",
+            "paraId": "sn_18",
+            "btn": "看 Sample 第18条（跳至 preluding）",
+            "enMatch": "He gives an example of ‘preluding’",
+            "zhMatch": "他举了“即兴前奏（preluding）”的例子"
           },
           {
             "type": "cook",
             "paraId": "p400_2",
             "btn": "看 Cook p.400 末段（Moreschi）",
-            "enMatch": "Moreschi’s Vatican recordings of 1902 reveal a performance practice that sounds bizarre to modern ears: it is impossible to be sure how much is to be understood as ornamentation and how much as nerves, but at all events the performance style could not possibly have been predicted on the basis of documentary sources.",
-            "zhMatch": "阉伶歌手莫雷斯基（Moreschi）1902年在梵蒂冈留下的录音，在现代人听来十分奇特：你分不清其中多少是装饰音、多少是紧张颤抖，但无论如何，光靠书面文献是绝对预测不出这种演唱风格的。"
+            "enMatch": "the performance style could not possibly have been predicted on the basis of documentary sources.",
+            "zhMatch": "光靠书面文献是绝对预测不出这种演唱风格的。"
           }
         ]
       },
@@ -1567,22 +1562,22 @@ window.WORKBENCH_DATA = {
         "severity": "ok",
         "badges": [
           "0 破折号",
-          "对称结构",
-          "平实用词"
+          "补齐页码铺垫",
+          "明确分组归属"
         ],
         "old_en": "Structurally, the sample notes move mechanically through twenty points, many opening with ‘Cook then’ or ‘He then’, while my notes group related ideas into ten points, add page numbers, and separate Cook’s voice from cited sources.",
         "old_zh": "结构上，范例笔记机械地拉了20条，很多条用“Cook then”或“He then”开头；而我的笔记把相关观点归拢成10条，补上页码，并区分了库克的声音与被引用来源。",
-        "new_en": "The sample notes also follow the chapter sequentially across twenty points, often starting with ‘Cook then’ or ‘He then’, whereas my ten points group linked evidence, combining headphones, Ashby, Babbitt, and Gould in point 5 instead of splitting them across points 6–7.",
-        "new_zh": "范例笔记还按章节顺序逐条记了20条，常以“Cook then”或“He then”开头；而我的10条笔记将相关论据归并在一起，比如在第5条中把耳机聆听、阿什比、巴比特和古尔德合在一起，而不是拆在第6–7条。",
-        "diff_summary": "去掉破折号并拆成两句，用平实的 Cook’s own views 替代 Cook’s voice，与下一句形成三项完整对称对比。",
+        "new_en": "The sample notes follow the section sequentially across twenty points without page numbers, often starting with ‘Cook then’ or ‘He then’, while my ten points include page numbers and group linked evidence, putting headphone listening with Ashby, Babbitt, and Gould in my point 5 rather than splitting them across points 6–7 of the sample notes.",
+        "new_zh": "范例笔记按这一小节的顺序逐条记了20条且未标页码，常以“Cook then”或“He then”开头；而我的10条笔记全程标注页码并归并相关论据，在我的第5条中把耳机聆听的讨论与阿什比、巴比特和古尔德的观点合在一起，而不是像范例笔记那样拆在第6–7条。",
+        "diff_summary": "将 chapter 修正为 section，在首段补齐“范例无页码 vs. 我的笔记有页码”的对比铺垫，并明确写出 my point 5 与 points 6–7 of the sample notes 的分组对照。",
         "issues": [
           {
             "level": "ok",
-            "tag": "消除 AI 味",
-            "detail": "零破折号、用词朴素自然，符合研一新生学术写作口吻。"
+            "tag": "消除跳步",
+            "detail": "先交代有无页码的事实差异，第 2 段再建议补页码时不再突兀；同时明确了两组编号归属。"
           }
         ],
-        "q4_impact": "同时为下一段第 1–2 句的具体举证铺平了过渡。",
+        "q4_impact": "用具体分组实例（耳机 + Ashby/Babbitt/Gould）替代抽象评价，更有说服力。",
         "targets": [
           {
             "type": "sample",
@@ -1590,6 +1585,20 @@ window.WORKBENCH_DATA = {
             "btn": "看 Sample 第3–4条（Cook then）",
             "enMatch": "Cook then gives a list",
             "zhMatch": "库克接着列举了"
+          },
+          {
+            "type": "sample",
+            "paraId": "sn_6",
+            "btn": "看 Sample 第6条（耳机聆听）",
+            "enMatch": "use headphones, not sit in a concert hall",
+            "zhMatch": "应该用耳机听，而不是坐在音乐厅里"
+          },
+          {
+            "type": "sample",
+            "paraId": "sn_7",
+            "btn": "看 Sample 第7条（Ashby/Babbitt/Gould）",
+            "enMatch": "Cook quotes Ashby",
+            "zhMatch": "库克引用阿什比"
           },
           {
             "type": "sample",
@@ -1608,22 +1617,22 @@ window.WORKBENCH_DATA = {
         "spanLabel": "跨段衔接 + 跨源核对 · Sample 第 2 条 vs Cook p. 392",
         "severity": "ok",
         "badges": [
-          "保留朴素口吻",
-          "自然承接上段"
+          "平实直入",
+          "去掉 AI 过渡腔"
         ],
         "old_en": "Several faults weaken the sample notes. Attribution and quotation are inconsistent: point 2 copies Nonclassical’s website on the night’s success almost verbatim without quotation marks, then rephrases Prokofiev’s comment (via Battle) on DJs warming up crowds while attributing both to Cook (p. 392).",
         "old_zh": "范例笔记存在几处明显硬伤。引述归属和引号使用不一致：第2条几乎原样照抄 Nonclassical 官网关于成功原因的话却没加引号，接着又改写普罗科菲耶夫（经 Battle 转述）的话，并把两者都算给库克（p. 392）。",
-        "new_en": "In the sample notes, attribution and quotation are inconsistent: point 2 copies Nonclassical’s website sentence on why the night succeeds almost verbatim unquoted, then rephrases Prokofiev (via Battle) on DJs warming up crowds while attributing both to Cook (p. 392). Point 4 likewise copies ‘big beasts of the classical music establishment’ unquoted (p. 393); quoting copied phrases, naming original speakers, and adding page numbers would fix these faults.",
-        "new_zh": "在范例笔记中，引述归属和引号使用前后不一：第2条几乎逐字照抄了 Nonclassical 官网上解释俱乐部之夜为何成功的那句话却未加引号，接着又改写了普罗科菲耶夫（经 Battle 转述）关于 DJ 热场的话，却把两者都算给了库克（p. 392）。 第4条同样未加引号照抄了 ‘big beasts of the classical music establishment’（p. 393）；给照抄的词句加上引号、标明原始发言人并补上页码，就能解决这类问题。",
-        "diff_summary": "去掉 AI 腔的 “blurred attribution”，恢复朴素的 “attribution and quotation are inconsistent”，只用简短的 “First, as mentioned above,” 就自然点明这是上段末句的具体例子。",
+        "new_en": "The main problems with the sample notes are attribution and accuracy. Point 2 copies Nonclassical’s website sentence on why the night succeeds almost verbatim without quotation marks, then rephrases Prokofiev (via Battle) on DJs warming up crowds while attributing both to Cook (p. 392). Using quotation marks for copied phrases and adding original speakers alongside page numbers would fix this.",
+        "new_zh": "范例笔记的主要问题出在引述归属和准确度上。第2条几乎逐字照抄了 Nonclassical 官网上解释俱乐部之夜为何成功的那句话却未加引号，接着又改写了普罗科菲耶夫（经 Battle 转述）关于 DJ 热场的话，却把两者都算给了库克（p. 392）。给沿用的原文短语加上引号，并补上原始发言人与页码，就能解决这一问题。",
+        "diff_summary": "用平实的 The main problems with the sample notes are attribution and accuracy 承接第一段后两维，聚焦第 2 条的照抄与错归说话人，并用自然句式提出加引号、补说话人与页码的改法。",
         "issues": [
           {
             "level": "ok",
-            "tag": "符合新手人设",
-            "detail": "既衔接了上一段，又保持了自然朴素的学生表达。"
+            "tag": "自然人话",
+            "detail": "去掉生硬的过渡套话与三连动名词排比，更符合研一新生口吻。"
           }
         ],
-        "q4_impact": "让 Q4 第 1 段和第 2 段的段落衔接逻辑大幅增强。",
+        "q4_impact": "自然过渡到 4.2 的缺陷批评与改进建议，且不显得像 AI 模板。",
         "targets": [
           {
             "type": "sample",
@@ -1661,17 +1670,17 @@ window.WORKBENCH_DATA = {
         ],
         "old_en": "Point 14 claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398) instead of condensing earlier ideas;",
         "old_zh": "第14条声称现代主义“发明”了音乐会传统（并把 p. 398 原文 ‘during the interwar years’ 错引为 ‘in the interwar years’），而不是凝聚了早期观念；",
-        "new_en": "Point 14 claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398), whereas Cook says earlier ideas condensed into modernism.",
-        "new_zh": "第14条称现代主义“发明”了音乐会传统（还将 p. 398 原文的 ‘during the interwar years’ 错引为 ‘in the interwar years’），而库克说的是更早的观念凝聚成了现代主义。",
-        "diff_summary": "从超长句拆出独立成句，主语严格贴合 Cook p. 398 原文（earlier entrenched ways of thinking condensed into modernism）。",
+        "new_en": "In point 14, the writer claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398), whereas Cook says earlier ideas condensed into modernism.",
+        "new_zh": "在第14条中，作者声称现代主义“发明”了音乐会传统（还将 p. 398 原文的 ‘during the interwar years’ 错引为 ‘in the interwar years’），而库克说的是更早的观念凝聚成了现代主义。",
+        "diff_summary": "独立成句并用 In point 14 打破句首重复，主语严格贴合 Cook p. 398 原文（earlier ideas condensed into modernism），保留 ‘in the interwar years’ 错引核查。",
         "issues": [
           {
             "level": "ok",
             "tag": "精准贴合原文",
-            "detail": "主语与时态完全忠实于 Cook p. 398 原文。"
+            "detail": "纠正了老版把 modernism 当作“凝聚”主语的细微偏差。"
           }
         ],
-        "q4_impact": "消除了原表述里把 modernism 当作“凝聚”主语的细微偏差。",
+        "q4_impact": "既准确还原 Cook 原意，又让段落句式更有变化。",
         "targets": [
           {
             "type": "sample",
@@ -1694,25 +1703,25 @@ window.WORKBENCH_DATA = {
         "point": 5,
         "pages": "Q4 第 2 段 · 对应备注 q4-10（第 16 点）",
         "spanType": "cross",
-        "spanLabel": "跨源核对 · Sample 第 16 条 vs Cook p. 399 第 3 段",
+        "spanLabel": "跨段 + 跨源核对 · Sample 第 16 条 vs Cook p. 399 第 2–3 段",
         "severity": "ok",
         "badges": [
           "0 破折号",
-          "贴合原文反差"
+          "补齐第2–3段反差"
         ],
         "old_en": "point 16 misses that in Sellars’s Figaro set in a Trump Tower apartment, the music stayed faithful to text, tradition, and the composer’s intentions (p. 399);",
         "old_zh": "第16条漏掉了在塞拉斯特朗普大厦版《费加罗》中，音乐依然忠于乐谱文本、传统和作曲家意图（p. 399）；",
-        "new_en": "Point 16 distorts Cook’s contrast on Sellars’s Trump Tower Figaro, suggesting the music spoke to modern times when Cook stresses only the staging was modernised while the music stayed faithful to text, tradition, and the composer’s intentions (p. 399).",
-        "new_zh": "第16条曲解了库克拿塞拉斯特朗普大厦版《费加罗》做的对比：它听起来像说音乐与现代对话，而库克强调只有舞台布景现代化了，音乐演奏依然忠于文本、传统与作曲家意图（p. 399）。",
-        "diff_summary": "独立成句，直接对照 Sample Notes 原话（showed the music could speak to modern times）与 Cook 强调的“音乐死守传统 vs 舞台现代化”反差。",
+        "new_en": "Likewise, point 16 distorts Cook’s point about Sellars’s The Marriage of Figaro set in a Trump Tower apartment, suggesting the music spoke to modern times when Cook stresses that the staging was modernised while the music stayed faithful to text, tradition, and the composer’s intentions (p. 399).",
+        "new_zh": "同样，第16条曲解了库克关于塞拉斯设在特朗普大厦公寓的《费加罗的婚礼》的观点：它听起来像说音乐与现代对话，而库克强调舞台布景实现了现代化，但音乐演奏依然忠于文本、传统与作曲家意图（p. 399）。",
+        "diff_summary": "保留 distorts 力度，改掉略生硬的 contrast on，补全剧名 The Marriage of Figaro 与 Trump Tower apartment，完整呈现 Cook p. 399 第 2–3 段“舞台现代化 vs. 音乐仍忠于传统”的反差。",
         "issues": [
           {
             "level": "ok",
-            "tag": "自然有力",
-            "detail": "不再堆砌长从句，平实直接地点破曲解。"
+            "tag": "贴合原文转折",
+            "detail": "直指 Sample 第 16 条把舞台当代化误读成音乐呼应现代的核心偏差。"
           }
         ],
-        "q4_impact": "显著提升了对 Sample Notes 核心误读的批判力度。",
+        "q4_impact": "与新版 Q2 第 9 条完全一致，批判力度到位。",
         "targets": [
           {
             "type": "sample",
@@ -1720,6 +1729,13 @@ window.WORKBENCH_DATA = {
             "btn": "看 Sample 第16条",
             "enMatch": "performances of Mozart in Trump Tower were controversial but showed that the music could speak to modern times.",
             "zhMatch": "特朗普大厦版莫扎特虽有争议，但说明音乐能与现代对话"
+          },
+          {
+            "type": "cook",
+            "paraId": "p399_2",
+            "btn": "看 Cook p.399 第2段（Sellars 舞台现代化）",
+            "enMatch": "The Marriage of Figaro set in a luxury apartment at New York’s Trump Tower—have provoked plenty of controversy: even critics favorably disposed to them, writes David Littlejohn (1992), … ‘have little or no trouble with his contemporary American restagings",
+            "zhMatch": "把《费加罗的婚礼》搬进纽约特朗普大厦的豪华公寓——虽然引发了不少争议，但大卫·利特尔约翰（1992）指出，即便有些挑剔的评论家，对这种当代美国化舞台改编也并无异议"
           },
           {
             "type": "cook",
@@ -1739,21 +1755,21 @@ window.WORKBENCH_DATA = {
         "severity": "ok",
         "badges": [
           "0 破折号",
-          "自然括号解释"
+          "去掉多余括号解释"
         ],
         "old_en": "and point 20 misgenders Lydia Goehr as ‘his’ while claiming Cook disagrees with her, when he uses her two ideals to question making either a universal rule (pp. 401–402).",
         "old_zh": "第20条把莉迪亚·格尔误写成男性 ‘his’，还说库克反对她，其实库克是借用她的两种理想来质疑把任何一种变成普适规则（pp. 401–402）。",
-        "new_en": "Point 20 misgenders Lydia Goehr as ‘his’ and claims Cook disagrees with her, when he uses her two ideals to question favouring either as a general rule (pp. 401–402).",
-        "new_zh": "第20条把女学者莉迪亚·格尔误写为 ‘his’ 并称库克反对她，其实库克是借用她的两种理想来质疑把任何一种预先当作普遍准则（pp. 401–402）。",
-        "diff_summary": "去掉破折号，改用自然括号简明点出 Goehr 两种理想的差别，独立成句收束误读部分。",
+        "new_en": "Finally, point 20 misgenders Lydia Goehr as ‘his’ and claims Cook disagrees with her, when he uses her two ideals to question favouring either as a general rule (pp. 401–402).",
+        "new_zh": "最后，第20条把女学者莉迪亚·格尔误写为 ‘his’ 并称库克反对她，其实库克是借用她的两种理想来质疑把任何一种预先当作普遍准则（pp. 401–402）。",
+        "diff_summary": "删除对 Goehr 两种理想不准确的括号简化解释，保留 her two ideals，并将 Cook 的立场精准收紧为质疑把其中任何一种预先当作普遍准则（pp. 401–402）。",
         "issues": [
           {
             "level": "ok",
-            "tag": "清晰易读",
-            "detail": "去掉破折号后明显更像人类学术写作。"
+            "tag": "严格忠实原文",
+            "detail": "不超出章节片段过度解读，与 Q2 第 10 条的 against generally applicable answers 保持一致。"
           }
         ],
-        "q4_impact": "既点出了 Sample 第 20 条的双重错误，又向阅卷老师展示了你真正读懂了 Goehr 与全章主旨的呼应。",
+        "q4_impact": "既指出性别误写与立场误读，又严格守住文本边界。",
         "targets": [
           {
             "type": "sample",
@@ -1764,8 +1780,15 @@ window.WORKBENCH_DATA = {
           },
           {
             "type": "cook",
+            "paraId": "p401_3",
+            "btn": "看 Cook p.401 末段（反对普适准则）",
+            "enMatch": "generally applicable answers",
+            "zhMatch": "但还有一个更根本的问题——我的回答同样是“不”——那"
+          },
+          {
+            "type": "cook",
             "paraId": "p402_1",
-            "btn": "看 Cook p.402 页首（Goehr）",
+            "btn": "看 Cook p.402 页首（Goehr 两种理想）",
             "enMatch": "favour Goehr’s perfect musical performance over her perfect performance of music, or vice versa",
             "zhMatch": "把格尔（Goehr）的“完美的音乐演绎”凌驾于她提出的“对音乐的完美呈现”之上，或者反过来一样"
           }
@@ -1775,49 +1798,27 @@ window.WORKBENCH_DATA = {
         "id": "q4diff-7",
         "point": 7,
         "pages": "Q4 第 2 段尾 · 对应备注 q4-11",
-        "spanType": "cross",
-        "spanLabel": "跨条 + 跨源核对 · Sample 第 15、17 条 vs Cook p. 400",
+        "spanType": "single",
+        "spanLabel": "总结性改进建议（无特定单条原文对照）",
         "severity": "ok",
         "badges": [
-          "完整条件主句",
-          "0 破折号"
+          "去过细挑刺",
+          "自然收尾"
         ],
         "old_en": "Checking Cook’s wording and fixing slips like ‘eggsells’ and the point 15 fragment would resolve these issues.",
         "old_zh": "核对库克原文措辞并修正像 ‘eggsells’ 和第15条残缺句这样的小错，就能解决这些问题。",
-        "new_en": "Checking claims against Cook’s wording would prevent these misreadings, while proofreading would catch slips like point 15’s fragment and ‘eggsells’ for ‘eggshells’ in point 17 (p. 400).",
-        "new_zh": "对照库克原文核查各处论点可以避免这些误读，而仔细校对则能捉出像第15条的残缺句以及第17条把 ‘eggshells’ 误拼成 ‘eggsells’（p. 400）这类表面笔误。",
-        "diff_summary": "改为完整的条件从句（If the sample notes were checked... these problems could be avoided），去掉破折号，主语清晰、收尾自然。",
+        "new_en": "Separating Cook’s views from cited sources and checking his argument more carefully would avoid these misreadings, while basic proofreading would catch minor grammar and spelling slips.",
+        "new_zh": "把库克的观点与所引来源分开记录、并更仔细地核对他的论证，就能避免这些误读；而基本的校对也能捉出细小的语法和拼写失误。",
+        "diff_summary": "把泛泛的核对措辞改为具体做法（区分库克观点与所引来源、更仔细核对论证），并将过细的第 15 条残缺句与 ‘eggsells’ 拼写举例概括为 minor grammar and spelling slips。",
         "issues": [
           {
             "level": "ok",
-            "tag": "直接回应 4.2",
-            "detail": "彻底消除动名词主语带来的生硬与突兀感。"
+            "tag": "符合学生视角",
+            "detail": "不再像机器校对般逐字挑错，收尾克制自然，且统一了 would 情态时态。"
           }
         ],
-        "q4_impact": "把 Q4.2 的 “how can they be improved?” 完整收束，不再显得像临时补丁。",
-        "targets": [
-          {
-            "type": "sample",
-            "paraId": "sn_15",
-            "btn": "看 Sample 第15条（残缺句）",
-            "enMatch": "And the impact this had on innovation.",
-            "zhMatch": "以及这对创新的影响"
-          },
-          {
-            "type": "sample",
-            "paraId": "sn_17",
-            "btn": "看 Sample 第17条（eggsells）",
-            "enMatch": "walking on eggsells",
-            "zhMatch": "walking on eggsells"
-          },
-          {
-            "type": "cook",
-            "paraId": "p400_1",
-            "btn": "看 Cook p.400 第1段（eggshells）",
-            "enMatch": "perform it as if we were walking on eggshells",
-            "zhMatch": "我们演奏它的时候简直像踩在蛋壳上一样小心翼翼"
-          }
-        ]
+        "q4_impact": "自然收束 4.2 的改进建议，同时精简了字数。",
+        "targets": []
       }
     ]
   }
