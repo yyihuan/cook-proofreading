@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Cook《Beyond Reproduction》逐句中英对照校对工作台（Q2 / 新老对比 / Q3 / Q4）</title>
+<title>Cook《Beyond Reproduction》逐句中英对照校对工作台（Q2 新版 / Q3 / Q4 / 新老 Q4 对比）</title>
 <style>
   :root {
     --bg: #f4f6f9;
@@ -273,10 +273,10 @@
     <div class="brand">
       <h1>Cook《Beyond Reproduction》逐句校对工作台</h1>
       <div class="tabs">
-        <button class="tab-btn active" data-tab="q2">Q2 笔记(老版) <span class="tag-mini" id="cnt-q2">0/20</span></button>
-        <button class="tab-btn diff-tab" data-tab="q2_diff">新老 Q2 对比 <span class="tag-mini" id="cnt-q2_diff">0/10</span></button>
+        <button class="tab-btn active" data-tab="q2">Q2 笔记(新版) <span class="tag-mini" id="cnt-q2">0/20</span></button>
         <button class="tab-btn" data-tab="q3">Q3 批判阅读 <span class="tag-mini" id="cnt-q3">0/10</span></button>
-        <button class="tab-btn" data-tab="q4">Q4 笔记对比 <span class="tag-mini" id="cnt-q4">0/11</span></button>
+        <button class="tab-btn" data-tab="q4">Q4 笔记对比(新版) <span class="tag-mini" id="cnt-q4">0/11</span></button>
+        <button class="tab-btn diff-tab" data-tab="q4_diff">新老 Q4 对比 <span class="tag-mini" id="cnt-q4_diff">0/7</span></button>
       </div>
     </div>
     <div class="file-bar">
@@ -332,7 +332,7 @@ if (!window.WORKBENCH_DATA) {
 const COOK_PAGES = window.WORKBENCH_DATA.cook_pages;
 const SAMPLE_NOTES = window.WORKBENCH_DATA.sample_notes;
 const ASSIGNMENTS = window.WORKBENCH_DATA.assignments;
-const Q2_DIFF = window.WORKBENCH_DATA.q2_diff;
+const Q4_DIFF = window.WORKBENCH_DATA.q4_diff;
 
 const LS_BACKUP_KEY = "cook_proofreading_notes_backup_v1";
 let currentTab = "q2";
@@ -357,13 +357,13 @@ try {
 } catch (e) {}
 
 function getSentencesForTab(tab) {
-  if (tab === "q2_diff") return Q2_DIFF.items;
+  if (tab === "q4_diff") return Q4_DIFF.items;
   const arr = [];
   ASSIGNMENTS[tab].groups.forEach(g => g.sentences.forEach(s => arr.push({ ...s, groupLabel: g.label })));
   return arr;
 }
 function findItem(id) {
-  const diffFound = Q2_DIFF.items.find(x => x.id === id);
+  const diffFound = Q4_DIFF.items.find(x => x.id === id);
   if (diffFound) return { kind: "diff", item: diffFound };
   for (const tab of ["q2", "q3", "q4"]) {
     const found = getSentencesForTab(tab).find(s => s.id === id);
@@ -519,7 +519,7 @@ function statusBadgeHtml(st) {
 
 function updateCounters() {
   let totalOk = 0, totalAll = 0;
-  ["q2", "q2_diff", "q3", "q4"].forEach(tab => {
+  ["q2", "q4_diff", "q3", "q4"].forEach(tab => {
     const list = getSentencesForTab(tab);
     const ok = list.filter(s => getNoteObj(s.id).status === "ok").length;
     totalOk += ok; totalAll += list.length;
@@ -531,11 +531,11 @@ function updateCounters() {
 
 function renderLeftList() {
   const box = document.getElementById("essayContainer");
-  if (currentTab === "q2_diff") {
-    document.getElementById("leftTitle").textContent = Q2_DIFF.title;
-    document.getElementById("leftSub").textContent = "点击任意对比卡片，右侧同步定位 Cook 原文，下方查看问题与 Q4 影响";
-    let html = `<div class="diff-banner"><strong>总览：</strong>${escapeHtml(Q2_DIFF.summary)}</div>`;
-    Q2_DIFF.items.forEach(it => {
+  if (currentTab === "q4_diff") {
+    document.getElementById("leftTitle").textContent = Q4_DIFF.title;
+    document.getElementById("leftSub").textContent = "点击任意对比卡片，右侧同步定位 Sample Notes 与 Cook 原文，下方查看修改依据";
+    let html = `<div class="diff-banner"><strong>总览：</strong>${escapeHtml(Q4_DIFF.summary)}</div>`;
+    Q4_DIFF.items.forEach(it => {
       const n = getNoteObj(it.id);
       const isAct = it.id === activeItemId ? "active-card" : "";
       const noteDot = n.note && n.note.trim() ? `<span class="sent-badge st-q">📝</span>` : "";
@@ -549,11 +549,11 @@ function renderLeftList() {
         </div>
         <div class="diff-grid">
           <div class="diff-box old">
-            <div class="diff-box-title">老版 Q2（当前保留）</div>
+            <div class="diff-box-title">老版 Q4（修订前）</div>
             <div>${escapeHtml(it.old_en)}</div>
           </div>
           <div class="diff-box new ${newBoxCls}">
-            <div class="diff-box-title">${it.new_en ? "新版 Q2（作者更新）" : "新版 Q2（当前缺失）"}</div>
+            <div class="diff-box-title">${it.new_en ? "新版 Q4（按备注修订）" : "新版 Q2（当前缺失）"}</div>
             <div>${it.new_en ? escapeHtml(it.new_en) : "⚠️ 新版未包含此条（缺少 Cook " + escapeHtml(it.pages) + "）"}</div>
           </div>
         </div>
@@ -601,9 +601,10 @@ function renderDetail() {
     const it = found.item;
     const n = getNoteObj(it.id);
     const spanCls = it.spanType === "cross" ? "span-cross" : "span-single";
-    const jumpHtml = it.targets.map(t =>
-      `<button class="jump-pill" data-para="${t.paraId}" data-type="${t.type}">${escapeHtml(t.btn)}</button>`
-    ).join("");
+    const jumpHtml = it.targets.map(t => {
+      const cls = t.type === "sample" ? "jump-pill sn-pill" : "jump-pill";
+      return `<button class="${cls}" data-para="${t.paraId}" data-type="${t.type}">${escapeHtml(t.btn)}</button>`;
+    }).join("");
     const issuesHtml = it.issues.map(iss => {
       const cls = iss.level === "high" ? "span-warn" : (iss.level === "ok" ? "span-ok" : "span-cross");
       return `<li><span class="span-badge ${cls}" style="margin-left:0;margin-right:4px;">${escapeHtml(iss.tag)}</span>${escapeHtml(iss.detail)}</li>`;
@@ -612,18 +613,18 @@ function renderDetail() {
     pane.innerHTML = `
       <div class="detail-top">
         <div>
-          <strong>第 ${it.point} 条 · 新老 Q2 差异核查</strong>
+          <strong>第 ${it.point} 条 · 新老 Q4 修订核查</strong>
           <span class="span-badge ${spanCls}">${escapeHtml(it.spanLabel)}</span>
         </div>
       </div>
       <div class="jump-pills">${jumpHtml}</div>
       <div class="bi-box">
         <div class="bi-col">
-          <h4>老版 Q2 通顺中文</h4>
+          <h4>老版 Q4 通顺中文</h4>
           <p>${escapeHtml(it.old_zh)}</p>
         </div>
         <div class="bi-col">
-          <h4>新版 Q2 通顺中文</h4>
+          <h4>新版 Q4 通顺中文</h4>
           <p>${it.new_zh ? escapeHtml(it.new_zh) : "<span style='color:#b91c1c;'>新版缺失此条</span>"}</p>
         </div>
       </div>
@@ -632,7 +633,7 @@ function renderDetail() {
         <ul class="issue-list">${issuesHtml}</ul>
       </div>
       <div class="q4-impact-box">
-        <strong>对当前 Q4 的影响：</strong>${escapeHtml(it.q4_impact)}
+        <strong>修订效果说明：</strong>${escapeHtml(it.q4_impact)}
       </div>
       <div class="note-box">
         <div class="note-head">
@@ -724,7 +725,7 @@ function renderSource(highlightObj = null) {
     highlightObj.targets.forEach(t => { targetMap[t.paraId] = t; });
   }
 
-  const showSampleFirst = (currentTab === "q4" && sourceFilter !== "cook") || sourceFilter === "sample";
+  const showSampleFirst = ((currentTab === "q4" || currentTab === "q4_diff") && sourceFilter !== "cook") || sourceFilter === "sample";
   const renderSampleBlock = () => {
     if (sourceFilter === "cook") return "";
     let out = `<div class="section-divider sn-div">Figure 2：Sample Notes（供 Q4 对比与纠错）</div>`;
@@ -785,7 +786,7 @@ function renderSource(highlightObj = null) {
 
   box.innerHTML = showSampleFirst
     ? renderSampleBlock() + renderCookBlock()
-    : renderCookBlock() + (currentTab === "q4" || sourceFilter === "all" ? renderSampleBlock() : "");
+    : renderCookBlock() + (currentTab === "q4" || currentTab === "q4_diff" || sourceFilter === "all" ? renderSampleBlock() : "");
 }
 
 function scrollToPara(paraId) {

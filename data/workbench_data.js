@@ -1,6 +1,6 @@
 // Auto-generated from data/*.json by build_data_bundle.py — DO NOT EDIT DIRECTLY
 window.WORKBENCH_DATA = {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "cook_pages": [
     {
       "page": "版权页 / 电子书信息",
@@ -441,15 +441,15 @@ window.WORKBENCH_DATA = {
   ],
   "assignments": {
     "q2": {
-      "title": "Q2：‘Rethinking the concert’ 读书笔记（10条 / 20句）",
+      "title": "Q2：‘Rethinking the concert’ 读书笔记（新版定稿 · 10条 / 20句）",
       "groups": [
         {
           "label": "第 1 条",
           "sentences": [
             {
               "id": "q2-1a",
-              "en": "Cook introduces the ‘classical remix’, blending classical materials with hip-hop sampling, possibly tracing to Reich’s Remixed (1998) (p. 391).",
-              "zh": "库克首先介绍了“古典混音”：把古典音乐素材和嘻哈采样结合起来，最早或许能追溯到1998年赖希的《Remixed》（p. 391）。",
+              "en": "Cook introduces ‘classical remix’, which combines classical materials with hip-hop sampling, might be traced to Reich’s album Remixed (1998) (p. 391).",
+              "zh": "库克介绍了“古典混音”——它把古典音乐素材和嘻哈采样结合起来，可追溯到赖希1998年的专辑《Remixed》（p. 391）。",
               "spanType": "single",
               "spanLabel": "单页单段 · p. 391 第1段",
               "targets": [
@@ -465,8 +465,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-1b",
-              "en": "He highlights Gabriel Prokofiev’s London label Nonclassical, where many releases pair conventional recordings with remixes dropping the original timeline (p. 391).",
-              "zh": "他重点提到了加布里埃尔·普罗科菲耶夫在伦敦创办的厂牌 Nonclassical——他们很多唱片都会把传统录音和打破原作时间线的混音版搭配发行（p. 391）。",
+              "en": "The London-based Nonclassical record label founded by Gabriel Prokofiev is highlighted, where many releases pair conventional recordings with remixes altering the original timeline (p. 391).",
+              "zh": "文章重点提到了加布里埃尔·普罗科菲耶夫创立的伦敦厂牌 Nonclassical，其许多发行都将传统录音与改变原作时间线的混音版配对（p. 391）。",
               "spanType": "single",
               "spanLabel": "单页单段 · p. 391 第1段",
               "targets": [
@@ -487,8 +487,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-2a",
-              "en": "At Nonclassical club nights, Prokofiev explains (via Battle), DJs warm up crowds with remixes; Cook links this to Gould on background music building stylistic familiarity (pp. 391–392).",
-              "zh": "在 Nonclassical 的俱乐部之夜上，普罗科菲耶夫（经由 Battle 转述）解释说 DJ 会用混音帮观众热场；库克把这一点和古尔德关于“背景音乐能培养风格熟悉感”的观点联系起来（pp. 391–392）。",
+              "en": "Prokofiev explains, at Nonclassical club nights DJs deploy remixes as background music to warm up audiences.",
+              "zh": "普罗科菲耶夫解释说，在 Nonclassical 的俱乐部之夜上，DJ 会用混音当背景音乐来帮观众热场。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段 · p. 391 末段 → p. 392 第2段",
               "targets": [
@@ -511,8 +511,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-2b",
-              "en": "Similar London ventures likewise encourage socialised listening outside concert halls (pp. 392–393).",
-              "zh": "伦敦其他类似的新尝试，也同样在传统音乐厅之外鼓励一种“社交化的聆听方式”（pp. 392–393）。",
+              "en": "Cook links this to Gould’s claim that background music can cultivate stylistic familiarity (pp. 391–392), while noting similar London ventures encourage socialised listening outside concert halls (pp. 392–393).",
+              "zh": "库克把这一点与古尔德“背景音乐能培养风格熟悉感”的主张联系起来（pp. 391–392），同时指出伦敦其他类似项目也在音乐厅之外鼓励社交化聆听（pp. 392–393）。",
               "spanType": "cross",
               "spanLabel": "跨页 · p. 392 末段 → p. 393 页首续段",
               "targets": [
@@ -540,8 +540,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-3a",
-              "en": "Established figures back change differently: Harvey favours amplification for a relaxed setting, while Lloyd-Webber and Ross support nightclubs or intimate venues.",
-              "zh": "建制派大佬们支持变革的方式各不相同：哈维赞成用扩音来营造放松的氛围，而劳埃德·韦伯和罗斯则支持夜店或更亲密的小场地。",
+              "en": "Established figures advocate different remedies for the same unease: Harvey proposes amplification for a relaxed setting, while Lloyd-Webber suggests venues such as nightclubs, and Ross supports intimate environments.",
+              "zh": "建制派人物针对同一种不安提出了不同药方：哈维建议用扩音营造放松氛围，劳埃德·韦伯提议去夜店这类场所，罗斯支持更亲密的环境。",
               "spanType": "single",
               "spanLabel": "单页单段 · p. 393 第2段（第3条整体跨段至第3段）",
               "targets": [
@@ -557,8 +557,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-3b",
-              "en": "With Prokofiev, they share unease over the classical concert institution, partly given Kramer’s ‘shrinking, graying, and overly pale-faced’ audiences (p. 393).",
-              "zh": "和普罗科菲耶夫一样，他们都对古典音乐会这一体制感到不安，部分原因在于克莱默所形容的听众群体正在“萎缩、老龄化且白人化过度”（p. 393）。",
+              "en": "Together with Prokofiev, they share a sense of unease over the institution of the classical concert. The description of audiences as ‘shrinking, graying, and overly pale-faced’ by Kramer captures one symptom of this unease (p. 393).",
+              "zh": "他们与普罗科菲耶夫一样，对古典音乐会体制怀有不安。克莱默将听众形容为“萎缩、老龄化且白人化过度”，捕捉了这种不安的一个表征（p. 393）。",
               "spanType": "cross",
               "spanLabel": "跨段衔接 · p. 393 第2段 → 第3段",
               "targets": [
@@ -579,8 +579,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-4a",
-              "en": "Cook blames the hall’s limits on the ‘paradigm of reproduction’, expressed as nineteenth-century autonomy aesthetics (p. 393).",
-              "zh": "库克把音乐厅的种种局限归咎于“再现范式”，而它正是以19世纪的音乐自律美学表现出来的（p. 393）。",
+              "en": "Cook attributes the hall’s limits to the ‘paradigm of reproduction’, manifested in nineteenth-century autonomy aesthetics (p. 393).",
+              "zh": "库克将音乐厅的局限归因于体现在19世纪自律美学中的“再现范式”（p. 393）。",
               "spanType": "single",
               "spanLabel": "单页单段 · p. 393 第3段",
               "targets": [
@@ -596,8 +596,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-4b",
-              "en": "Combining Small on one-way delivery and seating with restrained décor avoiding visual interference, Cook argues these focus attention on sound alone, making the hall culturally ‘a low-grade anechoic chamber’ for ‘an ideal sound object’ (pp. 393–394).",
-              "zh": "结合斯莫尔关于单向传递与座位朝向的观点，再加上避免视觉干扰的克制装潢，库克认为这些设计把注意力全集中在纯声音上，使音乐厅在文化意义上成了一间专为“理想声音客体”服务的“低配版消声室”（pp. 393–394）。",
+              "en": "Drawing on Small’s critique of one-way communication and stage-oriented seating, Cook notes that restrained décor avoids visual interference, focuses attention on sound alone and making the hall culturally ‘a low-grade anechoic chamber’ for ‘an ideal sound object’ (pp. 393–394).",
+              "zh": "借用斯莫尔对单向传播和面向舞台座位的批判，库克指出克制的装潢避免视觉干扰、把注意力聚焦在纯声音上，使音乐厅在文化上成为服务于“理想声音客体”的“低配版消声室”（pp. 393–394）。",
               "spanType": "cross",
               "spanLabel": "跨页 · p. 393 末段 → p. 394 页首续段",
               "targets": [
@@ -625,8 +625,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-5a",
-              "en": "For private, abstracted listening, high-quality headphones and recordings beat the hall, Cook argues, citing Ashby on recording embodying absolute music and Babbitt and Gould on private listening (pp. 394–395).",
-              "zh": "库克认为，如果是为了私密、抽离式的纯听觉体验，高端耳机加录音其实胜过音乐厅；他引用阿什比关于“录音体现了绝对音乐”的观点，以及巴比特和古尔德对私密聆听的推崇作为佐证（pp. 394–395）。",
+              "en": "Cook argues that for private, abstracted listening, high-quality headphones and recordings surpass the concert hall. Cook cites Ashby on recording as embodying absolute music, together with Babbitt’s and Gould’s arguments for private listening, and concludes that such listening ‘realises traditional aesthetic ideals of transcendence more satisfactorily than concert hall can provide’ (pp. 394–395).",
+              "zh": "库克认为，对于私密、抽离式的聆听，高端耳机和录音胜过音乐厅。库克引用阿什比关于录音体现绝对音乐的观点，以及巴比特和古尔德对私密聆听的论证，总结称这种聆听比音乐厅更能令人满意地实现传统美学的超验理想（pp. 394–395）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段 · p. 394 第2段 → 第3段跨至 p. 395 页首",
               "targets": [
@@ -661,8 +661,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-6a",
-              "en": "Concerts should therefore use visual and spatial elements headphones lack (p. 395).",
-              "zh": "因此，现场音乐会应该发挥耳机所缺乏的视觉和空间元素（p. 395）。",
+              "en": "Concerts should therefore exploit visual and spatial elements headphones lack (p. 395).",
+              "zh": "因此，音乐会应该利用耳机缺乏的视觉和空间元素（p. 395）。",
               "spanType": "single",
               "spanLabel": "单页单段 · p. 395 第2段",
               "targets": [
@@ -678,8 +678,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-6b",
-              "en": "Huang and Krumhansl and Dobson and Pitts show stage behaviour helps novices, while eighth blackbird memorise core repertory and move freely without fixed stands (pp. 395–396).",
-              "zh": "黄与克鲁姆汉斯尔以及多布森与皮茨的研究表明，舞台表现对新手听众很有帮助；而 eighth blackbird 乐团则背谱演奏核心曲目，撤掉固定谱架以便在台上自由移动（pp. 395–396）。",
+              "en": "Huang and Krumhansl, and Dobson and Pitts, show that stage behaviour positively affects novice concert goers, while eighth blackbird memorise their repertory and move freely without fixed music stands (pp. 395–396).",
+              "zh": "黄与克鲁姆汉斯尔以及多布森与皮茨表明，舞台表现对新手听众有积极影响；而 eighth blackbird 背谱演奏曲目，并在没有固定谱架的情况下自由移动（pp. 395–396）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段 · p. 395 第2段 → 第3段跨至 p. 396 页首",
               "targets": [
@@ -715,7 +715,7 @@ window.WORKBENCH_DATA = {
             {
               "id": "q2-7a",
               "en": "Concerts also offer community and charismatic performers.",
-              "zh": "除此之外，现场音乐会还能提供社群归属感和富有魅力的演奏家。",
+              "zh": "音乐会还能提供社群归属感和有魅力的演奏家。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段总起 · p. 396 第2段 & p. 397 第2段",
               "targets": [
@@ -738,8 +738,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-7b",
-              "en": "Cook suggests etiquette like the twentieth-century ban on clapping between movements (via Ross) puts off newcomers, yet ritual survives at the Proms (pp. 396–397).",
-              "zh": "库克认为，像20世纪才兴起的“乐章之间禁止鼓掌”这类礼仪（转引自罗斯）会让新人望而却步，不过集体仪式感在逍遥音乐节里依然得以保留（pp. 396–397）。",
+              "en": "Cook argues that etiquette such as the twentieth-century ban on clapping between movements (dated by Ross) tends to alienate new audiences, even though ritual survives at the Proms (pp. 396–397).",
+              "zh": "库克认为，诸如20世纪兴起的乐章间禁鼓掌等礼仪（经罗斯断代）往往会疏远新观众，尽管仪式感在逍遥音乐节中得以保留（pp. 396–397）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段 · p. 396 第2段 → 末段跨至 p. 397 页首",
               "targets": [
@@ -769,8 +769,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-7c",
-              "en": "Comparing Hamilton’s Liszt with Lang Lang, Cook argues concerts should work as social occasions, not delivery systems (pp. 397–398).",
-              "zh": "通过对比汉密尔顿笔下的李斯特与当今的郎朗，库克主张音乐会应当作为社交聚会来运作，而不只是传递声音的机器（pp. 397–398）。",
+              "en": "Comparing Hamilton’s Liszt with Lang Lang, Cook concludes that concerts should function as social occasions rather than music delivery systems (pp. 397–398).",
+              "zh": "通过将汉密尔顿笔下的李斯特与郎朗对比，库克总结道音乐会应当作为社交场合而非音乐派送系统来运作（pp. 397–398）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段 · p. 397 第2段 → 末段跨至 p. 398 页首",
               "targets": [
@@ -805,8 +805,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-8a",
-              "en": "Cook traces belief in one ‘right way’ to interwar modernism and Neue Sachlichkeit values entrenched via Stravinsky, with ethically charged terms like Werktreue and authenticity framing performance debates; early HIP and mainstream players debated what the right way was while assuming one existed (pp. 398–399).",
-              "zh": "库克把“只有一种正确演法”的观念追溯到两次世界大战之间的现代主义，以及借由斯特拉文斯基固化下来的“新客观主义”价值观；像“忠于作品”和“本真性”这类带道德色彩的术语主导了演奏争论——早期的本真演奏派与主流派虽然争论什么是正确演法，却都默认存在唯一正解（pp. 398–399）。",
+              "en": "Cook traces the belief in one ‘right way’ to interwar modernism and Neue Sachlichkeit, consolidated in performance thinking through Stravinsky, with ethically charged terms such as Werktreue and authenticity framing performance debates. Early HIP and mainstream musicians disagreed over what the right way was, not whether one existed (pp. 398–399).",
+              "zh": "库克把“只有一种正确演法”的观念追溯到战间期现代主义与新客观主义（借由斯特拉文斯基在演奏观念中固化下来），像“忠于作品”和“本真性”等带道德色彩的术语主导了演奏争论。早期的本真演奏派与主流音乐家争论的是“什么是正确演法”，而非“是否存在唯一正解”（pp. 398–399）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段 · p. 398 第2段 → 末段跨至 p. 399 页首",
               "targets": [
@@ -829,8 +829,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-8b",
-              "en": "Leech-Wilkinson argues ‘performance police’ (teachers, critics, bloggers) and employer rejection deter innovation (p. 399).",
-              "zh": "利奇-威尔金森认为，“演奏警察”（老师、乐评人、博主）以及可能被雇主拒绝的风险，让演奏者不敢创新（p. 399）。",
+              "en": "Leech-Wilkinson adds ‘performance police’ (teachers, critics, bloggers) and the rejection of innovators by potential employers deter innovation (p. 399).",
+              "zh": "利奇-威尔金森补充说，“演奏警察”（老师、乐评人、博主）以及潜在雇主对创新者的排斥阻碍了创新（p. 399）。",
               "spanType": "single",
               "spanLabel": "单页续段 · p. 399 页首续段（承接 p. 398 末段）",
               "targets": [
@@ -851,8 +851,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-9a",
-              "en": "In Sellars’s The Marriage of Figaro set in a Trump Tower apartment, the staging is modernised while the music stays faithful to text, tradition, and the composer’s intentions, which Taruskin calls a ‘pseudo-ethics’ (p. 399).",
-              "zh": "在塞拉斯把背景搬进特朗普大厦公寓的《费加罗的婚礼》中，舞台布景彻底现代化了，音乐演奏却依然恪守乐谱文本、传统与作曲家意图——塔鲁斯金把这种做法称为“伪伦理”（p. 399）。",
+              "en": "In Sellars’s The Marriage of Figaro, set in a Trump Tower apartment, the staging is modernised while the music remains performed according to an aesthetic of faithfulness to text, tradition, and the composer’s intentions, which Taruskin calls a ‘pseudo-ethics’ (p. 399).",
+              "zh": "在塞拉斯搬进特朗普大厦公寓的《费加罗的婚礼》中，舞台布景现代化了，音乐却依然按照忠于文本、传统与作曲家意图的审美来演奏——塔鲁斯金称之为“伪伦理”（p. 399）。",
               "spanType": "cross",
               "spanLabel": "跨段 · p. 399 第2段 → 第3段",
               "targets": [
@@ -875,8 +875,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-9b",
-              "en": "Citing Leech-Wilkinson and Doğantan-Dack’s extreme-tempo experiments, Cook suggests classical music still makes sense under radical changes (p. 400).",
-              "zh": "库克引用利奇-威尔金森与多安坦-达克的极端速度实验，指出古典音乐即便经过激进改动，依然能够成立（p. 400）。",
+              "en": "Citing Leech-Wilkinson and Doğantan-Dack’s extreme-tempo experiments, Cook argues that classical music can still make sense under radical changes (p. 400).",
+              "zh": "库克引用利奇-威尔金森与多安坦-达克的极端速度实验，主张古典音乐在激进改动下依然能够成立（p. 400）。",
               "spanType": "single",
               "spanLabel": "单页单段 · p. 400 第1段",
               "targets": [
@@ -897,8 +897,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q2-10a",
-              "en": "Moreschi’s 1902 recordings reveal a style documents could not predict, while orthodoxy excludes preluding (pp. 400–401).",
-              "zh": "莫雷斯基1902年的录音揭示了一种光靠文献根本预测不到的演唱风格，而当今正统观念却把“即兴前奏引子”排斥在外（pp. 400–401）。",
+              "en": "Moreschi’s 1902 recordings reveal a performance style that documents could not predict, while present-day orthodoxy excludes practices such as preluding that were at one time common (pp. 400–401).",
+              "zh": "莫雷斯基1902年的录音展现了一种文献无法预测的演唱风格，而当今正统观念排斥像即兴前奏这样曾经普遍的做法（pp. 400–401）。",
               "spanType": "cross",
               "spanLabel": "跨页 · p. 400 末段 → p. 401 页首续段",
               "targets": [
@@ -921,8 +921,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q2-10b",
-              "en": "Drawing on Hamilton and Goehr’s ideals, Cook argues for pluralism: many viable approaches exist, with consequences to evaluate (pp. 401–402).",
-              "zh": "借用汉密尔顿与格尔的理念，库克主张走向多元主义：可行的演奏方式有很多种，关键在于去评估各自带来的后果（pp. 401–402）。",
+              "en": "Discussing Hamilton’s pluralism and Goehr’s ideals, Cook argues against generally applicable answers and for pluralism instead: many viable approaches exist, each with consequences to evaluate (pp. 401–402).",
+              "zh": "在讨论汉密尔顿的多元主义与格尔的理想时，库克反对寻找放之四海而皆准的标准答案，转而主张多元主义：存在多种可行的演法，每种都有待评估的后果（pp. 401–402）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨段 · p. 401 第2段 → 末段跨至 p. 402 页首",
               "targets": [
@@ -1215,7 +1215,7 @@ window.WORKBENCH_DATA = {
       ]
     },
     "q4": {
-      "title": "Q4：自写笔记与 Sample Notes 对比及纠错（2段 / 11句）",
+      "title": "Q4：自写笔记与 Sample Notes 对比及纠错（修订新版 · 2段 / 11句）",
       "groups": [
         {
           "label": "第 1 段（4.1 相同点与内容/结构差异）",
@@ -1253,8 +1253,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q4-2",
-              "en": "They differ in content and structure.",
-              "zh": "两者的差异主要体现在内容和结构上。",
+              "en": "They differ mainly in emphasis and structure.",
+              "zh": "两者的差异主要体现在侧重点和结构上。",
               "spanType": "single",
               "spanLabel": "过渡总起句",
               "targets": [
@@ -1270,8 +1270,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q4-3",
-              "en": "On content, my point 10 includes Moreschi’s 1902 recordings to show written sources could not predict his performance style (p. 400), whereas the sample notes move from a general mention of performance experiments straight to preluding (points 17–18) and omit Moreschi.",
-              "zh": "内容上，我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献根本预测不出他的演唱风格（p. 400）；而范例笔记在泛泛提完演奏实验后就直接跳去讲即兴前奏（第17–18条），把莫雷斯基漏掉了。",
+              "en": "In emphasis, my point 10 includes Moreschi’s 1902 recordings to show written sources could not predict his style (p. 400), whereas the sample notes jump from performance experiments to preluding (points 17–18) and omit Moreschi.",
+              "zh": "在侧重点方面，我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献预测不出他的风格（p. 400）；而范例笔记从演奏实验直接跳到了即兴前奏（第17–18条），省去了莫雷斯基。",
               "spanType": "cross",
               "spanLabel": "跨源对比 · Sample 第 17–18 条 vs Cook p. 400 末段",
               "targets": [
@@ -1301,8 +1301,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q4-4",
-              "en": "Structurally, the sample notes move mechanically through twenty points, many opening with ‘Cook then’ or ‘He then’, while my notes group related ideas into ten points, add page numbers, and separate Cook’s voice from cited sources.",
-              "zh": "结构上，范例笔记机械地拉了20条流水账，很多条都用“Cook then”或“He then”开头；而我的笔记把相关观点归拢成10条，补上了页码，并且把库克自己的声音和被引用者区分开来。",
+              "en": "Structurally, the sample notes move mechanically through twenty points—many opening with ‘Cook then’ or ‘He then’—omit page numbers, and blur Cook’s voice with his sources; my notes instead group related ideas into ten points, add page numbers, and separate Cook’s voice from cited views.",
+              "zh": "结构上，范例笔记机械地拉了20条流水账——不少条以“Cook then”或“He then”开头——漏掉页码，且常常把库克自己的声音和被引用来源混为一谈；相反，我的笔记将相关观点归并成10条，补上页码，并清晰区分库克的声音与被引用观点。",
               "spanType": "cross",
               "spanLabel": "跨条结构对比 · Sample 第 3–4、8–9 条等",
               "targets": [
@@ -1330,8 +1330,8 @@ window.WORKBENCH_DATA = {
           "sentences": [
             {
               "id": "q4-5",
-              "en": "Several faults weaken the sample notes.",
-              "zh": "范例笔记存在好几处明显硬伤。",
+              "en": "Several faults weaken the sample notes, starting with examples of the blurred attribution noted above.",
+              "zh": "范例笔记存在几处明显硬伤，首先就是上文提到的“归属混淆”的具体例证。",
               "spanType": "single",
               "spanLabel": "段落主题句",
               "targets": [
@@ -1347,8 +1347,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q4-6",
-              "en": "Attribution and quotation are inconsistent: point 2 copies Nonclassical’s website on the night’s success almost verbatim without quotation marks, then rephrases Prokofiev’s comment (via Battle) on DJs warming up crowds while attributing both to Cook (p. 392).",
-              "zh": "引述归属和引号使用极不规范：第2条几乎一字不差地照抄了 Nonclassical 官网关于俱乐部之夜成功原因的话却没加引号，接着又改写了普罗科菲耶夫（经 Battle 转述）关于 DJ 热场的话，还把这两句全都算到了库克头上（p. 392）。",
+              "en": "Point 2 copies Nonclassical’s website on the night’s success almost verbatim without quotation marks and rephrases Prokofiev’s comment (via Battle) on DJs warming up crowds, attributing both to Cook (p. 392).",
+              "zh": "第2条几乎一字不差地照抄了 Nonclassical 官网关于成功原因的话却不加引号，又改写了普罗科菲耶夫（经 Battle 转述）关于 DJ 热场的评论，并把这两处全都算到了库克头上（p. 392）。",
               "spanType": "cross",
               "spanLabel": "跨段 + 跨源核对 · Sample 第 2 条 vs Cook p. 392 第 1–2 段",
               "targets": [
@@ -1378,8 +1378,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q4-7",
-              "en": "Point 4 copies Cook’s ‘big beasts of the classical music establishment’ unquoted (p. 393), and page numbers are absent; adding citations, quotation marks, and original speakers would fix this.",
-              "zh": "第4条同样没加引号就照抄了库克原话里的 ‘big beasts of the classical music establishment’（p. 393），而且通篇没有页码；补上页码引用、引号并标清原始发言人就能解决这些问题。",
+              "en": "Point 4 likewise copies Cook’s ‘big beasts of the classical music establishment’ unquoted (p. 393); adding page numbers, quotation marks, and original speakers would fix this.",
+              "zh": "第4条同样没加引号就照抄了库克原话里的 ‘big beasts of the classical music establishment’（p. 393）；补上页码、引号并标清原始发言人就能解决这个问题。",
               "spanType": "cross",
               "spanLabel": "跨源核对 · Sample 第 4 条 vs Cook p. 393 第 2 段",
               "targets": [
@@ -1457,8 +1457,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q4-10",
-              "en": "Point 14 claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398) instead of condensing earlier ideas; point 16 misses that in Sellars’s Figaro set in a Trump Tower apartment, the music stayed faithful to text, tradition, and the composer’s intentions (p. 399); and point 20 misgenders Lydia Goehr as ‘his’ while claiming Cook disagrees with her, when he uses her two ideals to question making either a universal rule (pp. 401–402).",
-              "zh": "第14条说现代主义“发明”了音乐会传统（还把原文 p. 398 的 ‘during the interwar years’ 错引成 ‘in the interwar years’），其实库克说的是它“凝聚”了早期观念；第16条漏掉了塞拉斯特朗普大厦版《费加罗的婚礼》里最关键的一点——音乐演奏依然忠于乐谱、传统和作曲家意图（p. 399）；而第20条不仅把女学者莉迪亚·格尔的代词误写成 ‘his’，还说库克反对她，其实库克是借用她的两种理想来质疑把任何一种当成普适规则（pp. 401–402）。",
+              "en": "Point 14 claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398), whereas Cook says earlier entrenched ideas condensed into modernism; point 16 reverses Cook’s contrast on Sellars’s Trump Tower Figaro, implying the music was modernised when only the staging was while the music stayed faithful to text, tradition, and the composer’s intentions (p. 399); and point 20 misgenders Lydia Goehr as ‘his’ and says Cook disagrees with her, when he uses her two ideals—score-faithful versus live-focused performance—to reject any single universal rule (pp. 401–402).",
+              "zh": "第14条声称现代主义“发明”了音乐会传统（并把 p. 398 的 ‘during the interwar years’ 错引为 ‘in the interwar years’），而库克实际说的是更早根深蒂固的观念凝聚成了现代主义；第16条完全读反了库克拿塞拉斯特朗普大厦版《费加罗》做的对比——它暗示音乐本身现代化了，其实只有舞台布景现代化了，音乐演奏依然忠于文本、传统和作曲家意图（p. 399）；第20条把女学者莉迪亚·格尔误写成 ‘his’ 并称库克反对她，其实库克是借用她的两种理想——“忠于乐谱”与“聚焦现场表演”——来反对把任何一种当成唯一普适规则（pp. 401–402）。",
               "spanType": "cross",
               "spanLabel": "跨页 + 跨源核对 · Sample 第 14、16、20 条 vs Cook pp. 398, 399, 401–402",
               "targets": [
@@ -1509,8 +1509,8 @@ window.WORKBENCH_DATA = {
             },
             {
               "id": "q4-11",
-              "en": "Checking Cook’s wording and fixing slips like ‘eggsells’ and the point 15 fragment would resolve these issues.",
-              "zh": "逐句核对库克原文措辞，并修掉像 ‘eggsells’ 这样的拼写失误和第15条的语法残缺句，就能彻底解决这些问题。",
+              "en": "Checking Cook’s exact wording and proofreading surface slips—such as point 15’s sentence fragment (‘And the impact this had on innovation.’) and ‘eggsells’ for ‘eggshells’ in point 17 (p. 400)—would resolve these faults.",
+              "zh": "逐句核对库克原文措辞并仔细校对表面笔误——比如第15条的语法残缺句（‘And the impact this had on innovation.’）以及第17条把 ‘eggshells’ 误拼成 ‘eggsells’（p. 400）——就能彻底解决这些缺陷。",
               "spanType": "cross",
               "spanLabel": "跨条 + 跨源核对 · Sample 第 15、17 条 vs Cook p. 400 第 1 段",
               "targets": [
@@ -1543,468 +1543,309 @@ window.WORKBENCH_DATA = {
       ]
     }
   },
-  "q2_diff": {
+  "q4_diff": {
     "schema_version": "1.0",
-    "title": "新老 Q2 逐条对比与问题核查（不改动老版 Q2）",
-    "summary": "新版 Q2 已补齐全部 10 条（覆盖 pp. 391–402），不再与 Q4 第 1 段产生范围冲突。第 6、7、8、10 条整体自然稳健；但第 1、4、9 条有明显语法/粘贴重复错字（尤其是第 9 条的 intentionsfaithful...、keeps performed、can still makes sense 必须修改），第 2、5 条存在轻微归属/贴抄原文风险。",
+    "title": "新老 Q4 逐处对比与修改说明（对应你的 5 条校对备注）",
+    "summary": "依据你提供的 5 条 Q4 校对备注（q4-3 / q4-4 / q4-6 / q4-10 / q4-11），共完成 7 处定向修订：把“内容不一致”微调为“侧重点差异”、对称重写结构对比、显式衔接上下两段归属例证、修正第 14 点主语逻辑、强化第 16 点“曲解/读反”力度、点明第 20 点 Goehr 两种理想的具体含义，并让结尾句自然收束。",
     "items": [
       {
-        "id": "q2diff-1",
+        "id": "q4diff-1",
         "point": 1,
-        "pages": "p. 391",
-        "spanType": "single",
-        "spanLabel": "单页单段 · p. 391 第 1 段",
-        "severity": "warn",
-        "badges": [
-          "语法病句",
-          "措辞微弱"
-        ],
-        "old_en": "Cook introduces the ‘classical remix’, blending classical materials with hip-hop sampling, possibly tracing to Reich’s Remixed (1998) (p. 391). He highlights Gabriel Prokofiev’s London label Nonclassical, where many releases pair conventional recordings with remixes dropping the original timeline (p. 391).",
-        "old_zh": "库克首先介绍了“古典混音”：把古典音乐素材和嘻哈采样结合起来，最早或许能追溯到1998年赖希的《Remixed》（p. 391）。他重点提到了加布里埃尔·普罗科菲耶夫在伦敦创办的厂牌 Nonclassical——他们很多唱片都会把传统录音和打破原作时间线的混音版搭配发行（p. 391）。",
-        "new_en": "Cook introduces ‘classical remix’, which combines classical materials with hip-hop sampling, might be traced to Reich’s album Remixed (1998) (p. 391). The London-based Nonclassical record label founded by Gabriel Prokofiev is highlighted, where many releases pair conventional recordings with remixes altering the original timeline (p. 391).",
-        "new_zh": "库克介绍了“古典混音”——它把古典音乐素材和嘻哈采样结合起来，可追溯到赖希1998年的专辑《Remixed》（p. 391）。文章重点提到了加布里埃尔·普罗科菲耶夫创立的伦敦厂牌 Nonclassical，其许多发行都将传统录音与改变原作时间线的混音版配对（p. 391）。",
-        "diff_summary": "把 blending 改为 which combines，第二句改为被动语态 is highlighted，把 dropping 改为 altering。",
-        "issues": [
-          {
-            "level": "high",
-            "tag": "语法病句",
-            "detail": "“which combines ..., might be traced to...” 第二个逗号后缺少连接词 and（或主语），构成双谓语病句。建议改为 “which combines ... and might be traced to...”。"
-          },
-          {
-            "level": "low",
-            "tag": "语义精度",
-            "detail": "Cook 原文为 “do not retain the timeline of the original”，用 altering 略弱于 dropping 或 not retaining。"
-          }
-        ],
-        "q4_impact": "对当前 Q4 无直接冲突。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p391_1",
-            "btn": "定位 Cook p.391 第1段",
-            "enMatch": "combines classical materials with the approaches of hip-hop and other RW cultures based on sampling. The genre might be traced back to Steve Reich’s album Remixed (1998)",
-            "zhMatch": "把古典音乐素材与嘻哈及其他基于采样的“读写文化”（RW cultures）手法结合起来。这种风格最早大概可以追溯到史蒂夫·赖希1998年的专辑《Remixed》"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-2",
-        "point": 2,
-        "pages": "pp. 391–393",
+        "pages": "Q4 第 1 段 · 对应备注 q4-3",
         "spanType": "cross",
-        "spanLabel": "跨页 + 跨段 · p. 391 末段 → p. 392 第 2 段 → p. 393 页首",
-        "severity": "warn",
-        "badges": [
-          "归属混用",
-          "丢失 (via Battle)",
-          "影响 Q4 一致性"
-        ],
-        "old_en": "At Nonclassical club nights, Prokofiev explains (via Battle), DJs warm up crowds with remixes; Cook links this to Gould on background music building stylistic familiarity (pp. 391–392). Similar London ventures likewise encourage socialised listening outside concert halls (pp. 392–393).",
-        "old_zh": "在 Nonclassical 的俱乐部之夜上，普罗科菲耶夫（经由 Battle 转述）解释说 DJ 会用混音帮观众热场；库克把这一点和古尔德关于“背景音乐能培养风格熟悉感”的观点联系起来（pp. 391–392）。伦敦其他类似的新尝试，也同样在传统音乐厅之外鼓励一种“社交化的聆听方式”（pp. 392–393）。",
-        "new_en": "Prokofiev explains, at Nonclassical club nights DJs deploy remixes as background music to familiarise audiences. Cook links this to Gould’s claim that background music can cultivate stylistic familiarity (pp. 391–392), while noting similar London ventures encourage socialised listening outside concert halls (pp. 392–393).",
-        "new_zh": "普罗科菲耶夫解释说，在 Nonclassical 的俱乐部之夜上，DJ 会用混音当背景音乐来让观众熟悉音乐。库克把这一点与古尔德“背景音乐能培养风格熟悉感”的主张联系起来（pp. 391–392），同时指出伦敦其他类似项目也在音乐厅之外鼓励社交化聆听（pp. 392–393）。",
-        "diff_summary": "删去了 (via Battle) 的二手转引标注，合并两句，并把普罗科菲耶夫的原意改成 “to familiarise audiences”。",
-        "issues": [
-          {
-            "level": "high",
-            "tag": "观点归属揉混",
-            "detail": "Cook p. 392 原文里，Prokofiev 说 DJ 的作用是帮观众进入状态和热身（get people in the zone / warmed up / anticipation），而“培养风格熟悉感（familiarity）”是 Gould 的观点。新版把 familiarise 提前放进了 Prokofiev 嘴里。"
-          },
-          {
-            "level": "medium",
-            "tag": "丢失二手转引",
-            "detail": "删掉了 (via Battle)，与 Q4 第 2 段批评 Sample Notes 不标转引来源的标准不够一致。"
-          },
-          {
-            "level": "low",
-            "tag": "缺连接词 that",
-            "detail": "“Prokofiev explains, at Nonclassical...” 建议改为 “Prokofiev explains (via Battle) that at Nonclassical club nights, DJs...”。"
-          }
-        ],
-        "q4_impact": "【削弱 Q4 说服力】Q4 第 2 段专门拿 “Prokofiev’s comment (via Battle)” 批评 Sample Notes 第 2 条，建议把新版第 2 条补回 (via Battle) 并把 familiarise 改回 warm up。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p392_2",
-            "btn": "跳至 Cook p.392 第2段（Battle & Gould）",
-            "enMatch": "As Prokofiev explains, ‘The idea of a DJ is that there’s background music that uses the sound of classical contemporary music, primarily through remixes, to get people in the zone, so that by the time the performers come out the audience are warmed up and have a real sense of anticipation’ (Battle 2010). Once again there is a resonance with Gould, who argued for the neglected potential of background music to give listeners familiarity with a wide range of styles (1987: 350–51).",
-            "zhMatch": "正如普罗科菲耶夫解释的：“请 DJ 的用意，是用带有当代古典音色的背景音乐（主要是混音版）帮大家进入状态，这样等乐手真正登台时，观众已经热身完毕，心里充满期待”（Battle 2010）。这一点又和古尔德的观点呼应上了——古尔德曾指出，大家一直低估了背景音乐的潜力，其实它能让听众在潜移默化中熟悉各种各样的音乐风格（1987: 350–51）。"
-          },
-          {
-            "type": "cook",
-            "paraId": "p392_3",
-            "btn": "跳至 Cook p.392 末段（社交化聆听）",
-            "enMatch": "encourage the socialised listening practices conventionally associated with jazz clubs rather than concert halls",
-            "zhMatch": "鼓励那种通常只在爵士俱乐部、而非正统音乐厅里才看得到的“社交化聆听方式”"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-3",
-        "point": 3,
-        "pages": "p. 393",
-        "spanType": "cross",
-        "spanLabel": "跨段 · p. 393 第 2 段 → 第 3 段",
-        "severity": "info",
-        "badges": [
-          "用词微偏",
-          "重复 unease"
-        ],
-        "old_en": "Established figures back change differently: Harvey favours amplification for a relaxed setting, while Lloyd-Webber and Ross support nightclubs or intimate venues. With Prokofiev, they share unease over the classical concert institution, partly given Kramer’s ‘shrinking, graying, and overly pale-faced’ audiences (p. 393).",
-        "old_zh": "建制派大佬们支持变革的方式各不相同：哈维赞成用扩音来营造放松的氛围，而劳埃德·韦伯和罗斯则支持夜店或更亲密的小场地。和普罗科菲耶夫一样，他们都对古典音乐会这一体制感到不安，部分原因在于克莱默所形容的听众群体正在“萎缩、老龄化且白人化过度”（p. 393）。",
-        "new_en": "Established figures advocate different remedies for the same unease: Harvey proposes amplification for a relaxed setting, while Lloyd-Webber suggests venues such as nightclubs, and Ross supports intimate environments. Together with Prokofiev, they share a sense of unease over the institution of the classical concert. The description of audiences as ‘shrinking, graying, and overly pale-faced’ by Kramer captures one symptom of this unease (p. 393).",
-        "new_zh": "建制派人物针对同一种不安提出了不同药方：哈维建议用扩音营造放松氛围，劳埃德·韦伯提议去夜店这类场所，罗斯支持更亲密的环境。他们与普罗科菲耶夫一样，对古典音乐会体制怀有不安。克莱默将听众形容为“萎缩、老龄化且白人化过度”，捕捉了这种不安的一个症状（p. 393）。",
-        "diff_summary": "拆成 3 句，读起来更舒缓自然，但在同一条里重复了 3 次 unease，且把 Kramer 的描述写成了 symptom of this unease。",
-        "issues": [
-          {
-            "level": "medium",
-            "tag": "因果逻辑微偏",
-            "detail": "Cook p. 393 原文用 “not least because” 表示听众老龄化萎缩是引发不安的“原因”，而不是不安的“症状（symptom）”。"
-          },
-          {
-            "level": "low",
-            "tag": "词汇重复",
-            "detail": "同一条里 unease 出现 3 次，可删减 1–2 处。"
-          }
-        ],
-        "q4_impact": "对当前 Q4 无直接冲突。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p393_2",
-            "btn": "跳至 Cook p.393 第2段（三人观点）",
-            "enMatch": "Harvey advocated the use of amplification in classical concerts to create a more relaxed environment in which people could come and go; Lloyd-Webber argued that a better way to encourage new audiences is to relocate performances to venues like nightclubs",
-            "zhMatch": "哈维主张在古典音乐会上用扩音设备，营造更放松、观众可以自由进出的氛围；劳埃德·韦伯则认为，吸引新观众更好的办法是把演出搬去夜店这类场所"
-          },
-          {
-            "type": "cook",
-            "paraId": "p393_3",
-            "btn": "跳至 Cook p.393 第3段（Kramer）",
-            "enMatch": "What Harvey, Lloyd-Webber, Ross, and Prokofiev all share is unease about the institution of the classical concert, not least because—in Lawrence Kramer’s words (1995)—its audiences are ‘shrinking, graying, and overly pale-faced’ (4).",
-            "zhMatch": "哈维、劳埃德·韦伯、罗斯和普罗科菲耶夫的共同点，是对古典音乐会这一体制感到不安——尤其是正如劳伦斯·克莱默（1995: 4）所说，它的听众群体正在“萎缩、老龄化且白人化过度”。"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-4",
-        "point": 4,
-        "pages": "pp. 393–394",
-        "spanType": "cross",
-        "spanLabel": "跨页 · p. 393 末段 → p. 394 页首续段",
-        "severity": "warn",
-        "badges": [
-          "语法不平行",
-          "因果略窄"
-        ],
-        "old_en": "Cook blames the hall’s limits on the ‘paradigm of reproduction’, expressed as nineteenth-century autonomy aesthetics (p. 393). Combining Small on one-way delivery and seating with restrained décor avoiding visual interference, Cook argues these focus attention on sound alone, making the hall culturally ‘a low-grade anechoic chamber’ for ‘an ideal sound object’ (pp. 393–394).",
-        "old_zh": "库克把音乐厅的种种局限归咎于“再现范式”，而它正是以19世纪的音乐自律美学表现出来的（p. 393）。结合斯莫尔关于单向传递与座位朝向的观点，再加上避免视觉干扰的克制装潢，库克认为这些设计把注意力全集中在纯声音上，使音乐厅在文化意义上成了一间专为“理想声音客体”服务的“低配版消声室”（pp. 393–394）。",
-        "new_en": "Cook attributes the hall’s limits to the ‘paradigm of reproduction’, manifested in nineteenth-century autonomy aesthetics (p. 393). Drawing on Small’s critique of one-way communication and stage-oriented seating, Cook notes that restrained décor avoids visual interference, focuses attention on sound alone and making the hall culturally ‘a low-grade anechoic chamber’ for ‘an ideal sound object’ (pp. 393–394).",
-        "new_zh": "库克将音乐厅的局限归因于体现在19世纪自律美学中的“再现范式”（p. 393）。借用斯莫尔对单向传播和面向舞台座位的批判，库克指出克制的装潢避免视觉干扰、把注意力聚焦在纯声音上，使音乐厅在文化上成为服务于“理想声音客体”的“低配版消声室”（pp. 393–394）。",
-        "diff_summary": "将 blames 换为更中性的 attributes，结构整体较顺，但第二句末尾并列动词形态出错。",
-        "issues": [
-          {
-            "level": "high",
-            "tag": "语法不平行",
-            "detail": "“avoids ..., focuses ... and making ...” 并列结构混用了第三人称单数与分词，应改为 “avoids ..., focuses ..., making...” 或 “and makes...”。"
-          },
-          {
-            "level": "low",
-            "tag": "主语略窄",
-            "detail": "从句主语只写了 restrained décor，容易让人误以为只是装潢单独导致了消声室效果（原文是座位设计 + 装潢共同作用）。"
-          }
-        ],
-        "q4_impact": "对当前 Q4 无直接冲突。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p393_3",
-            "btn": "跳至 Cook p.393 末段",
-            "enMatch": "once again I would blame the paradigm of reproduction, this time in its guise as the aesthetics of autonomy",
-            "zhMatch": "我会再次把责任归咎于“再现范式”，只是这次它披上了“自律美学”的外衣"
-          },
-          {
-            "type": "cook",
-            "paraId": "p394_1",
-            "btn": "跳至 Cook p.394 页首续段",
-            "enMatch": "rather than acoustic sense the hi-fi concert hall is a low-grade anechoic chamber. Reduced as far as possible to sound alone, music is decontextualised, presented as an ideal sound object",
-            "zhMatch": "（而非纯粹声学意义上），高保真音乐厅就是一间“低配版消声室”。音乐被尽可能压缩成纯粹的声音，抽离了一切语境，被当作一个“理想的声音客体”"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-5",
-        "point": 5,
-        "pages": "pp. 394–395",
-        "spanType": "cross",
-        "spanLabel": "跨页 + 跨段 · p. 394 第 2–3 段 → p. 395 页首",
-        "severity": "warn",
-        "badges": [
-          "贴抄原文风险",
-          "漏冠词",
-          "影响 Q4 自洽"
-        ],
-        "old_en": "For private, abstracted listening, high-quality headphones and recordings beat the hall, Cook argues, citing Ashby on recording embodying absolute music and Babbitt and Gould on private listening (pp. 394–395).",
-        "old_zh": "库克认为，如果是为了私密、抽离式的纯听觉体验，高端耳机加录音其实胜过音乐厅；他引用阿什比关于“录音体现了绝对音乐”的观点，以及巴比特和古尔德对私密聆听的推崇作为佐证（pp. 394–395）。",
-        "new_en": "Cook argues that for private, abstracted listening, high-quality headphones and recordings surpass the concert hall. Cook cites Ashby on recording as embodying absolute music, together with Babbitt’s and Gould’s arguments for private listening, and concludes that such listening realises traditional aesthetic ideals of transcendence more satisfactorily than concert hall can provide (pp. 394–395).",
-        "new_zh": "库克认为，对于私密、抽离式的聆听，高端耳机和录音胜过音乐厅。库克引用阿什比关于录音体现绝对音乐的观点，以及巴比特和古尔德对私密聆听的论证，得出结论称这种聆听比音乐厅更能令人满意地实现传统美学的超验理想（pp. 394–395）。",
-        "diff_summary": "拆成两句并补进了 Cook p. 394 结尾关于“传统超验美学理想”的结论，信息量更完整。",
-        "issues": [
-          {
-            "level": "high",
-            "tag": "贴近原文未加引号",
-            "detail": "“realises traditional aesthetic ideals of transcendence more satisfactorily than concert hall can provide” 与 Cook p. 394 原句 “a much more satisfactory realisation of traditional aesthetic ideals of transcendence than any concert hall can provide” 重合度极高却未加引号。"
-          },
-          {
-            "level": "medium",
-            "tag": "漏冠词",
-            "detail": "“than concert hall can provide” 缺少冠词 any 或 a。"
-          },
-          {
-            "level": "low",
-            "tag": "主语重复",
-            "detail": "连续两句以 Cook 开头，第二句可用 He cites。"
-          }
-        ],
-        "q4_impact": "【间接自洽风险】Q4 第 2 段严厉批评 Sample Notes 第 2、4 条“贴抄原文却不加引号”，新版第 5 条此处容易被老师反过来挑刺，建议改写得更彻底或加引号。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p394_2",
-            "btn": "跳至 Cook p.394 第2段（超验理想原句）",
-            "enMatch": "a much more satisfactory realisation of traditional aesthetic ideals of transcendence than any concert hall can provide.",
-            "zhMatch": "比任何音乐厅都能更令人满意地实现传统美学所追求的超验体验。"
-          },
-          {
-            "type": "cook",
-            "paraId": "p394_3",
-            "btn": "跳至 Cook p.394 末段（Ashby/Babbitt/Gould）",
-            "enMatch": "‘absolute music and its attendant cultures have in important respects been embodied—even encouraged—by recording’ (55)",
-            "zhMatch": "“绝对音乐及其伴随的文化，在很大程度上恰恰是通过录音才得以具体体现，甚至被录音所助推的”（55）"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-6",
-        "point": 6,
-        "pages": "pp. 395–396",
-        "spanType": "cross",
-        "spanLabel": "跨页 + 跨段 · p. 395 第 2–3 段 → p. 396 页首",
+        "spanLabel": "跨源对比 · Sample 第 17–18 条 vs Cook p. 400 末段",
         "severity": "ok",
         "badges": [
-          "改得更稳健",
-          "无语法问题"
+          "已按 q4-3 修订",
+          "内容→侧重点"
         ],
-        "old_en": "Concerts should therefore use visual and spatial elements headphones lack (p. 395). Huang and Krumhansl and Dobson and Pitts show stage behaviour helps novices, while eighth blackbird memorise core repertory and move freely without fixed stands (pp. 395–396).",
-        "old_zh": "因此，现场音乐会应该发挥耳机所缺乏的视觉和空间元素（p. 395）。黄与克鲁姆汉斯尔以及多布森与皮茨的研究表明，舞台表现对新手听众很有帮助；而 eighth blackbird 乐团则背谱演奏核心曲目，撤掉固定谱架以便在台上自由移动（pp. 395–396）。",
-        "new_en": "Concerts should therefore exploit visual and spatial elements headphones lack (p. 395). Huang and Krumhansl, and Dobson and Pitts, show that stage behaviour positively affects novice concert goers, while eighth blackbird memorise their repertory and move freely without fixed music stands (pp. 395–396).",
-        "new_zh": "因此，音乐会应该利用耳机缺乏的视觉和空间元素（p. 395）。黄与克鲁姆汉斯尔以及多布森与皮茨表明，舞台表现对新手听众有积极影响；而 eighth blackbird 背谱演奏曲目，并在没有固定谱架的情况下自由移动（pp. 395–396）。",
-        "diff_summary": "把 use 改为 exploit，helps novices 改为更贴合原文的 positively affects novice concert goers，并保留了小写团名 eighth blackbird。",
+        "old_en": "They differ in content and structure. On content, my point 10 includes Moreschi’s 1902 recordings to show written sources could not predict his performance style (p. 400), whereas the sample notes move from a general mention of performance experiments straight to preluding (points 17–18) and omit Moreschi.",
+        "old_zh": "两者的差异体现在内容和结构上。在内容方面，我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献无法预测他的演唱风格（p. 400）；而范例笔记从泛泛提及演奏实验直接跳到了即兴前奏（第17–18条），漏掉了莫雷斯基。",
+        "new_en": "They differ mainly in emphasis and structure. In emphasis, my point 10 includes Moreschi’s 1902 recordings to show written sources could not predict his style (p. 400), whereas the sample notes jump from performance experiments to preluding (points 17–18) and omit Moreschi.",
+        "new_zh": "两者的差异主要体现在侧重点和结构上。在侧重点方面，我的第10条收录了莫雷斯基1902年的录音，用来说明书面文献预测不出他的风格（p. 400）；而范例笔记从演奏实验直接跳到了即兴前奏（第17–18条），省去了莫雷斯基。",
+        "diff_summary": "将 “in content / On content” 调整为 “mainly in emphasis / In emphasis”，准确反映这是选材侧重点取舍而非来源错漏。",
         "issues": [
           {
             "level": "ok",
-            "tag": "质量良好",
-            "detail": "措辞准确自然，语法无误，可直接采用。"
+            "tag": "回应备注 q4-3",
+            "detail": "你的备注：“看上去不像内容的不一致，而是侧重点不一致。不过没有来源上的错漏。”——新版已精准改用 emphasis。"
           }
         ],
-        "q4_impact": "对当前 Q4 完全无负面影响。",
+        "q4_impact": "既直接回应了题目 4.1 的对比要求，又比“内容不一致”更客观准确。",
         "targets": [
           {
-            "type": "cook",
-            "paraId": "p395_2",
-            "btn": "跳至 Cook p.395 第2段",
-            "enMatch": "Huang and Krumhansl’s study showing the positive effect of stage behaviour on the experiences of novice concert goers",
-            "zhMatch": "黄与克鲁姆汉斯尔（Huang & Krumhansl）的研究，它证明舞台表现对新手听众的体验有积极影响"
+            "type": "sample",
+            "paraId": "sn_17",
+            "btn": "看 Sample 第17条",
+            "enMatch": "other scholars who work on performance possibilities",
+            "zhMatch": "他举了其他学者做演奏实验的例子"
           },
-          {
-            "type": "cook",
-            "paraId": "p395_3",
-            "btn": "跳至 Cook p.395 末段（eighth blackbird）",
-            "enMatch": "eighth blackbird memorise their core repertory. Unlike the Kolisch Quartet, however, eighth blackbird use the resulting liberation from fixed music stands to move around as they play.",
-            "zhMatch": "他们像科利什四重奏一样背谱演奏核心曲目，但不同的是，摆脱固定谱架之后，他们会边演奏边在台上自由走动"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-7",
-        "point": 7,
-        "pages": "pp. 396–398",
-        "spanType": "cross",
-        "spanLabel": "跨页 + 跨段 · p. 396 第 2 段 → p. 397 → p. 398 页首",
-        "severity": "ok",
-        "badges": [
-          "改得更地道",
-          "无语法问题"
-        ],
-        "old_en": "Concerts also offer community and charismatic performers. Cook suggests etiquette like the twentieth-century ban on clapping between movements (via Ross) puts off newcomers, yet ritual survives at the Proms (pp. 396–397). Comparing Hamilton’s Liszt with Lang Lang, Cook argues concerts should work as social occasions, not delivery systems (pp. 397–398).",
-        "old_zh": "除此之外，现场音乐会还能提供社群归属感和富有魅力的演奏家。库克认为，像20世纪才兴起的“乐章之间禁止鼓掌”这类礼仪（转引自罗斯）会让新人望而却步，不过集体仪式感在逍遥音乐节里依然得以保留（pp. 396–397）。通过对比汉密尔顿笔下的李斯特与当今的郎朗，库克主张音乐会应当作为社交聚会来运作，而不只是传递声音的机器（pp. 397–398）。",
-        "new_en": "Concerts also offer community and charismatic performers. Cook argues that etiquette such as the twentieth-century ban on clapping between movements (dated by Ross) tends to alienate new audiences, even though ritual survives at the Proms (pp. 396–397). Comparing Hamilton’s Liszt with Lang Lang, Cook concludes that concerts should function as social occasions rather than music delivery systems (pp. 397–398).",
-        "new_zh": "音乐会还能提供社群归属感和有魅力的演奏家。库克认为，诸如20世纪兴起的乐章间禁鼓掌等礼仪（经罗斯断代）往往会疏远新观众，尽管仪式感在逍遥音乐节中得以保留（pp. 396–397）。通过将汉密尔顿笔下的李斯特与郎朗对比，库克总结道音乐会应当作为社交场合而非音乐派送系统来运作（pp. 397–398）。",
-        "diff_summary": "将 (via Ross) 改为更精准的 (dated by Ross)，puts off 改为 tends to alienate，delivery systems 补全为 music delivery systems。",
-        "issues": [
-          {
-            "level": "ok",
-            "tag": "质量良好",
-            "detail": "学术语气更地道且自然，可直接采用。"
-          }
-        ],
-        "q4_impact": "对当前 Q4 完全无负面影响。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p396_2",
-            "btn": "跳至 Cook p.396 第2段（禁鼓掌）",
-            "enMatch": "the ban on clapping between movements, which is a twentieth-century invention (Ross 2010)",
-            "zhMatch": "乐章之间禁止鼓掌（罗斯 2010 年指出，这其实是20世纪才发明的规矩）"
-          },
-          {
-            "type": "cook",
-            "paraId": "p398_1",
-            "btn": "跳至 Cook p.398 页首（社交聚会）",
-            "enMatch": "the concert is conceived as a social occasion rather than a music delivery system",
-            "zhMatch": "音乐会被构想成一场社交聚会，而不是一台冷冰冰的音乐派送机器"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-8",
-        "point": 8,
-        "pages": "pp. 398–399",
-        "spanType": "cross",
-        "spanLabel": "跨页 + 跨段 · p. 398 第 2 段 → p. 399 页首",
-        "severity": "ok",
-        "badges": [
-          "改得更清晰",
-          "1处小语法可润色"
-        ],
-        "old_en": "Cook traces belief in one ‘right way’ to interwar modernism and Neue Sachlichkeit values entrenched via Stravinsky, with ethically charged terms like Werktreue and authenticity framing performance debates; early HIP and mainstream players debated what the right way was while assuming one existed (pp. 398–399). Leech-Wilkinson argues ‘performance police’ (teachers, critics, bloggers) and employer rejection deter innovation (p. 399).",
-        "old_zh": "库克把“只有一种正确演法”的观念追溯到两次世界大战之间的现代主义，以及借由斯特拉文斯基固化下来的“新客观主义”价值观；像“忠于作品”和“本真性”这类带道德色彩的术语主导了演奏争论——早期的本真演奏派与主流派虽然争论什么是正确演法，却都默认存在唯一正解（pp. 398–399）。利奇-威尔金森认为，“演奏警察”（老师、乐评人、博主）以及可能被雇主拒绝的风险，让演奏者不敢创新（p. 399）。",
-        "new_en": "Cook traces the belief in one ‘right way’ to interwar modernism and Neue Sachlichkeit, consolidated in performance thinking through Stravinsky, with ethically charged terms such as Werktreue and authenticity framing performance debates. Early HIP and mainstream musicians disagreed over what the right way was, not whether one existed (pp. 398–399). Leech-Wilkinson adds ‘performance police’ (teachers, critics, bloggers) and the rejection of innovators by potential employers deter innovation (p. 399).",
-        "new_zh": "库克把“只有一种正确演法”的观念追溯到战间期现代主义与新客观主义（借由斯特拉文斯基在演奏观念中固化下来），像“忠于作品”和“本真性”等带道德色彩的术语主导了演奏争论。早期的本真演奏派与主流音乐家争论的是“什么是正确演法”，而非“是否存在唯一正解”（pp. 398–399）。利奇-威尔金森补充说，“演奏警察”（老师、乐评人、博主）以及潜在雇主对创新者的排斥阻碍了创新（p. 399）。",
-        "diff_summary": "把超长第一句拆成两句，并用 “disagreed over what the right way was, not whether one existed” 精准还原 Cook 的核心对照，可读性明显提升。",
-        "issues": [
-          {
-            "level": "ok",
-            "tag": "结构优化",
-            "detail": "拆句清晰、论点精准，页码（pp. 398–399, p. 399）完全准确。"
-          },
-          {
-            "level": "low",
-            "tag": "补 that 更顺",
-            "detail": "第三句 “Leech-Wilkinson adds ‘performance police’ ... deter innovation” 建议补上 that（adds that ...），并把 “rejection of innovators ... deter innovation” 略去一处 innovat- 重复。"
-          }
-        ],
-        "q4_impact": "已补齐 pp. 398–399，与当前 Q4 完全兼容，无冲突。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p398_2",
-            "btn": "跳至 Cook p.398 第2段",
-            "enMatch": "condensed during the first half of the twentieth century, and especially during the interwar years, into the exclusive aesthetic system known as modernism",
-            "zhMatch": "在20世纪上半叶、尤其是两次世界大战之间（during the interwar years），凝聚成了一套排他性的审美体系，即现代主义"
-          },
-          {
-            "type": "cook",
-            "paraId": "p399_1",
-            "btn": "跳至 Cook p.399 页首续段",
-            "enMatch": "slapped down by performance police (teachers, critics, bloggers) and spurned by potential employers",
-            "zhMatch": "会被‘演奏警察’（老师、乐评人、博主）一巴掌拍回去，还会被潜在雇主"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-9",
-        "point": 9,
-        "pages": "pp. 399–400",
-        "spanType": "cross",
-        "spanLabel": "跨页 + 跨段 · p. 399 第 2–3 段 → p. 400 第 1 段",
-        "severity": "warn",
-        "badges": [
-          "粘贴重复错字(必改)",
-          "2处语法错误(必改)"
-        ],
-        "old_en": "In Sellars’s The Marriage of Figaro set in a Trump Tower apartment, the staging is modernised while the music stays faithful to text, tradition, and the composer’s intentions, which Taruskin calls a ‘pseudo-ethics’ (p. 399). Citing Leech-Wilkinson and Doğantan-Dack’s extreme-tempo experiments, Cook suggests classical music still makes sense under radical changes (p. 400).",
-        "old_zh": "在塞拉斯把背景搬进特朗普大厦公寓的《费加罗的婚礼》中，舞台布景彻底现代化了，音乐演奏却依然恪守乐谱文本、传统与作曲家意图——塔鲁斯金把这种做法称为“伪伦理”（p. 399）。库克引用利奇-威尔金森与多安坦-达克的极端速度实验，指出古典音乐即便经过激进改动，依然能够成立（p. 400）。",
-        "new_en": "In Sellars’s The Marriage of Figaro, set in a Trump Tower apartment, the staging is modernised while the music keeps performed according to an aesthetic of faithfulness to text, tradition, and the composer’s intentionsfaithful to text, tradition, and the composer’s intentions, which Taruskin calls a ‘pseudo-ethics’ (p. 399). Citing Leech-Wilkinson and Doğantan-Dack’s extreme-tempo experiments, Cook argues that classical music can still makes sense under radical changes (p. 400).",
-        "new_zh": "在塞拉斯搬进特朗普大厦公寓的《费加罗的婚礼》中，舞台布景现代化了，音乐却依然按照忠于文本、传统与作曲家意图的审美来演奏——塔鲁斯金称之为“伪伦理”（p. 399）。库克引用利奇-威尔金森与多安坦-达克的极端速度实验，主张古典音乐在激进改动下依然能够成立（p. 400）。",
-        "diff_summary": "内容和页码与原文完全一致，但改写过程中引入了 1 处明显的重复粘贴错字和 2 处硬语法错误，提交前务必修正。",
-        "issues": [
-          {
-            "level": "high",
-            "tag": "复制粘贴重复(必改)",
-            "detail": "“intentionsfaithful to text, tradition, and the composer’s intentions” 把整段短语重复粘了一遍且连空格都漏了，必须删去重复部分。"
-          },
-          {
-            "level": "high",
-            "tag": "语法错误(必改)",
-            "detail": "“the music keeps performed” 不符合英语用法，应改为 “continues to be performed” 或 “remains performed”。"
-          },
-          {
-            "level": "high",
-            "tag": "语法错误(必改)",
-            "detail": "“can still makes sense” 情态动词 can 后必须接动词原形，应改为 “can still make sense”。"
-          }
-        ],
-        "q4_impact": "核心事实与 Q4 对 Sample Notes 第 16 条的批评一致，但上述 3 处低级笔误必须先修掉。",
-        "targets": [
-          {
-            "type": "cook",
-            "paraId": "p399_3",
-            "btn": "跳至 Cook p.399 第3段",
-            "enMatch": "Yet the music in such productions continues to be performed according to a quite different aesthetic that prioritises faithfulness to the text, to tradition, and to the composer’s intentions or expectations.",
-            "zhMatch": "然而，这类前卫制作中的音乐演奏，依然遵循着一套截然不同的审美标准——把忠于乐谱文本、忠于传统、忠于作曲家的意图或期待放在首位。"
-          },
-          {
-            "type": "cook",
-            "paraId": "p400_1",
-            "btn": "跳至 Cook p.400 第1段",
-            "enMatch": "Daniel Leech-Wilkinson and Mine Doğantan-Dack have recently been experimenting with what might be seen as perverse performance practices",
-            "zhMatch": "丹尼尔·利奇-威尔金森和米内·多安坦-达克最近做了一些看似“反常”的实验"
-          }
-        ]
-      },
-      {
-        "id": "q2diff-10",
-        "point": 10,
-        "pages": "pp. 400–402",
-        "spanType": "cross",
-        "spanLabel": "跨页 + 跨段 · p. 400 末段 → p. 401 → p. 402 页首",
-        "severity": "ok",
-        "badges": [
-          "补齐 Moreschi & 多元主义",
-          "轻微重复可润色"
-        ],
-        "old_en": "Moreschi’s 1902 recordings reveal a style documents could not predict, while orthodoxy excludes preluding (pp. 400–401). Drawing on Hamilton and Goehr’s ideals, Cook argues for pluralism: many viable approaches exist, with consequences to evaluate (pp. 401–402).",
-        "old_zh": "莫雷斯基1902年的录音揭示了一种光靠文献根本预测不到的演唱风格，而当今正统观念却把“即兴前奏引子”排斥在外（pp. 400–401）。借用汉密尔顿与格尔的理念，库克主张走向多元主义：可行的演奏方式有很多种，关键在于去评估各自带来的后果（pp. 401–402）。",
-        "new_en": "Moreschi’s 1902 recordings reveal a performance style that documents could not predict, while present-day orthodoxy excludes practices such as preluding that were at one time common (pp. 400–401). Discussing Hamilton’s pluralism and Goehr’s ideals, Cook argues against generally applicable answers and argues instead for pluralism: many viable approaches exist, each with consequences to evaluate (pp. 401–402).",
-        "new_zh": "莫雷斯基1902年的录音展现了一种文献无法预测的演唱风格，而当今正统观念排斥像即兴前奏这样曾经普遍的做法（pp. 400–401）。在讨论汉密尔顿的多元主义与格尔的理想时，库克反对寻找放之四海而皆准的标准答案，转而主张多元主义：存在多种可行的演法，每种都有待评估的后果（pp. 401–402）。",
-        "diff_summary": "补全了 preluding 的历史背景，并明确写出了 Cook “反对放之四海而皆准的标准答案（generally applicable answers）”，比老版更贴合 p. 401–402 的收尾逻辑。",
-        "issues": [
-          {
-            "level": "ok",
-            "tag": "与 Q4 完全对齐",
-            "detail": "保留了第 10 条的 Moreschi 1902 录音与 pluralism，彻底消除了此前与 Q4 第 1 段的冲突。"
-          },
-          {
-            "level": "low",
-            "tag": "措辞微重复",
-            "detail": "第二句中 pluralism 和 argues 各重复出现两次；“that were at one time common” 也可简写为 “once-common practices such as preluding” 以避免贴近原文。"
-          }
-        ],
-        "q4_impact": "【解除冲突】与 Q4 第 1 段的 “ten points”、“my point 10 includes Moreschi’s 1902 recordings” 及 “call for pluralism” 完全对齐！",
-        "targets": [
           {
             "type": "cook",
             "paraId": "p400_2",
-            "btn": "跳至 Cook p.400 末段（Moreschi）",
+            "btn": "看 Cook p.400 末段（Moreschi）",
             "enMatch": "Moreschi’s Vatican recordings of 1902 reveal a performance practice that sounds bizarre to modern ears: it is impossible to be sure how much is to be understood as ornamentation and how much as nerves, but at all events the performance style could not possibly have been predicted on the basis of documentary sources.",
             "zhMatch": "阉伶歌手莫雷斯基（Moreschi）1902年在梵蒂冈留下的录音，在现代人听来十分奇特：你分不清其中多少是装饰音、多少是紧张颤抖，但无论如何，光靠书面文献是绝对预测不出这种演唱风格的。"
+          }
+        ]
+      },
+      {
+        "id": "q4diff-2",
+        "point": 2,
+        "pages": "Q4 第 1 段末 · 对应备注 q4-4",
+        "spanType": "cross",
+        "spanLabel": "跨条结构对比 · Sample 第 3–4、8–9 条等",
+        "severity": "ok",
+        "badges": [
+          "已按 q4-4 修订",
+          "对称对比结构"
+        ],
+        "old_en": "Structurally, the sample notes move mechanically through twenty points, many opening with ‘Cook then’ or ‘He then’, while my notes group related ideas into ten points, add page numbers, and separate Cook’s voice from cited sources.",
+        "old_zh": "结构上，范例笔记机械地拉了20条，很多条用“Cook then”或“He then”开头；而我的笔记把相关观点归拢成10条，补上页码，并区分了库克的声音与被引用来源。",
+        "new_en": "Structurally, the sample notes move mechanically through twenty points—many opening with ‘Cook then’ or ‘He then’—omit page numbers, and blur Cook’s voice with his sources; my notes instead group related ideas into ten points, add page numbers, and separate Cook’s voice from cited views.",
+        "new_zh": "结构上，范例笔记机械地拉了20条流水账——不少条以“Cook then”或“He then”开头——漏掉页码，且常常把库克自己的声音和被引用来源混为一谈；相反，我的笔记将相关观点归并成10条，补上页码，并清晰区分库克的声音与被引用观点。",
+        "diff_summary": "在前半句补齐了范例笔记“漏页码 + 混淆库克与被引者声音（omit page numbers, and blur Cook’s voice with his sources）”，与后半句形成三项完全对称的对比。",
+        "issues": [
+          {
+            "level": "ok",
+            "tag": "回应备注 q4-4",
+            "detail": "严格落实你的建议：前半句先点出范例的流水账、漏页码与不区分声音，后半句再对称说明自己的归并、补页码与区分声音。"
+          }
+        ],
+        "q4_impact": "同时为下一段第 1–2 句的具体举证铺平了过渡。",
+        "targets": [
+          {
+            "type": "sample",
+            "paraId": "sn_3_4",
+            "btn": "看 Sample 第3–4条（Cook then）",
+            "enMatch": "Cook then gives a list",
+            "zhMatch": "库克接着列举了"
+          },
+          {
+            "type": "sample",
+            "paraId": "sn_8_9",
+            "btn": "看 Sample 第8–9条（He then）",
+            "enMatch": "He then cites Huang and Krumhansl’s study",
+            "zhMatch": "他接着引用了黄与克鲁姆汉斯尔"
+          }
+        ]
+      },
+      {
+        "id": "q4diff-3",
+        "point": 3,
+        "pages": "Q4 第 2 段首 · 对应备注 q4-6",
+        "spanType": "cross",
+        "spanLabel": "跨段衔接 + 跨源核对 · Sample 第 2 条 vs Cook p. 392",
+        "severity": "ok",
+        "badges": [
+          "已按 q4-6 修订",
+          "显式承接上段"
+        ],
+        "old_en": "Several faults weaken the sample notes. Attribution and quotation are inconsistent: point 2 copies Nonclassical’s website on the night’s success almost verbatim without quotation marks, then rephrases Prokofiev’s comment (via Battle) on DJs warming up crowds while attributing both to Cook (p. 392).",
+        "old_zh": "范例笔记存在几处明显硬伤。引述归属和引号使用不一致：第2条几乎原样照抄 Nonclassical 官网关于成功原因的话却没加引号，接着又改写普罗科菲耶夫（经 Battle 转述）的话，并把两者都算给库克（p. 392）。",
+        "new_en": "Several faults weaken the sample notes, starting with examples of the blurred attribution noted above. Point 2 copies Nonclassical’s website on the night’s success almost verbatim without quotation marks and rephrases Prokofiev’s comment (via Battle) on DJs warming up crowds, attributing both to Cook (p. 392).",
+        "new_zh": "范例笔记存在几处明显硬伤，首先就是上文提到的“归属混淆”的具体例证。第2条几乎一字不差地照抄了 Nonclassical 官网关于成功原因的话却不加引号，又改写了普罗科菲耶夫（经 Battle 转述）关于 DJ 热场的评论，并把这两处全都算到了库克头上（p. 392）。",
+        "diff_summary": "在主题句直接加上 “starting with examples of the blurred attribution noted above”，显式点明第 2 条正是上一段末句所指问题的具体例子。",
+        "issues": [
+          {
+            "level": "ok",
+            "tag": "回应备注 q4-6",
+            "detail": "你的备注：“这后面其实是上一段最后一句里面提到的错误的具体例子，应该指出。”——已用 starting with examples of the blurred attribution noted above 无缝衔接两段。"
+          }
+        ],
+        "q4_impact": "让 Q4 第 1 段和第 2 段的段落衔接逻辑大幅增强。",
+        "targets": [
+          {
+            "type": "sample",
+            "paraId": "sn_1_2",
+            "btn": "看 Sample 第2条",
+            "enMatch": "He notes that the success of the night partly stems from the fact this presents Classical as if it were Rock or Electronic music. He further notes that the DJ gets audiences into the zone and build up a sense of anticipation.",
+            "zhMatch": "他（指库克）指出，俱乐部之夜的成功部分源于它把古典当成摇滚或电子乐来呈现【注：几乎一字不差照抄 Nonclassical 官网原文却没加引号！】。他还指出 DJ 能帮观众进入状态并建立期待感"
+          },
+          {
+            "type": "cook",
+            "paraId": "p392_1",
+            "btn": "看 Cook p.392 页首（官网）",
+            "enMatch": "The success of the night partly stems from the fact that it presents Classical as if it were Rock or Electronic music.",
+            "zhMatch": "俱乐部之夜之所以成功，部分原因在于它像呈现摇滚或电子乐一样去呈现古典音乐。"
+          },
+          {
+            "type": "cook",
+            "paraId": "p392_2",
+            "btn": "看 Cook p.392 第2段（Battle）",
+            "enMatch": "As Prokofiev explains, ‘The idea of a DJ is that there’s background music that uses the sound of classical contemporary music, primarily through remixes, to get people in the zone, so that by the time the performers come out the audience are warmed up and have a real sense of anticipation’ (Battle 2010).",
+            "zhMatch": "正如普罗科菲耶夫解释的：“请 DJ 的用意，是用带有当代古典音色的背景音乐（主要是混音版）帮大家进入状态，这样等乐手真正登台时，观众已经热身完毕，心里充满期待”（Battle 2010）。"
+          }
+        ]
+      },
+      {
+        "id": "q4diff-4",
+        "point": 4,
+        "pages": "Q4 第 2 段 · 对应备注 q4-10（第 14 点）",
+        "spanType": "cross",
+        "spanLabel": "跨源核对 · Sample 第 14 条 vs Cook p. 398 第 2 段",
+        "severity": "ok",
+        "badges": [
+          "已按 q4-10 修订",
+          "修正主语逻辑"
+        ],
+        "old_en": "Point 14 claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398) instead of condensing earlier ideas;",
+        "old_zh": "第14条声称现代主义“发明”了音乐会传统（并把 p. 398 原文 ‘during the interwar years’ 错引为 ‘in the interwar years’），而不是凝聚了早期观念；",
+        "new_en": "Point 14 claims modernism ‘invented’ concert traditions (misquoting ‘during the interwar years’ as ‘in the interwar years’, p. 398), whereas Cook says earlier entrenched ideas condensed into modernism;",
+        "new_zh": "第14条声称现代主义“发明”了音乐会传统（并把 p. 398 的 ‘during the interwar years’ 错引为 ‘in the interwar years’），而库克实际说的是更早根深蒂固的观念凝聚成了现代主义；",
+        "diff_summary": "把主语从 “modernism condensing earlier ideas” 修正为更忠实于 Cook p. 398 原文的 “earlier entrenched ideas condensed into modernism”。",
+        "issues": [
+          {
+            "level": "ok",
+            "tag": "回应备注 q4-10 ①",
+            "detail": "精准还原 Cook p. 398 原文：“ways of thinking that drew on earlier elements but condensed ... into ... modernism”。"
+          }
+        ],
+        "q4_impact": "消除了原表述里把 modernism 当作“凝聚”主语的细微偏差。",
+        "targets": [
+          {
+            "type": "sample",
+            "paraId": "sn_14",
+            "btn": "看 Sample 第14条",
+            "enMatch": "invented by modernism, especially ‘in the interwar years’",
+            "zhMatch": "现代主义“发明（invented）”的，尤其是 ‘in the interwar years’"
+          },
+          {
+            "type": "cook",
+            "paraId": "p398_2",
+            "btn": "看 Cook p.398 第2段",
+            "enMatch": "drew on earlier elements but condensed during the first half of the twentieth century, and especially during the interwar years, into the exclusive aesthetic system known as modernism",
+            "zhMatch": "吸收了早期元素，但在20世纪上半叶、尤其是两次世界大战之间（during the interwar years），凝聚成了一套排他性的审美体系，即现代主义"
+          }
+        ]
+      },
+      {
+        "id": "q4diff-5",
+        "point": 5,
+        "pages": "Q4 第 2 段 · 对应备注 q4-10（第 16 点）",
+        "spanType": "cross",
+        "spanLabel": "跨源核对 · Sample 第 16 条 vs Cook p. 399 第 3 段",
+        "severity": "ok",
+        "badges": [
+          "已按 q4-10 修订",
+          "漏掉→完全读反"
+        ],
+        "old_en": "point 16 misses that in Sellars’s Figaro set in a Trump Tower apartment, the music stayed faithful to text, tradition, and the composer’s intentions (p. 399);",
+        "old_zh": "第16条漏掉了在塞拉斯特朗普大厦版《费加罗》中，音乐依然忠于乐谱文本、传统和作曲家意图（p. 399）；",
+        "new_en": "point 16 reverses Cook’s contrast on Sellars’s Trump Tower Figaro, implying the music was modernised when only the staging was while the music stayed faithful to text, tradition, and the composer’s intentions (p. 399);",
+        "new_zh": "第16条完全读反了库克拿塞拉斯特朗普大厦版《费加罗》做的对比——它暗示音乐本身现代化了，其实库克强调的恰恰是只有舞台布景现代化了，音乐演奏依然死守文本、传统和作曲家意图（p. 399）；",
+        "diff_summary": "把力度偏弱的 “misses that...” 升级为 “reverses Cook’s contrast ... implying the music was modernised when only the staging was...”。",
+        "issues": [
+          {
+            "level": "ok",
+            "tag": "回应备注 q4-10 ②",
+            "detail": "准确点破 Sample Notes 第 16 条（showed that the music could speak to modern times）不是简单漏写，而是把反面对比完全读反了。"
+          }
+        ],
+        "q4_impact": "显著提升了对 Sample Notes 核心误读的批判力度。",
+        "targets": [
+          {
+            "type": "sample",
+            "paraId": "sn_16",
+            "btn": "看 Sample 第16条",
+            "enMatch": "performances of Mozart in Trump Tower were controversial but showed that the music could speak to modern times.",
+            "zhMatch": "特朗普大厦版莫扎特虽有争议，但说明音乐能与现代对话"
+          },
+          {
+            "type": "cook",
+            "paraId": "p399_3",
+            "btn": "看 Cook p.399 第3段",
+            "enMatch": "Yet the music in such productions continues to be performed according to a quite different aesthetic that prioritises faithfulness to the text, to tradition, and to the composer’s intentions or expectations.",
+            "zhMatch": "然而，这类前卫制作中的音乐演奏，依然遵循着一套截然不同的审美标准——把忠于乐谱文本、忠于传统、忠于作曲家的意图或期待放在首位。"
+          }
+        ]
+      },
+      {
+        "id": "q4diff-6",
+        "point": 6,
+        "pages": "Q4 第 2 段 · 对应备注 q4-10（第 20 点 Goehr）",
+        "spanType": "cross",
+        "spanLabel": "跨页 + 跨源核对 · Sample 第 20 条 vs Cook pp. 401–402",
+        "severity": "ok",
+        "badges": [
+          "已按 q4-10 修订",
+          "点明 Goehr 两种理想"
+        ],
+        "old_en": "and point 20 misgenders Lydia Goehr as ‘his’ while claiming Cook disagrees with her, when he uses her two ideals to question making either a universal rule (pp. 401–402).",
+        "old_zh": "第20条把莉迪亚·格尔误写成男性 ‘his’，还说库克反对她，其实库克是借用她的两种理想来质疑把任何一种变成普适规则（pp. 401–402）。",
+        "new_en": "and point 20 misgenders Lydia Goehr as ‘his’ and says Cook disagrees with her, when he uses her two ideals—score-faithful versus live-focused performance—to reject any single universal rule (pp. 401–402).",
+        "new_zh": "第20条把女学者莉迪亚·格尔误写成 ‘his’ 并称库克反对她，其实库克是借用她的两种理想——“忠于乐谱”与“聚焦现场表演”——来反对把任何一种当成唯一普适规则（pp. 401–402）。",
+        "diff_summary": "用破折号短语 “score-faithful versus live-focused performance” 一语点破 Goehr 两种理想的微妙差别，让读者一眼看懂上下文呼应。",
+        "issues": [
+          {
+            "level": "ok",
+            "tag": "回应备注 q4-10 ③",
+            "detail": "perfect performance of music（忠于乐谱/作品）vs perfect musical performance（活态现场表演）：Cook 借这对理想说明不必二选一，而是走向多元评估。"
+          }
+        ],
+        "q4_impact": "既点出了 Sample 第 20 条的双重错误，又向阅卷老师展示了你真正读懂了 Goehr 与全章主旨的呼应。",
+        "targets": [
+          {
+            "type": "sample",
+            "paraId": "sn_20",
+            "btn": "看 Sample 第20条",
+            "enMatch": "He disagrees with Goehr, saying that his ideas of ‘perfect musical performance’ are limiting",
+            "zhMatch": "他“反对”格尔，说“他（his）”关于“完美音乐演绎”的观念很局限"
           },
           {
             "type": "cook",
             "paraId": "p402_1",
-            "btn": "跳至 Cook p.402 页首（Goehr & 多元主义）",
-            "enMatch": "favour Goehr’s perfect musical performance over her perfect performance of music, or vice versa. It is not obvious that there is a limit on the number, or nature, of viable performance options",
-            "zhMatch": "把格尔（Goehr）的“完美的音乐演绎”凌驾于她提出的“对音乐的完美呈现”之上，或者反过来一样。可行的演奏方案在数量或性质上并没有明显上限"
+            "btn": "看 Cook p.402 页首（Goehr）",
+            "enMatch": "favour Goehr’s perfect musical performance over her perfect performance of music, or vice versa",
+            "zhMatch": "把格尔（Goehr）的“完美的音乐演绎”凌驾于她提出的“对音乐的完美呈现”之上，或者反过来一样"
+          }
+        ]
+      },
+      {
+        "id": "q4diff-7",
+        "point": 7,
+        "pages": "Q4 第 2 段尾 · 对应备注 q4-11",
+        "spanType": "cross",
+        "spanLabel": "跨条 + 跨源核对 · Sample 第 15、17 条 vs Cook p. 400",
+        "severity": "ok",
+        "badges": [
+          "已按 q4-11 修订",
+          "收尾自然清晰"
+        ],
+        "old_en": "Checking Cook’s wording and fixing slips like ‘eggsells’ and the point 15 fragment would resolve these issues.",
+        "old_zh": "核对库克原文措辞并修正像 ‘eggsells’ 和第15条残缺句这样的小错，就能解决这些问题。",
+        "new_en": "Checking Cook’s exact wording and proofreading surface slips—such as point 15’s sentence fragment (‘And the impact this had on innovation.’) and ‘eggsells’ for ‘eggshells’ in point 17 (p. 400)—would resolve these faults.",
+        "new_zh": "逐句核对库克原文措辞并仔细校对表面笔误——比如第15条的语法残缺句（‘And the impact this had on innovation.’）以及第17条把 ‘eggshells’ 误拼成 ‘eggsells’（p. 400）——就能彻底解决这些缺陷。",
+        "diff_summary": "把原本突兀的短尾句改写成清晰的改进总结，直接引出第 15 条残缺句原话，并标明 ‘eggsells’ 出自第 17 条、正确拼写为 ‘eggshells’（p. 400）。",
+        "issues": [
+          {
+            "level": "ok",
+            "tag": "回应备注 q4-11",
+            "detail": "你的备注：“我不太理解这句话想说什么，看起来很突兀。”——新版把两处小错的出处与正确写法补全后，语义立即可懂、收尾自然。"
+          }
+        ],
+        "q4_impact": "把 Q4.2 的 “how can they be improved?” 完整收束，不再显得像临时补丁。",
+        "targets": [
+          {
+            "type": "sample",
+            "paraId": "sn_15",
+            "btn": "看 Sample 第15条（残缺句）",
+            "enMatch": "And the impact this had on innovation.",
+            "zhMatch": "以及这对创新的影响"
+          },
+          {
+            "type": "sample",
+            "paraId": "sn_17",
+            "btn": "看 Sample 第17条（eggsells）",
+            "enMatch": "walking on eggsells",
+            "zhMatch": "walking on eggsells"
+          },
+          {
+            "type": "cook",
+            "paraId": "p400_1",
+            "btn": "看 Cook p.400 第1段（eggshells）",
+            "enMatch": "perform it as if we were walking on eggshells",
+            "zhMatch": "我们演奏它的时候简直像踩在蛋壳上一样小心翼翼"
           }
         ]
       }
