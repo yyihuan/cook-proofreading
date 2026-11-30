@@ -954,17 +954,17 @@ window.WORKBENCH_DATA = {
       ]
     },
     "q3": {
-      "title": "Q3：批判性阅读与反思（局部聚焦精简版 · 含页码 371 词 / 不含页码 341 词）",
+      "title": "Q3：批判性阅读与反思（逻辑连贯人话版 · 含 2 处引语页码 426 词 / 不含页码 422 词）",
       "groups": [
         {
-          "label": "第 1 段（3.1–3.2 作者视角与出版年份 · 逐句单页锚定）",
+          "label": "第 1 段（3.1–3.2 作者视角、出版年份桥梁与时代对照）",
           "sentences": [
             {
               "id": "q3-1",
-              "en": "Nicholas Cook’s Beyond the Score: Music as Performance (2013; ebook 2014) takes a musicological approach, treating live concerts as social occasions rather than systems for reproducing scores (p. 398).",
-              "zh": "尼古拉斯·库克的《超越乐谱：作为演出的音乐》（2013年；电子书2014年）采取音乐学视角，把现场音乐会看作社交场合，而非照搬乐谱的系统（p. 398）。",
+              "en": "Nicholas Cook’s Beyond the Score: Music as Performance (published in 2013, with the ebook edition in 2014) approaches the classical concert from a musicological perspective, treating live performance as a social event rather than just a way of reproducing a score.",
+              "zh": "尼古拉斯·库克的《超越乐谱：作为演出的音乐》（2013年出版，电子书版于2014年推出）从音乐学视角审视古典音乐会，把现场演出看作一种社会事件，而不仅仅是在照搬乐谱。",
               "spanType": "cross",
-              "spanLabel": "版权页 PDF pp. 2–3 & 核心视角 p. 398",
+              "spanLabel": "后台对照 · PDF pp. 2–3（版权页）& p. 398",
               "targets": [
                 {
                   "type": "cook",
@@ -981,101 +981,160 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "音乐会被构想成一场社交聚会，而不是一台冷冰冰的音乐派送机器"
                 }
               ],
-              "explain": "交代作者、出版年份与核心音乐学立场，对应 3.1 与 3.2。"
+              "explain": "开篇交代作者、出版年份与音乐学核心视角，正文不堆砌页码，页码对照留在此处后台核查。"
             },
             {
               "id": "q3-2",
-              "en": "Its 2013 date stands out early in ‘Beyond Reproduction’, where Cook treats iTunes and Spotify’s non-industry founders as major new shifts (p. 391).",
-              "zh": "2013年这一出版年份在《超越再现》开篇就很明显：库克把 iTunes 和 Spotify 的非音乐业出身创始人当作重大新变化（p. 391）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 391 页首段",
+              "en": "The 2013–2014 date matters because it shows the exact media shift Cook was reacting to in ‘Beyond Reproduction’.",
+              "zh": "2013—2014年这个出版时间点之所以重要，是因为它正好说明了库克在《超越再现》一章中正在回应怎样的媒介变革。",
+              "spanType": "cross",
+              "spanLabel": "逻辑桥梁 · 承接版权页并引出 p. 391 媒介背景",
+              "targets": [
+                {
+                  "type": "cook",
+                  "paraId": "front_2_3",
+                  "btn": "看 PDF pp. 2–3（出版年份）",
+                  "enMatch": "© Oxford University Press 2013",
+                  "zhMatch": "纸本版权年份 © 2013"
+                },
+                {
+                  "type": "cook",
+                  "paraId": "p391_0",
+                  "btn": "看 p. 391 页首段（数字媒介变革）",
+                  "enMatch": "Apple captured the music retail market",
+                  "zhMatch": "苹果已经拿下了音乐零售市场"
+                }
+              ],
+              "explain": "保留老版最关键的桥梁句，把“出版年份”和后文的“媒介变革案例”及“今昔对比”牢牢串在一起。"
+            },
+            {
+              "id": "q3-3",
+              "en": "He points to the rise of iTunes, notes that none of Spotify’s founders came from the music industry, and cites 2013 Bristol Proms publicity promising multi-angle filming and screen projection of pianist Jan Lisiecki.",
+              "zh": "他提到了 iTunes 的兴起，指出 Spotify 的创始人里没有一人出身传统音乐行业，并引用了2013年布里斯托尔逍遥音乐节宣传多机位拍摄并投屏钢琴家 Jan Lisiecki 的案例。",
+              "spanType": "cross",
+              "spanLabel": "后台对照 · p. 391 页首段 & p. 395 末段",
               "targets": [
                 {
                   "type": "cook",
                   "paraId": "p391_0",
-                  "btn": "定位 p. 391 页首段（iTunes & Spotify）",
+                  "btn": "看 p. 391 页首（iTunes & Spotify）",
                   "enMatch": "introduced in 2003, the iTunes store became the biggest music vendor in the United States in 2008, and in the world two years later. It is also striking that among the various founders of last.fm and Spotify, not one came from a background in the music industry.",
                   "zhMatch": "2003年上线的 iTunes 商店在2008年成为全美最大的音乐零售商，两年后（2010年）跃居全球第一。同样引人注目的是，last.fm 和 Spotify 的各位创始人里，没有一个人是传统音乐行业出身"
-                }
-              ],
-              "explain": "单独聚焦 p. 391 页首段，不再和 p. 395 混在同一句里，校对一目了然。"
-            },
-            {
-              "id": "q3-3",
-              "en": "Likewise, he cites 2013 Bristol Proms publicity promising multi-angle filming and screen projection of pianist Jan Lisiecki (p. 395).",
-              "zh": "同样，他引用了2013年布里斯托尔逍遥音乐节宣传多机位拍摄并投屏钢琴家 Jan Lisiecki 的案例（p. 395）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 395 末段",
-              "targets": [
+                },
                 {
                   "type": "cook",
                   "paraId": "p395_3",
-                  "btn": "定位 p. 395 末段（Bristol Proms & Lisiecki）",
+                  "btn": "看 p. 395 末段（Bristol Proms & Lisiecki）",
                   "enMatch": "the combination of live performance with screen images is increasingly common. The publicity for a concert by the pianist Jan Lisiecki at the 2013 Bristol Proms, for example, promised ‘an up-close and personal performance’ that was ‘filmed from every angle and projected on a single screen behind the performer’.",
                   "zhMatch": "在音乐厅里把现场演奏和大屏幕画面结合起来也越来越常见。比如2013年布里斯托尔逍遥音乐节宣传钢琴家扬·利谢茨基（Jan Lisiecki）的独奏会时，就承诺带来“近距离、私人化的演出”，“从各个角度拍摄并投射到演奏者身后的大屏幕上”。"
                 }
               ],
-              "explain": "单独聚焦 p. 395 末段，一个句子只对应一个具体段落。"
+              "explain": "用三个自然并列的动词短语承接前句的“媒介变革”，去掉多余括号页码，读感流畅。"
             },
             {
               "id": "q3-4",
-              "en": "Reading these examples today makes it clearer which details belong to the early 2010s and which concert debates still matter.",
-              "zh": "今天再看这些例子，更容易分清哪些细节属于2010年代初，哪些音乐会争论至今依然重要。",
+              "en": "Looking back at these examples today helps separate early-2010s media trends from deeper, lasting questions about live performance.",
+              "zh": "今天回头看这些例子，有助于把2010年代初的特定媒介潮流，与更深层、更持久的现场音乐表演核心问题区分开来。",
               "spanType": "single",
-              "spanLabel": "纯反思句（无特定单条原文对照）",
+              "spanLabel": "纯反思收束句（无特定单条原文对照）",
               "targets": [],
-              "explain": "回应 3.2 的时代评估反思句，不强行绑定右侧单条高亮。"
+              "explain": "顺接前两句逻辑，落脚于 live performance（现场音乐表演）更核心、更持久的问题。"
             }
           ]
         },
         {
-          "label": "第 2 段（3.4 证据来源与有效性评估 · 逐句单页锚定）",
+          "label": "第 2 段（3.4 证据来源对比与宣传文案局限）",
           "sentences": [
             {
               "id": "q3-5",
-              "en": "Cook’s strongest evidence comes from empirical audience studies, such as Huang and Krumhansl’s finding that stage behaviour improves novices’ concert experience (p. 395).",
-              "zh": "库克最有说服力的证据来自听众实证研究，例如黄与克鲁姆汉斯尔发现舞台表现能改善新手的音乐会体验（p. 395）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 395 第 2 段",
+              "en": "To support his argument, Cook combines musicological scholarship from writers such as Small, Hamilton, and Leech-Wilkinson with empirical audience research.",
+              "zh": "为了支撑论证，库克把斯莫尔、汉密尔顿、利奇-威尔金森等人的音乐学研究与听众实证调查结合起来。",
+              "spanType": "cross",
+              "spanLabel": "后台对照 · Small (p. 393) / Hamilton (p. 397) / Leech-Wilkinson (p. 399)",
+              "targets": [
+                {
+                  "type": "cook",
+                  "paraId": "p393_3",
+                  "btn": "看 p. 393（Small）",
+                  "enMatch": "‘the assumption that a musical performance is a system of one-way communication’ (1998: 26)",
+                  "zhMatch": "“音乐演出是一种单向传播系统”的假设之上"
+                },
+                {
+                  "type": "cook",
+                  "paraId": "p397_2",
+                  "btn": "看 p. 397（Hamilton）",
+                  "enMatch": "Kenneth Hamilton (2008) explains",
+                  "zhMatch": "肯尼斯·汉密尔顿（2008: 262）解释的"
+                },
+                {
+                  "type": "cook",
+                  "paraId": "p399_1",
+                  "btn": "看 p. 399（Leech-Wilkinson）",
+                  "enMatch": "as Leech-Wilkinson (2012: paragraph 3.3) argues",
+                  "zhMatch": "利奇-威尔金森（2012: para 3.3）所"
+                }
+              ],
+              "explain": "总起学术文献与实证研究的结合，后台完整挂出三位学者的原文位置。"
+            },
+            {
+              "id": "q3-6",
+              "en": "His most convincing evidence comes from studies of novice listeners: Huang and Krumhansl found that stage behaviour improves how novices experience a concert, while Dobson and Pitts showed that newcomers engage more when they feel comfortable and welcome.",
+              "zh": "他最有说服力的证据来自针对新手听众的研究：黄与克鲁姆汉斯尔发现舞台表现能改善新手的音乐会体验，而多布森与皮茨表明，新观众感到自在和受欢迎时投入度更高。",
+              "spanType": "cross",
+              "spanLabel": "后台对照 · p. 395 第 2 段 & p. 396 第 2 段",
               "targets": [
                 {
                   "type": "cook",
                   "paraId": "p395_2",
-                  "btn": "定位 p. 395 第 2 段（Huang & Krumhansl）",
+                  "btn": "看 p. 395 第 2 段（Huang & Krumhansl）",
                   "enMatch": "Huang and Krumhansl’s study showing the positive effect of stage behaviour on the experiences of novice concert goers",
                   "zhMatch": "黄与克鲁姆汉斯尔（Huang & Krumhansl）的研究，它证明舞台表现对新手听众的体验有积极影响"
-                }
-              ],
-              "explain": "直接评价实证证据的效力，只锚定 p. 395 第 2 段，去掉跨 5 页的泛泛学者串烧。"
-            },
-            {
-              "id": "q3-6",
-              "en": "Dobson and Pitts back this up, showing that newcomers engage more when they feel comfortable and welcome (p. 396).",
-              "zh": "多布森与皮茨的研究也印证了这一点，表明新观众感到自在和受欢迎时投入度更高（p. 396）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 396 第 2 段",
-              "targets": [
+                },
                 {
                   "type": "cook",
                   "paraId": "p396_2",
-                  "btn": "定位 p. 396 第 2 段（Dobson & Pitts）",
+                  "btn": "看 p. 396 第 2 段（Dobson & Pitts）",
                   "enMatch": "Dobson and Pitts found that for novice concert goers ‘the engagement of live listening is closely connected with feeling comfortable, welcome, and engaged amongst an audience of regular attendees’ (2011: 370)",
                   "zhMatch": "多布森和皮茨（2011: 370）发现，对新手观众来说，“现场聆听的投入度，与他们在老观众群体中是否感到自在、受欢迎、有参与感密切相关”"
                 }
               ],
-              "explain": "单独锚定 p. 396 第 2 段，方便逐句核对。"
+              "explain": "直接评价实证证据的效力，对应 3.4 的 valid and relevant 评估。"
             },
             {
               "id": "q3-7",
-              "en": "By contrast, his London examples lean heavily on promotional copy like Nonclassical’s ‘About’ page, which shows how these nights market themselves rather than how well they work, even though Cook declines a full survey (p. 392).",
-              "zh": "相比之下，他的伦敦案例高度依赖 Nonclassical 官网“关于我们”这类宣传文案；尽管库克明确不做全面普查，但营销文案只能说明这些活动如何包装自己，不能证明实际效果（p. 392）。",
-              "spanType": "single",
-              "spanLabel": "同页两段 · p. 392 页首 & 末段",
+              "en": "Alongside this research, however, Cook relies heavily on newspaper articles from the Telegraph and the Observer, Alex Ross’s London lecture, and Nonclassical’s own website.",
+              "zh": "但除了这些学术研究外，库克还大量依赖《每日电讯报》和《观察家报》的报道、亚历克斯·罗斯在伦敦的演讲，以及 Nonclassical 自己的官网。",
+              "spanType": "cross",
+              "spanLabel": "后台对照 · p. 392 页首 & p. 393 第 2 段",
               "targets": [
                 {
                   "type": "cook",
                   "paraId": "p392_1",
                   "btn": "看 p. 392 页首（Nonclassical 官网）",
+                  "enMatch": "The ‘About’ page on the Nonclassical web site pulls no punches",
+                  "zhMatch": "Nonclassical 官网的“关于我们”页面写得非常直白"
+                },
+                {
+                  "type": "cook",
+                  "paraId": "p393_2",
+                  "btn": "看 p. 393 第 2 段（英媒 & Ross 演讲）",
+                  "enMatch": "In the august pages of the Telegraph, the critic Ivan Hewitt writes of the Yellow Lounge Classical Club that ‘One could feel the pack-ice of the concert format cracking, and the heat was coming from a new sort of interaction between people, space and music’. In the pages of the Observer, a discussion took place between the composer Jonathan Harvey and the cellist Julian Lloyd-Webber",
+                  "zhMatch": "在严肃大报《每日电讯报》上，乐评人伊万·休伊特评价 Yellow Lounge Classical Club 说：“你能感觉到传统音乐会形式的坚冰正在裂开，而这股热力来自人、空间与音乐之间全新的互动。”在《观察家报》上，作曲家乔纳森·哈维和大提琴家朱利安·劳埃德·韦伯展开了一场对谈"
+                }
+              ],
+              "explain": "用 however 自然转折，引出媒体报道与官网宣传材料这一较弱的证据类别。"
+            },
+            {
+              "id": "q3-8",
+              "en": "Although he is upfront about not doing a full survey of London’s alternative scene, leaning on promotional copy has an obvious limit: it tells us how these nights want to be seen, not how well they actually work for audiences.",
+              "zh": "尽管他坦承自己不打算对伦敦的另类演出做全面普查，但依赖宣传文案有很明显的局限：它只告诉我们这些活动想以什么形象示人，而不能说明它们对观众究竟有多有效。",
+              "spanType": "cross",
+              "spanLabel": "后台对照 · p. 392 页首 & p. 392 末段",
+              "targets": [
+                {
+                  "type": "cook",
+                  "paraId": "p392_1",
+                  "btn": "看 p. 392 页首（官网宣传文案）",
                   "enMatch": "The ‘About’ page on the Nonclassical web site pulls no punches",
                   "zhMatch": "Nonclassical 官网的“关于我们”页面写得非常直白"
                 },
@@ -1087,87 +1146,60 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "我这里不打算做全面盘点"
                 }
               ],
-              "explain": "两处出处都在 p. 392 同一页，精准回应 3.4 对一手材料有效性的批判评估。"
-            },
-            {
-              "id": "q3-8",
-              "en": "Similarly, his claim that established figures share this unease relies mainly on British Telegraph and Observer pieces and Alex Ross’s London lecture, keeping the view mostly UK-centred (p. 393).",
-              "zh": "同样，他称建制派人士也怀有不安，主要依据英国《每日电讯报》《观察家报》的报道和亚历克斯·罗斯的伦敦演讲，使视角主要局限于英国（p. 393）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 393 第 2 段",
-              "targets": [
-                {
-                  "type": "cook",
-                  "paraId": "p393_2",
-                  "btn": "定位 p. 393 第 2 段（英媒 & Ross 演讲）",
-                  "enMatch": "In the august pages of the Telegraph, the critic Ivan Hewitt writes of the Yellow Lounge Classical Club that ‘One could feel the pack-ice of the concert format cracking, and the heat was coming from a new sort of interaction between people, space and music’. In the pages of the Observer, a discussion took place between the composer Jonathan Harvey and the cellist Julian Lloyd-Webber",
-                  "zhMatch": "在严肃大报《每日电讯报》上，乐评人伊万·休伊特评价 Yellow Lounge Classical Club 说：“你能感觉到传统音乐会形式的坚冰正在裂开，而这股热力来自人、空间与音乐之间全新的互动。”在《观察家报》上，作曲家乔纳森·哈维和大提琴家朱利安·劳埃德·韦伯展开了一场对谈"
-                }
-              ],
-              "explain": "单页锚定 p. 393 第 2 段，把媒体来源评价与 3.6.5 地域局限自然串起来。"
+              "explain": "用直白清晰的人话点出宣传文案的局限，收束第 2 段对证据质量的批判。"
             }
           ]
         },
         {
-          "label": "第 3 段（3.6 演奏者视角、修辞、地域限定与盲区 · 逐句局部锚定）",
+          "label": "第 3 段（3.6 演奏者视角、修辞与事实、地域平衡及个人追问）",
           "sentences": [
             {
               "id": "q3-9",
-              "en": "As a performer, I find Cook’s case for visual and spatial engagement convincing, especially when he shows how eighth blackbird use stage movement to project structure and dramatic meaning (p. 395).",
-              "zh": "作为演奏者，我觉得库克关于视觉与空间参与的论述很有说服力，尤其是他展示 eighth blackbird 如何通过舞台走位凸显乐曲结构和戏剧意味（p. 395）。",
+              "en": "As a performer, I find Cook’s case for visual and social engagement persuasive, especially when he shows how eighth blackbird use stage movement to bring out musical structure and dramatic meaning.",
+              "zh": "作为演奏者，我觉得库克关于视觉与社交参与的论述很有说服力，尤其是他展示 eighth blackbird 如何通过舞台走位凸显乐曲结构和戏剧意味。",
               "spanType": "single",
-              "spanLabel": "单页单段 · p. 395 末段",
+              "spanLabel": "后台对照 · p. 395 末段",
               "targets": [
                 {
                   "type": "cook",
                   "paraId": "p395_3",
-                  "btn": "定位 p. 395 末段（eighth blackbird）",
+                  "btn": "看 p. 395 末段（eighth blackbird）",
                   "enMatch": "choreography becomes an interpretive dimension of performance, with effects that range from the projection of structure to the production of narrative or dramatic meaning.",
                   "zhMatch": "舞台调度因此成为诠释音乐本身的一个维度，既能凸显乐曲结构，也能营造叙事或戏剧张力。"
                 }
               ],
-              "explain": "单页锚定 p. 395 末段，自然带入表演专业学生视角。"
+              "explain": "自然切入表演专业学生视角，肯定 Cook 最具说服力的实践案例。"
             },
             {
               "id": "q3-10",
-              "en": "Even so, his tone can be polemical: calling the concert hall culturally ‘a low-grade anechoic chamber’ is a striking metaphor rather than neutral description (p. 394).",
-              "zh": "不过，他的语气也颇具论战性：把音乐厅在文化上称作“低配版消声室”是个鲜明的隐喻，而非中立描述（p. 394）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 394 页首续段",
+              "en": "Even so, his tone is often polemical. Calling the hi-fi concert hall culturally ‘a low-grade anechoic chamber’ (p. 394) is a vivid metaphor rather than a neutral description, and dismissing authenticity arguments behind current orthodoxy as ‘selective at best and self-seeking at worst’ (p. 401) sounds more like a sharp opinion than a fact.",
+              "zh": "即便如此，他的语气往往颇具论战色彩。把高保真音乐厅在文化上称作“低配版消声室”（p. 394）是个生动的隐喻，而非中立描述；把维护现行正统的本真性主张斥为“往好了说是挑挑拣拣，往坏了说就是自利双标”（p. 401），听起来也更像尖锐的个人看法，而不是事实。",
+              "spanType": "cross",
+              "spanLabel": "直接引语标页码 · p. 394 & p. 401",
               "targets": [
                 {
                   "type": "cook",
                   "paraId": "p394_1",
-                  "btn": "定位 p. 394 页首（消声室隐喻）",
+                  "btn": "看 p. 394 页首（消声室隐喻）",
                   "enMatch": "a low-grade anechoic chamber",
                   "zhMatch": "低配版消声室"
-                }
-              ],
-              "explain": "把原来跨 p. 394 和 p. 401 的长句拆开，本句只对应 p. 394 这一处。"
-            },
-            {
-              "id": "q3-11",
-              "en": "Dismissing authenticity claims behind current orthodoxy as ‘selective at best and self-seeking at worst’ likewise reads more like a sharp judgment than an established fact (p. 401).",
-              "zh": "把维护现行正统的本真性主张斥为“往好了说是挑挑拣拣，往坏了说就是自利双标”，读起来也更像尖锐判断而非既定事实（p. 401）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 401 页首续段",
-              "targets": [
+                },
                 {
                   "type": "cook",
                   "paraId": "p401_1",
-                  "btn": "定位 p. 401 页首（尖锐判断）",
+                  "btn": "看 p. 401 页首（尖锐观点）",
                   "enMatch": "selective at best and self-seeking at worst",
                   "zhMatch": "往好了说是挑挑拣拣，往坏了说就是自利双标"
                 }
               ],
-              "explain": "单独锚定 p. 401 页首，精准对应 3.6.2 区分事实与观点。"
+              "explain": "全篇唯一保留页码的两处直接引语（遵循直接引语必标页码的学术规范），并用简洁口语的 sounds more like a sharp opinion than a fact 替代学术腔的 strong inference。"
             },
             {
-              "id": "q3-12",
-              "en": "Cook does qualify his Western focus by noting that large ensembles may still hold up in East Asia (p. 402) and that East Asian markets support Western conservatories (p. 403).",
-              "zh": "库克确实对西方重心作了限定：他提到大型乐团在东亚或许还能维持现状（p. 402），并指出东亚市场支撑着西方音乐学院（p. 403）。",
+              "id": "q3-11",
+              "en": "His critique also stays mostly within Britain and the West, though he does add some balance: he notes that large ensembles may still hold up in East Asia, mentions that the East Asian market helps support Western conservatories, and quotes Marcas Lancaster’s outsider view that insiders may be exaggerating the crisis.",
+              "zh": "他的批评重心也主要停留在英国和西方，不过他确实补充了一些平衡视角：他提到大型乐团在东亚或许还能维持现状，指出东亚市场支撑着西方音乐学院，并引用马卡斯·兰卡斯特的局外人观点，认为圈内人可能夸大了危机。",
               "spanType": "cross",
-              "spanLabel": "相邻两页 · p. 402 & p. 403",
+              "spanLabel": "后台对照 · p. 402 / p. 403 / pp. 403–404",
               "targets": [
                 {
                   "type": "cook",
@@ -1182,17 +1214,7 @@ window.WORKBENCH_DATA = {
                   "btn": "看 p. 403（东亚支撑音乐学院）",
                   "enMatch": "Western conservatories are buoyed up by the East Asian market.",
                   "zhMatch": "西方音乐学院也正靠着东亚市场撑起一片天。"
-                }
-              ],
-              "explain": "紧邻两页（p. 402 → p. 403），拆开后不再和 Lancaster 挤在同一句。"
-            },
-            {
-              "id": "q3-13",
-              "en": "He also quotes Marcas Lancaster’s outsider view that insiders may be exaggerating the crisis (pp. 403–404).",
-              "zh": "他还引用马卡斯·兰卡斯特的局外人视角，认为圈内人可能夸大了危机（pp. 403–404）。",
-              "spanType": "cross",
-              "spanLabel": "单一跨页段 · p. 403 末段 → p. 404 页首",
-              "targets": [
+                },
                 {
                   "type": "cook",
                   "paraId": "p403_2",
@@ -1208,41 +1230,31 @@ window.WORKBENCH_DATA = {
                   "zhMatch": "自己早就听腻了，可圈外几乎所有人都依然会被它震撼到。”"
                 }
               ],
-              "explain": "只对应 Lancaster 这一处跨页段落，校对极轻松。"
+              "explain": "去掉正文中密集的三个括号页码，一口气顺畅说出“西方重心 + 三处自我平衡”，后台保留完整四段定位。"
             },
             {
-              "id": "q3-14",
-              "en": "Still, given Ross’s point on the hall’s non-electronic nature, I wish Cook had addressed listeners who genuinely want quiet, unamplified focus (p. 393).",
-              "zh": "不过，考虑到罗斯提到音乐厅不插电的原声特质，我希望库克能回应那些真正追求安静、原声专注体验的听众（p. 393）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 393 第 2 段",
+              "id": "q3-12",
+              "en": "Still, two gaps stand out to me. Given Ross’s point about the hall’s non-electronic sound, I wish Cook had said more about listeners who genuinely want quiet, unamplified concentration. And after reading Leech-Wilkinson’s warning about harsh criticism and rejection by potential employers, I am still left wondering how young performers can safely experiment without risking their careers.",
+              "zh": "不过，有两个空白还是让我很在意。考虑到罗斯提到音乐厅不插电的原声特质，我希望库克能多谈谈那些真正想要安静、原声专注体验的听众。而读完利奇-威尔金森关于严厉批评和被潜在雇主拒之门外的警告后，我依然在想，年轻演奏者到底该怎么在不拿职业前途冒险的前提下尝试创新。",
+              "spanType": "cross",
+              "spanLabel": "后台对照 · p. 393 第 2 段 & p. 399 页首",
               "targets": [
                 {
                   "type": "cook",
                   "paraId": "p393_2",
-                  "btn": "定位 p. 393 第 2 段（Ross 原声特质）",
+                  "btn": "看 p. 393 第 2 段（Ross 原声特质）",
                   "enMatch": "The non-electronic nature of the concert hall, he argues, is ‘the most distinctive quality of the place’",
                   "zhMatch": "他认为音乐厅不插电的原声特质是“这个地方最独特的品质”"
-                }
-              ],
-              "explain": "把旧版跨 p. 393 和 p. 399 的尾句拆开，本句只锚定 p. 393，并自然点出 3.6.3/3.6.6 的隐含预设与遗漏。"
-            },
-            {
-              "id": "q3-15",
-              "en": "Finally, Leech-Wilkinson’s warning about harsh criticism and employer rejection leaves me wondering how young performers can safely experiment (p. 399).",
-              "zh": "最后，利奇-威尔金森关于严厉批评与雇主排斥的警告，让我依然在思考年轻演奏者该如何安全地尝试创新（p. 399）。",
-              "spanType": "single",
-              "spanLabel": "单页单段 · p. 399 页首续段",
-              "targets": [
+                },
                 {
                   "type": "cook",
                   "paraId": "p399_1",
-                  "btn": "定位 p. 399 页首（雇主排斥警告）",
+                  "btn": "看 p. 399 页首（雇主排斥警告）",
                   "enMatch": "slapped down by performance police (teachers, critics, bloggers) and spurned by potential employers",
                   "zhMatch": "会被‘演奏警察’（老师、乐评人、博主）一巴掌拍回去，还会被潜在雇主"
                 }
               ],
-              "explain": "单页锚定 p. 399，落回年轻演奏者的真实关切，自然收尾。"
+              "explain": "用 Still, two gaps stand out to me 自然统领两个真实疑问，既连贯又有年轻演奏者的个人声音。"
             }
           ]
         }
@@ -1529,34 +1541,34 @@ window.WORKBENCH_DATA = {
     }
   },
   "q3_diff": {
-    "schema_version": "1.1",
-    "title": "新老 Q3 逐处对比与修改说明（局部单页聚焦 + 对齐 Q4 人话风格 · 共 6 张对比卡）",
-    "summary": "已压缩精简并保持「单句局部锚定 + Q4 自然人话」风格（含 15 处书页标注 371 词 / 不含页码 341 词，0 个破折号）：在保留全部论点与逐句单页对照的前提下删去冗余措辞，体量与老版相近且更易校对。",
+    "schema_version": "1.2",
+    "title": "新老 Q3 逐处对比与修改说明（保留严密逻辑链 + 仅直接引语标页码 · 共 6 张对比卡）",
+    "summary": "本版 Q3（共 426 词，仅 2 处直接引语标页码，0 个破折号）完整守住老版环环相扣的逻辑推进（包括第 1 段的出版年份桥梁句），同时去掉正文里割裂阅读的十余处括号页码（全部留在后台对照），并将书面核查腔改为自然简洁的学生口吻。",
     "items": [
       {
         "id": "q3diff-1",
         "point": 1,
-        "pages": "Q3 第 1 段前半 · 视角与出版年份",
+        "pages": "Q3 第 1 段前半 · 视角与出版年份桥梁",
         "spanType": "cross",
-        "spanLabel": "PDF pp. 2–3（版权页）& p. 398",
+        "spanLabel": "PDF pp. 2–3（版权页）、p. 391 & p. 398",
         "severity": "ok",
         "badges": [
-          "去生硬括号",
-          "更自然动词"
+          "保留关键桥梁句",
+          "去生硬括号"
         ],
         "old_en": "Nicholas Cook’s Beyond the Score: Music as Performance (copyright 2013; ebook 2014) examines classical concerts from a musicological perspective treating live performance as a social event rather than score reproduction. The 2013–2014 date shows what media changes Cook was reacting to in ‘Beyond Reproduction’.",
         "old_zh": "尼古拉斯·库克的《超越乐谱：作为演出的音乐》（纸本版权2013年；电子书2014年）从音乐学视角审视古典音乐会，把现场演出视为一种社会事件，而非照本宣科的乐谱再现。 2013—2014 年这个出版时间点，正好说明了库克在《超越再现》一章中是在回应怎样的媒介变革。",
-        "new_en": "Nicholas Cook’s Beyond the Score: Music as Performance (2013; ebook 2014) takes a musicological approach, treating live concerts as social occasions rather than systems for reproducing scores (p. 398).",
-        "new_zh": "尼古拉斯·库克的《超越乐谱：作为演出的音乐》（2013年；电子书2014年）采取音乐学视角，把现场音乐会看作社交场合，而非照搬乐谱的系统（p. 398）。",
-        "diff_summary": "把僵硬的 (copyright 2013; ebook 2014) 改为自然句式，并直接锚定 p. 398 的 social occasion 视角。",
+        "new_en": "Nicholas Cook’s Beyond the Score: Music as Performance (published in 2013, with the ebook edition in 2014) approaches the classical concert from a musicological perspective, treating live performance as a social event rather than just a way of reproducing a score. The 2013–2014 date matters because it shows the exact media shift Cook was reacting to in ‘Beyond Reproduction’.",
+        "new_zh": "尼古拉斯·库克的《超越乐谱：作为演出的音乐》（2013年出版，电子书版于2014年推出）从音乐学视角审视古典音乐会，把现场演出看作一种社会事件，而不仅仅是在照搬乐谱。 2013—2014年这个出版时间点之所以重要，是因为它正好说明了库克在《超越再现》一章中正在回应怎样的媒介变革。",
+        "diff_summary": "完整保留“2013–2014 出版年份说明库克正在回应怎样的媒介变革”这一核心桥梁句，只把僵硬的 (copyright 2013; ebook 2014) 改自然，确保前后因果不掉链子。",
         "issues": [
           {
             "level": "ok",
-            "tag": "消除 AI 味",
-            "detail": "不再像抄录版权页元数据，读起来更像正常学生开篇。"
+            "tag": "逻辑严密",
+            "detail": "桥梁句立住之后，后文举 2010 年代初案例和今昔对比才顺理成章。"
           }
         ],
-        "q4_impact": "核心事实与出版年份完整保留。",
+        "q4_impact": "比前一版拆碎稿连贯得多，同时保留了自然人话语气。",
         "targets": [
           {
             "type": "cook",
@@ -1571,45 +1583,59 @@ window.WORKBENCH_DATA = {
             "btn": "看 p. 398（社交场合视角）",
             "enMatch": "the concert is conceived as a social occasion rather than a music delivery system",
             "zhMatch": "音乐会被构想成一场社交聚会，而不是一台冷冰冰的音乐派送机器"
+          },
+          {
+            "type": "cook",
+            "paraId": "front_2_3",
+            "btn": "看 PDF pp. 2–3（出版年份）",
+            "enMatch": "© Oxford University Press 2013",
+            "zhMatch": "纸本版权年份 © 2013"
+          },
+          {
+            "type": "cook",
+            "paraId": "p391_0",
+            "btn": "看 p. 391 页首段（数字媒介变革）",
+            "enMatch": "Apple captured the music retail market",
+            "zhMatch": "苹果已经拿下了音乐零售市场"
           }
         ]
       },
       {
         "id": "q3diff-2",
         "point": 2,
-        "pages": "Q3 第 1 段后半 · 2010年代初媒介案例",
+        "pages": "Q3 第 1 段后半 · 2010年代初案例与现场表演核心问题",
         "spanType": "cross",
-        "spanLabel": "拆分为单页句：p. 391 / p. 395 / 纯反思",
+        "spanLabel": "p. 391 页首段 & p. 395 末段",
         "severity": "ok",
         "badges": [
-          "单句单页锚定",
-          "拆长分号句"
+          "去多余页码括号",
+          "落脚 live performance"
         ],
         "old_en": "He cites iTunes’s rise and Spotify’s non-industry founders (p. 391), plus 2013 Bristol Proms publicity promising multi-angle filming and screen projection of Jan Lisiecki (p. 395), noting that pairing concerts with screens was growing common; reading these now helps separate early-2010s examples from lasting concert questions.",
         "old_zh": "他列举了 iTunes 的崛起和 Spotify 非传统音乐业出身的创始人（p. 391），以及2013年布里斯托尔逍遥音乐节宣传多机位拍摄并投屏钢琴家 Jan Lisiecki 的案例（p. 395），指出音乐会搭配屏幕正变得越来越普遍；今天回头看这些例子，有助于把2010年代初的特定现象与音乐会更持久的核心问题区分开来。",
-        "new_en": "Its 2013 date stands out early in ‘Beyond Reproduction’, where Cook treats iTunes and Spotify’s non-industry founders as major new shifts (p. 391). Likewise, he cites 2013 Bristol Proms publicity promising multi-angle filming and screen projection of pianist Jan Lisiecki (p. 395). Reading these examples today makes it clearer which details belong to the early 2010s and which concert debates still matter.",
-        "new_zh": "2013年这一出版年份在《超越再现》开篇就很明显：库克把 iTunes 和 Spotify 的非音乐业出身创始人当作重大新变化（p. 391）。 同样，他引用了2013年布里斯托尔逍遥音乐节宣传多机位拍摄并投屏钢琴家 Jan Lisiecki 的案例（p. 395）。 今天再看这些例子，更容易分清哪些细节属于2010年代初，哪些音乐会争论至今依然重要。",
-        "diff_summary": "把老版横跨 p. 391 和 p. 395 的超长分号句拆成三句：p. 391 独立一句、p. 395 独立一句、时代反思独立一句（反思句不强绑高亮）。",
+        "new_en": "He points to the rise of iTunes, notes that none of Spotify’s founders came from the music industry, and cites 2013 Bristol Proms publicity promising multi-angle filming and screen projection of pianist Jan Lisiecki. Looking back at these examples today helps separate early-2010s media trends from deeper, lasting questions about live performance.",
+        "new_zh": "他提到了 iTunes 的兴起，指出 Spotify 的创始人里没有一人出身传统音乐行业，并引用了2013年布里斯托尔逍遥音乐节宣传多机位拍摄并投屏钢琴家 Jan Lisiecki 的案例。 今天回头看这些例子，有助于把2010年代初的特定媒介潮流，与更深层、更持久的现场音乐表演核心问题区分开来。",
+        "diff_summary": "拆掉老版超长分号句，去掉正文中多余的 (p. 391) / (p. 395) 括号，并将收尾明确落到 deeper, lasting questions about live performance（现场音乐表演的核心问题）。",
         "issues": [
           {
             "level": "ok",
-            "tag": "校对更轻松",
-            "detail": "每个例子单独对应一页一段，不再来回翻页核对。"
+            "tag": "更贴合专业",
+            "detail": "比笼统的 concert questions 更聚焦音乐表演视角，读感顺畅。"
           }
         ],
-        "q4_impact": "iTunes、Spotify、2013 Bristol Proms 与 Jan Lisiecki 全部保留且更清晰。",
+        "q4_impact": "后台仍保留 p. 391 和 p. 395 精确高亮，正文告别括号割裂感。",
         "targets": [
           {
             "type": "cook",
             "paraId": "p391_0",
-            "btn": "定位 p. 391 页首段（iTunes & Spotify）",
+            "btn": "看 p. 391 页首（iTunes & Spotify）",
             "enMatch": "introduced in 2003, the iTunes store became the biggest music vendor in the United States in 2008, and in the world two years later. It is also striking that among the various founders of last.fm and Spotify, not one came from a background in the music industry.",
             "zhMatch": "2003年上线的 iTunes 商店在2008年成为全美最大的音乐零售商，两年后（2010年）跃居全球第一。同样引人注目的是，last.fm 和 Spotify 的各位创始人里，没有一个人是传统音乐行业出身"
           },
           {
             "type": "cook",
             "paraId": "p395_3",
-            "btn": "定位 p. 395 末段（Bristol Proms & Lisiecki）",
+            "btn": "看 p. 395 末段（Bristol Proms & Lisiecki）",
             "enMatch": "the combination of live performance with screen images is increasingly common. The publicity for a concert by the pianist Jan Lisiecki at the 2013 Bristol Proms, for example, promised ‘an up-close and personal performance’ that was ‘filmed from every angle and projected on a single screen behind the performer’.",
             "zhMatch": "在音乐厅里把现场演奏和大屏幕画面结合起来也越来越常见。比如2013年布里斯托尔逍遥音乐节宣传钢琴家扬·利谢茨基（Jan Lisiecki）的独奏会时，就承诺带来“近距离、私人化的演出”，“从各个角度拍摄并投射到演奏者身后的大屏幕上”。"
           }
@@ -1618,39 +1644,60 @@ window.WORKBENCH_DATA = {
       {
         "id": "q3diff-3",
         "point": 3,
-        "pages": "Q3 第 2 段前半 · 实证研究证据（3.4）",
+        "pages": "Q3 第 2 段前半 · 学术文献与听众实证研究",
         "spanType": "cross",
-        "spanLabel": "拆分为单页句：p. 395 / p. 396",
+        "spanLabel": "Small/Hamilton/Leech-Wilkinson + pp. 395–396 实证研究",
         "severity": "ok",
         "badges": [
-          "去跨页学者串烧",
-          "单句单页锚定"
+          "拆冒号堆砌",
+          "补全学者后台定位"
         ],
         "old_en": "Cook combines secondary scholarship (Small, Hamilton, Leech-Wilkinson) with empirical studies: Huang and Krumhansl found stage behaviour positively affects novices, and Dobson and Pitts observed novices’ engagement is closely connected with feeling comfortable and welcome (pp. 395–396).",
         "old_zh": "库克把二手学术文献（斯莫尔、汉密尔顿、利奇-威尔金森）和实证研究结合起来：黄与克鲁姆汉斯尔发现舞台表现对新手有积极影响，而多布森与皮茨观察到新手的投入度与“感到自在和受欢迎”紧密相关（pp. 395–396）。",
-        "new_en": "Cook’s strongest evidence comes from empirical audience studies, such as Huang and Krumhansl’s finding that stage behaviour improves novices’ concert experience (p. 395). Dobson and Pitts back this up, showing that newcomers engage more when they feel comfortable and welcome (p. 396).",
-        "new_zh": "库克最有说服力的证据来自听众实证研究，例如黄与克鲁姆汉斯尔发现舞台表现能改善新手的音乐会体验（p. 395）。 多布森与皮茨的研究也印证了这一点，表明新观众感到自在和受欢迎时投入度更高（p. 396）。",
-        "diff_summary": "去掉老版跨越 5 页的泛泛学者串烧（Small, Hamilton, Leech-Wilkinson），直接把实证研究拆成两句：Huang & Krumhansl 单锚 p. 395，Dobson & Pitts 单锚 p. 396，并明确点出这是最有说服力的证据。",
+        "new_en": "To support his argument, Cook combines musicological scholarship from writers such as Small, Hamilton, and Leech-Wilkinson with empirical audience research. His most convincing evidence comes from studies of novice listeners: Huang and Krumhansl found that stage behaviour improves how novices experience a concert, while Dobson and Pitts showed that newcomers engage more when they feel comfortable and welcome.",
+        "new_zh": "为了支撑论证，库克把斯莫尔、汉密尔顿、利奇-威尔金森等人的音乐学研究与听众实证调查结合起来。 他最有说服力的证据来自针对新手听众的研究：黄与克鲁姆汉斯尔发现舞台表现能改善新手的音乐会体验，而多布森与皮茨表明，新观众感到自在和受欢迎时投入度更高。",
+        "diff_summary": "保留 Small、Hamilton、Leech-Wilkinson 与两项实证研究的整体结构，拆成自然两句并明确点出新手听众研究是“最有说服力的证据”，同时在后台补全了三位学者的原文跳转。",
         "issues": [
           {
             "level": "ok",
-            "tag": "局部聚焦",
-            "detail": "不再出现一句横跨 5 页、校对不知该翻哪页的问题。"
+            "tag": "评价更直接",
+            "detail": "不再只是罗列人名，而是先评价证据强弱再举具体发现。"
           }
         ],
-        "q4_impact": "更直接回应 3.4 对证据有效性的评价要求。",
+        "q4_impact": "正文清爽无括号，后台对照完整覆盖全部 5 位学者。",
         "targets": [
           {
             "type": "cook",
+            "paraId": "p393_3",
+            "btn": "看 p. 393（Small）",
+            "enMatch": "‘the assumption that a musical performance is a system of one-way communication’ (1998: 26)",
+            "zhMatch": "“音乐演出是一种单向传播系统”的假设之上"
+          },
+          {
+            "type": "cook",
+            "paraId": "p397_2",
+            "btn": "看 p. 397（Hamilton）",
+            "enMatch": "Kenneth Hamilton (2008) explains",
+            "zhMatch": "肯尼斯·汉密尔顿（2008: 262）解释的"
+          },
+          {
+            "type": "cook",
+            "paraId": "p399_1",
+            "btn": "看 p. 399（Leech-Wilkinson）",
+            "enMatch": "as Leech-Wilkinson (2012: paragraph 3.3) argues",
+            "zhMatch": "利奇-威尔金森（2012: para 3.3）所"
+          },
+          {
+            "type": "cook",
             "paraId": "p395_2",
-            "btn": "定位 p. 395 第 2 段（Huang & Krumhansl）",
+            "btn": "看 p. 395 第 2 段（Huang & Krumhansl）",
             "enMatch": "Huang and Krumhansl’s study showing the positive effect of stage behaviour on the experiences of novice concert goers",
             "zhMatch": "黄与克鲁姆汉斯尔（Huang & Krumhansl）的研究，它证明舞台表现对新手听众的体验有积极影响"
           },
           {
             "type": "cook",
             "paraId": "p396_2",
-            "btn": "定位 p. 396 第 2 段（Dobson & Pitts）",
+            "btn": "看 p. 396 第 2 段（Dobson & Pitts）",
             "enMatch": "Dobson and Pitts found that for novice concert goers ‘the engagement of live listening is closely connected with feeling comfortable, welcome, and engaged amongst an audience of regular attendees’ (2011: 370)",
             "zhMatch": "多布森和皮茨（2011: 370）发现，对新手观众来说，“现场聆听的投入度，与他们在老观众群体中是否感到自在、受欢迎、有参与感密切相关”"
           }
@@ -1659,27 +1706,27 @@ window.WORKBENCH_DATA = {
       {
         "id": "q3diff-4",
         "point": 4,
-        "pages": "Q3 第 2 段后半 · 宣传文案与英媒局限（3.4 / 3.6.5）",
+        "pages": "Q3 第 2 段后半 · 媒体资料与宣传文案局限",
         "spanType": "cross",
-        "spanLabel": "拆分为单页句：p. 392 / p. 393",
+        "spanLabel": "p. 392 页首 & 末段 + p. 393 第 2 段",
         "severity": "ok",
         "badges": [
-          "同页聚拢",
-          "具体化批评"
+          "自然转折",
+          "平实批评"
         ],
         "old_en": "He also cites Telegraph and Observer articles, Ross’s lecture, and Nonclassical’s website (pp. 392–393). Cook declines a general survey of London initiatives (p. 392), yet relying on promotional text leaves open how effective these events are beyond their marketing.",
         "old_zh": "他还引用了《每日电讯报》和《观察家报》的报道、罗斯的演讲，以及 Nonclassical 的官网（pp. 392–393）。 库克明确表示不打算对伦敦的这些新项目做全面普查（p. 392），但过度依赖官方宣传文案，也让人难以判断这些活动在营销话术之外究竟有多大实际效果。",
-        "new_en": "By contrast, his London examples lean heavily on promotional copy like Nonclassical’s ‘About’ page, which shows how these nights market themselves rather than how well they work, even though Cook declines a full survey (p. 392). Similarly, his claim that established figures share this unease relies mainly on British Telegraph and Observer pieces and Alex Ross’s London lecture, keeping the view mostly UK-centred (p. 393).",
-        "new_zh": "相比之下，他的伦敦案例高度依赖 Nonclassical 官网“关于我们”这类宣传文案；尽管库克明确不做全面普查，但营销文案只能说明这些活动如何包装自己，不能证明实际效果（p. 392）。 同样，他称建制派人士也怀有不安，主要依据英国《每日电讯报》《观察家报》的报道和亚历克斯·罗斯的伦敦演讲，使视角主要局限于英国（p. 393）。",
-        "diff_summary": "把 p. 392（Nonclassical 官网 + 不做全面普查）收拢在同一句里，把 p. 393（Telegraph / Observer / Ross 演讲）收拢在下一句里，并顺势指出这把视角收窄在了英国语境。",
+        "new_en": "Alongside this research, however, Cook relies heavily on newspaper articles from the Telegraph and the Observer, Alex Ross’s London lecture, and Nonclassical’s own website. Although he is upfront about not doing a full survey of London’s alternative scene, leaning on promotional copy has an obvious limit: it tells us how these nights want to be seen, not how well they actually work for audiences.",
+        "new_zh": "但除了这些学术研究外，库克还大量依赖《每日电讯报》和《观察家报》的报道、亚历克斯·罗斯在伦敦的演讲，以及 Nonclassical 自己的官网。 尽管他坦承自己不打算对伦敦的另类演出做全面普查，但依赖宣传文案有很明显的局限：它只告诉我们这些活动想以什么形象示人，而不能说明它们对观众究竟有多有效。",
+        "diff_summary": "用 Alongside this research, however 自然承接转折，并用平实直白的 it tells us how these nights want to be seen, not how well they actually work for audiences 替代抽象书面语。",
         "issues": [
           {
             "level": "ok",
-            "tag": "一页一句",
-            "detail": "p. 392 和 p. 393 清爽分离，同时把 3.4 证据局限与 3.6.5 地域局限自然结合。"
+            "tag": "自然人话",
+            "detail": "批判力度更直接，读起来像学生自己的真实思考。"
           }
         ],
-        "q4_impact": "批判具体落地，告别抽象书面套话。",
+        "q4_impact": "去掉多余的 (pp. 392–393) / (p. 392) 括号，行文一气呵成。",
         "targets": [
           {
             "type": "cook",
@@ -1690,63 +1737,63 @@ window.WORKBENCH_DATA = {
           },
           {
             "type": "cook",
+            "paraId": "p393_2",
+            "btn": "看 p. 393 第 2 段（英媒 & Ross 演讲）",
+            "enMatch": "In the august pages of the Telegraph, the critic Ivan Hewitt writes of the Yellow Lounge Classical Club that ‘One could feel the pack-ice of the concert format cracking, and the heat was coming from a new sort of interaction between people, space and music’. In the pages of the Observer, a discussion took place between the composer Jonathan Harvey and the cellist Julian Lloyd-Webber",
+            "zhMatch": "在严肃大报《每日电讯报》上，乐评人伊万·休伊特评价 Yellow Lounge Classical Club 说：“你能感觉到传统音乐会形式的坚冰正在裂开，而这股热力来自人、空间与音乐之间全新的互动。”在《观察家报》上，作曲家乔纳森·哈维和大提琴家朱利安·劳埃德·韦伯展开了一场对谈"
+          },
+          {
+            "type": "cook",
             "paraId": "p392_3",
             "btn": "看 p. 392 末段（不做全面盘点）",
             "enMatch": "I will not attempt a general survey",
             "zhMatch": "我这里不打算做全面盘点"
-          },
-          {
-            "type": "cook",
-            "paraId": "p393_2",
-            "btn": "定位 p. 393 第 2 段（英媒 & Ross 演讲）",
-            "enMatch": "In the august pages of the Telegraph, the critic Ivan Hewitt writes of the Yellow Lounge Classical Club that ‘One could feel the pack-ice of the concert format cracking, and the heat was coming from a new sort of interaction between people, space and music’. In the pages of the Observer, a discussion took place between the composer Jonathan Harvey and the cellist Julian Lloyd-Webber",
-            "zhMatch": "在严肃大报《每日电讯报》上，乐评人伊万·休伊特评价 Yellow Lounge Classical Club 说：“你能感觉到传统音乐会形式的坚冰正在裂开，而这股热力来自人、空间与音乐之间全新的互动。”在《观察家报》上，作曲家乔纳森·哈维和大提琴家朱利安·劳埃德·韦伯展开了一场对谈"
           }
         ]
       },
       {
         "id": "q3diff-5",
         "point": 5,
-        "pages": "Q3 第 3 段前半 · 演奏者视角与修辞判断（3.6.2）",
+        "pages": "Q3 第 3 段前半 · 演奏者视角与修辞判断（仅此处保留 2 个页码）",
         "spanType": "cross",
-        "spanLabel": "拆分为单页句：p. 395 / p. 394 / p. 401",
+        "spanLabel": "p. 395 + 直接引语 p. 394 & p. 401",
         "severity": "ok",
         "badges": [
-          "破机械对称",
-          "拆掉 p.394+p.401 跨度"
+          "直接引语标页码",
+          "更简洁口语"
         ],
         "old_en": "From a performer’s view, Cook’s case for visual and social engagement is convincing, especially when showing how eighth blackbird’s movement projects structure or creates dramatic meaning (p. 395). Still, he relies on sharp rhetoric: calling the hall culturally ‘a low-grade anechoic chamber’ (p. 394) is a vivid metaphor, and calling authenticity claims defending current orthodoxy ‘selective at best and self-seeking at worst’ (p. 401) is a strong inference.",
         "old_zh": "从演奏者的角度看，库克关于视觉与社交参与的论述很有说服力，尤其是他展示 eighth blackbird 如何通过舞台走位凸显乐曲结构、营造戏剧张力的部分（p. 395）。 不过，他也在很大程度上依赖尖锐的修辞：把音乐厅在文化意义上比作“低配版消声室”（p. 394）是个生动的隐喻，而说维护现行正统的本真性主张“往好了说是挑挑拣拣，往坏了说就是自利双标”（p. 401）则是个很强的推断。",
-        "new_en": "As a performer, I find Cook’s case for visual and spatial engagement convincing, especially when he shows how eighth blackbird use stage movement to project structure and dramatic meaning (p. 395). Even so, his tone can be polemical: calling the concert hall culturally ‘a low-grade anechoic chamber’ is a striking metaphor rather than neutral description (p. 394). Dismissing authenticity claims behind current orthodoxy as ‘selective at best and self-seeking at worst’ likewise reads more like a sharp judgment than an established fact (p. 401).",
-        "new_zh": "作为演奏者，我觉得库克关于视觉与空间参与的论述很有说服力，尤其是他展示 eighth blackbird 如何通过舞台走位凸显乐曲结构和戏剧意味（p. 395）。 不过，他的语气也颇具论战性：把音乐厅在文化上称作“低配版消声室”是个鲜明的隐喻，而非中立描述（p. 394）。 把维护现行正统的本真性主张斥为“往好了说是挑挑拣拣，往坏了说就是自利双标”，读起来也更像尖锐判断而非既定事实（p. 401）。",
-        "diff_summary": "把老版横跨 p. 394 和 p. 401 的对称句拆成两句：p. 394 的消声室隐喻独立成句，p. 401 的尖锐判断独立成句，彻底消除 calling X is ... and calling Y is ... 的 AI 模板感。",
+        "new_en": "As a performer, I find Cook’s case for visual and social engagement persuasive, especially when he shows how eighth blackbird use stage movement to bring out musical structure and dramatic meaning. Even so, his tone is often polemical. Calling the hi-fi concert hall culturally ‘a low-grade anechoic chamber’ (p. 394) is a vivid metaphor rather than a neutral description, and dismissing authenticity arguments behind current orthodoxy as ‘selective at best and self-seeking at worst’ (p. 401) sounds more like a sharp opinion than a fact.",
+        "new_zh": "作为演奏者，我觉得库克关于视觉与社交参与的论述很有说服力，尤其是他展示 eighth blackbird 如何通过舞台走位凸显乐曲结构和戏剧意味。 即便如此，他的语气往往颇具论战色彩。把高保真音乐厅在文化上称作“低配版消声室”（p. 394）是个生动的隐喻，而非中立描述；把维护现行正统的本真性主张斥为“往好了说是挑挑拣拣，往坏了说就是自利双标”（p. 401），听起来也更像尖锐的个人看法，而不是事实。",
+        "diff_summary": "将学术腔过重的 is a strong inference 改为更简洁口语的 sounds more like a sharp opinion than a fact；全篇仅在这两处带引号的直接引语后保留 (p. 394) 和 (p. 401)。",
         "issues": [
           {
             "level": "ok",
-            "tag": "校对零跳页",
-            "detail": "每处直接引语各占一句、单锚一页，核对引号极方便。"
+            "tag": "规范且克制",
+            "detail": "符合英文学术反思“直接引语必标页码、概括评论不滥标”的最佳实践。"
           }
         ],
-        "q4_impact": "保留 eighth blackbird 与两处精准引语，人声感明显增强。",
+        "q4_impact": "语气自然简洁，既专业又不显学究气。",
         "targets": [
           {
             "type": "cook",
             "paraId": "p395_3",
-            "btn": "定位 p. 395 末段（eighth blackbird）",
+            "btn": "看 p. 395 末段（eighth blackbird）",
             "enMatch": "choreography becomes an interpretive dimension of performance, with effects that range from the projection of structure to the production of narrative or dramatic meaning.",
             "zhMatch": "舞台调度因此成为诠释音乐本身的一个维度，既能凸显乐曲结构，也能营造叙事或戏剧张力。"
           },
           {
             "type": "cook",
             "paraId": "p394_1",
-            "btn": "定位 p. 394 页首（消声室隐喻）",
+            "btn": "看 p. 394 页首（消声室隐喻）",
             "enMatch": "a low-grade anechoic chamber",
             "zhMatch": "低配版消声室"
           },
           {
             "type": "cook",
             "paraId": "p401_1",
-            "btn": "定位 p. 401 页首（尖锐判断）",
+            "btn": "看 p. 401 页首（尖锐观点）",
             "enMatch": "selective at best and self-seeking at worst",
             "zhMatch": "往好了说是挑挑拣拣，往坏了说就是自利双标"
           }
@@ -1755,27 +1802,27 @@ window.WORKBENCH_DATA = {
       {
         "id": "q3diff-6",
         "point": 6,
-        "pages": "Q3 第 3 段后半 · 东亚限定、局外人与个人遗留疑问（3.6.5–3.6.6）",
+        "pages": "Q3 第 3 段后半 · 西方重心、平衡视角与个人追问",
         "spanType": "cross",
-        "spanLabel": "拆分为局部句：pp. 402–403 / pp. 403–404 / p. 393 / p. 399",
+        "spanLabel": "pp. 402–404 + p. 393 & p. 399",
         "severity": "ok",
         "badges": [
-          "拆四句各锚局部",
-          "真诚收尾"
+          "去掉核查腔",
+          "真诚第一人称收尾"
         ],
         "old_en": "His critique centres on Britain and the West, though he leaves East Asia as a possible exception regarding whether large ensembles can maintain current levels (p. 402), separately notes East Asian markets support Western conservatories (p. 403), and quotes Marcas Lancaster’s view that insiders exaggerate the crisis (pp. 403–404). Given Ross’s point on the hall’s non-electronic nature (p. 393), I wish Cook had addressed listeners seeking unamplified focus; and Leech-Wilkinson’s warning about criticism and employer rejection (p. 399) leaves me wondering how young performers can safely experiment.",
         "old_zh": "他的批评重心放在英国和西方，不过在大型乐团能否维持现有规模的问题上，他把东亚留作可能的例外（p. 402），又另处提到东亚市场支撑着西方音乐学院（p. 403），并引用马卡斯·兰卡斯特的观点——认为是圈内人夸大了危机（pp. 403–404）。 考虑到罗斯提到音乐厅不插电的原声特质（p. 393），我其实希望库克能回应一下那些专门追求原声专注体验的听众；而利奇-威尔金森关于同行批评与雇主排斥的警告（p. 399），也让我不禁思考年轻演奏者究竟该如何安全地尝试创新。",
-        "new_en": "Cook does qualify his Western focus by noting that large ensembles may still hold up in East Asia (p. 402) and that East Asian markets support Western conservatories (p. 403). He also quotes Marcas Lancaster’s outsider view that insiders may be exaggerating the crisis (pp. 403–404). Still, given Ross’s point on the hall’s non-electronic nature, I wish Cook had addressed listeners who genuinely want quiet, unamplified focus (p. 393). Finally, Leech-Wilkinson’s warning about harsh criticism and employer rejection leaves me wondering how young performers can safely experiment (p. 399).",
-        "new_zh": "库克确实对西方重心作了限定：他提到大型乐团在东亚或许还能维持现状（p. 402），并指出东亚市场支撑着西方音乐学院（p. 403）。 他还引用马卡斯·兰卡斯特的局外人视角，认为圈内人可能夸大了危机（pp. 403–404）。 不过，考虑到罗斯提到音乐厅不插电的原声特质，我希望库克能回应那些真正追求安静、原声专注体验的听众（p. 393）。 最后，利奇-威尔金森关于严厉批评与雇主排斥的警告，让我依然在思考年轻演奏者该如何安全地尝试创新（p. 399）。",
-        "diff_summary": "把老版两句超长跨页句拆成四句：东亚限定（pp. 402–403）、Lancaster 局外人视角（pp. 403–404）、Ross 原声专注与遗漏听众（p. 393）、Leech-Wilkinson 雇主警告与年轻演奏者顾虑（p. 399），每句只盯一处原文。",
+        "new_en": "His critique also stays mostly within Britain and the West, though he does add some balance: he notes that large ensembles may still hold up in East Asia, mentions that the East Asian market helps support Western conservatories, and quotes Marcas Lancaster’s outsider view that insiders may be exaggerating the crisis. Still, two gaps stand out to me. Given Ross’s point about the hall’s non-electronic sound, I wish Cook had said more about listeners who genuinely want quiet, unamplified concentration. And after reading Leech-Wilkinson’s warning about harsh criticism and rejection by potential employers, I am still left wondering how young performers can safely experiment without risking their careers.",
+        "new_zh": "他的批评重心也主要停留在英国和西方，不过他确实补充了一些平衡视角：他提到大型乐团在东亚或许还能维持现状，指出东亚市场支撑着西方音乐学院，并引用马卡斯·兰卡斯特的局外人观点，认为圈内人可能夸大了危机。 不过，有两个空白还是让我很在意。考虑到罗斯提到音乐厅不插电的原声特质，我希望库克能多谈谈那些真正想要安静、原声专注体验的听众。而读完利奇-威尔金森关于严厉批评和被潜在雇主拒之门外的警告后，我依然在想，年轻演奏者到底该怎么在不拿职业前途冒险的前提下尝试创新。",
+        "diff_summary": "去掉 regarding whether ... separately notes 的核查腔和句中连续三个页码括号，用 Still, two gaps stand out to me 自然带出 Ross 原声专注和年轻演奏者职业顾虑两个真实追问。",
         "issues": [
           {
             "level": "ok",
-            "tag": "聚焦且好改",
-            "detail": "既保留了全部关键证据，又把每一处拆成独立小块，想微调哪块都不牵连别的页。"
+            "tag": "一气呵成",
+            "detail": "连贯度极佳，收尾真诚自然，后台依然完整保留 6 处原文跳转。"
           }
         ],
-        "q4_impact": "结构清晰、语气自然，完整回应 3.6.3–3.6.6。",
+        "q4_impact": "完整覆盖 3.6.5–3.6.6，毫无 AI 味。",
         "targets": [
           {
             "type": "cook",
@@ -1808,14 +1855,14 @@ window.WORKBENCH_DATA = {
           {
             "type": "cook",
             "paraId": "p393_2",
-            "btn": "定位 p. 393 第 2 段（Ross 原声特质）",
+            "btn": "看 p. 393 第 2 段（Ross 原声特质）",
             "enMatch": "The non-electronic nature of the concert hall, he argues, is ‘the most distinctive quality of the place’",
             "zhMatch": "他认为音乐厅不插电的原声特质是“这个地方最独特的品质”"
           },
           {
             "type": "cook",
             "paraId": "p399_1",
-            "btn": "定位 p. 399 页首（雇主排斥警告）",
+            "btn": "看 p. 399 页首（雇主排斥警告）",
             "enMatch": "slapped down by performance police (teachers, critics, bloggers) and spurned by potential employers",
             "zhMatch": "会被‘演奏警察’（老师、乐评人、博主）一巴掌拍回去，还会被潜在雇主"
           }
